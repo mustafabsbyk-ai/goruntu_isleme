@@ -1,0 +1,30 @@
+Telefon fotoğrafları: 7 seri, 147 kare; ağırlıklar Photo Triage'da öğrenildi
+
+(a) kusursuz kare ile kusurlu kopyası, 21 kare; doğru / çekimser / yanlış
+kusur                                        tam hat         yalnız BT  düzeltilmiş netlik   ham Laplace
+odak bulanıklığı (σ = 1,5)                19 / 0 / 2        21 / 0 / 0          21 / 0 / 0    21 / 0 / 0
+odak bulanıklığı (σ = 3)                  19 / 0 / 2        20 / 0 / 1          21 / 0 / 0    21 / 0 / 0
+hareket bulanıklığı (9 piksel)            20 / 0 / 1        21 / 0 / 0          21 / 0 / 0    21 / 0 / 0
+hareket bulanıklığı (15 piksel)           20 / 0 / 1        21 / 0 / 0          21 / 0 / 0    21 / 0 / 0
+gürültü (σ = 10)                          5 / 11 / 5        5 / 12 / 4          5 / 0 / 16    3 / 0 / 18
+gürültü (σ = 20)                          4 / 7 / 10         5 / 7 / 9          5 / 0 / 16    0 / 0 / 21
+az pozlama (γ = 2)                         5 / 9 / 7        5 / 11 / 5          13 / 0 / 8    13 / 0 / 8
+aşırı pozlama (×1,6)                      18 / 0 / 3        1 / 1 / 19          1 / 0 / 20    1 / 0 / 20
+JPEG (kalite 30)                          4 / 16 / 1        5 / 16 / 0          9 / 0 / 12    12 / 0 / 9
+toplam                                 114 / 43 / 32     104 / 47 / 38        117 / 0 / 72  113 / 0 / 76
+
+(b) 21 karelik seriler, tam hat
+  özgün        P1 birinci: 7/7; P1, kusurlu pozun önünde: 375/378 (99.2%); birinci pozlar: P1 P1 P1 P1 P1 P1 P1
+  mesajlaşma   P1 birinci: 6/7; P1, kusurlu pozun önünde: 338/378 (89.4%); birinci pozlar: P1 P1 P5 P1 P1 P1 P1
+
+(c) seri içi sapma ölçeği: telefon / Photo Triage
+  netlik (Laplace)                0.1720    0.2852    0.60 kat
+  netlik (Sobel/Tenengrad)        0.1400    0.1976    0.71 kat
+  hareket bulanıklığı             0.0704    0.0447    1.58 kat
+  gürültü                         0.0455    0.1751    0.26 kat
+  kırpılmış parlak bölge          0.0000    0.0026    0.00 kat
+  kurtarılamaz karanlık           1.0000    0.000114175.67 kat
+  pozlama sapması                 0.0064    0.0220    0.29 kat
+  kompozisyon                     0.0450    0.0607    0.74 kat
+  göz durumu                      0.5766    0.1026    5.62 kat
+  bakış yönü                      0.6057    0.0733    8.26 kat

@@ -1,0 +1,9 @@
+anahtar noktalar: 38 sn, kare başına ort. 455
+497732 çift: 554 sn (12 çekirdek)
+inlier ≥ 10: aynı seri çiftlerinin %77.1'i, yabancı çiftlerin %1.201'i
+inlier ≥ 15: aynı seri çiftlerinin %71.3'i, yabancı çiftlerin %0.317'i
+inlier ≥ 20: aynı seri çiftlerinin %66.9'i, yabancı çiftlerin %0.138'i
+inlier ≥ 30: aynı seri çiftlerinin %58.4'i, yabancı çiftlerin %0.047'i
+inlier ≥ 40: aynı seri çiftlerinin %52.7'i, yabancı çiftlerin %0.023'i
+
+[exited with code 0]

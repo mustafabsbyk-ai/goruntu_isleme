@@ -1,0 +1,9 @@
+Az pozlama ve gürültü kuralları (26.12.2026; bestframe/kusur.py). Sınama serileri kullanılmadı, ağırlıklar değişmedi.
+RAPORLANAN sonuçlar adı _son ile biten dosyalardadır:
+
+  h8_kusur_kurali_son.txt   eşik tabloları (eğitim), tam sisteme ve bozulma dayanıklılığına etkisi (doğrulama)
+  h8_telefon_son.txt        telefon fotoğraflarında bilinen kusurlar
+
+_son içermeyen dosyalar ilk sürüme aittir: gürültü kuralının netlik koşulu ince ölçekli netliği kullanıyordu; gürültü bu
+ölçüyü yükselttiği için kural telefonda 21 denemenin 7'sinde (sigma = 20) engelleniyordu. Koşul kaba ölçekli netliğe geçirildi.
+hafta7/h7_bagimsiz.txt'deki tam sistem değeri (%67,5) bu iki kural eklenmeden öncesine aittir.

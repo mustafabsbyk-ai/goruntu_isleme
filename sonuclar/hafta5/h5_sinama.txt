@@ -1,0 +1,56 @@
+Eğitim+doğrulama: 1795 seri, 4574 çift | sınama: 800 seri, 2115 çift (≥%70: 1216); L2 = 3
+
+  yöntem                               tüm çiftler   uyum≥%70
+  rastgele                                   49.9%      49.9%
+  ilk kare                                   49.4%      48.5%
+  yalnızca netlik (ham Laplace)              60.7%      64.1%
+  yalnızca netlik (gürültü fark.)            60.7%      63.9%
+  varsayılan ağırlıklar (eğitimsiz)          60.4%      65.5%
+  Bradley–Terry (eğitilmiş)                  59.7%      64.3%
+  insan uyumu tavanı                         74.3%      84.9%
+
+BT − baz farkı (≥%70 çiftler, seri düzeyinde 2000 yeniden örnekleme, %95 GA):
+  ilk kare                              +15.8%   [+11.3%, +20.1%]
+  yalnızca netlik (ham Laplace)          +0.2%   [-2.2%, +2.6%]
+  yalnızca netlik (gürültü fark.)        +0.4%   [-2.1%, +2.9%]
+
+Öğrenilen ağırlıklar (z ölçeğinde; pozitif: değer arttıkça kare daha çok tercih edilir):
+  netlik (Sobel/Tenengrad)    +0.114   (varsayılan işaret +0.60)
+  göz durumu                  +0.066   (varsayılan işaret +1.00)
+  hareket bulanıklığı         -0.035   (varsayılan işaret -0.40)
+  kompozisyon                 +0.034   (varsayılan işaret +0.25)
+  bakış yönü                  +0.030   (varsayılan işaret +0.35)
+  netlik (Laplace)            +0.014   (varsayılan işaret +1.00)
+  kurtarılamaz karanlık       +0.011   (varsayılan işaret -0.30)
+  pozlama sapması             -0.003   (varsayılan işaret -0.20)
+  kırpılmış parlak bölge      -0.002   (varsayılan işaret -0.50)
+  gürültü                     +0.002   (varsayılan işaret -0.35)
+
+Risk–kapsam (çift düzeyi, sınama): %80 kapsam 62.4%, tam kapsam 59.7%, artış +2.7 puan
+Seri düzeyi (eşik 0.515, doğrulamada seçildi): kapsam 81.4%, doğruluk 55.3% (tam kapsam 52.8%); çekimser serilerde iki kare önerilir
+Grafik: sonuclar/hafta5/h6_risk_kapsam.png
+
+Ablasyon (sınama, ≥%70 çiftler; tüm ölçütler 64.3%):
+  grup            çıkarılınca     fark   yalnız bu
+  netlik                56.8%    -7.5p       64.3%
+  hareket               63.8%    -0.5p       53.1%
+  gürültü               64.2%    -0.1p       57.1%
+  pozlama               65.0%    +0.7p       51.0%
+  kompozisyon           64.5%    +0.2p       53.9%
+  göz                   64.3%    +0.0p       50.2%
+
+Karanlık/gürültülü sınama serileri: 125 seri, 322 çift
+  ham Laplace                          56.9%    60.7%
+  gürültü farkındalıklı Laplace        57.2%    60.7%
+  Bradley–Terry                        59.4%    65.2%
+
+Hata analizi: ≥%70 çiftlerde 434 yanlış karar; kararı en çok belirleyen ölçüt:
+  netlik (Sobel/Tenengrad)      286  (66%)
+  hareket bulanıklığı            55  (13%)
+  kompozisyon                    54  (12%)
+  kurtarılamaz karanlık          30  (7%)
+  göz durumu                      4  (1%)
+  bakış yönü                      4  (1%)
+  netlik (Laplace)                1  (0%)
+
+Ağırlıklar yazıldı: weights.json

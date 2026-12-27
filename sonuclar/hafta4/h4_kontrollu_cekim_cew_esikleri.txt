@@ -1,0 +1,16 @@
+varsayilan esiklerle farkli karar: 0 []
+
+poz                        n  acik/kapali/belirsiz    dogr.   (onceki)
+P1 acik                   21  21/0/0                 100.0%   (90.5%)
+P2 kapali                 21  0/20/1                  95.2%   (95.2%)
+P3 acik_asagi             21  3/15/3                  14.3%   (14.3%)
+P4 acik_sag               21  21/0/0                 100.0%   (100.0%)
+P5 acik_sol               21  21/0/0                 100.0%   (90.5%)
+P6 belirsiz_bas_donuk     21  4/0/17                 81.0%   (81.0%)
+P7 belirsiz_yari_kapali   21  12/3/6                  28.6%   (38.1%)
+onceki esikler : acik/kapali dogruluk 82/97 = 84.5%, belirsiz 7.6%, uc durumlu 72.8%, P3 haric 79/79
+   Y: 71/83
+   G: 11/14
+CEW esikleri   : acik/kapali dogruluk 86/101 = 85.1%, belirsiz 3.8%, uc durumlu 74.1%, P3 haric 83/83
+   Y: 75/87
+   G: 11/14

@@ -1,0 +1,50 @@
+Uyum >= %70 çiftler: kusuru az olan karenin yeğlenme oranı / aynı çiftlerde Bradley-Terry (BT) doğruluğu
+
+eğitim (BT: çapraz tahmin)
+  gölgelerde karanlık (durak)       > 0.25  240 çift   57.9% / BT 75.8%
+  gölgelerde karanlık (durak)       > 0.5    96 çift   60.4% / BT 78.1%
+  gölgelerde karanlık (durak)       > 0.75   47 çift   63.8% / BT 76.6%
+  gölgelerde karanlık (durak)       > 1      26 çift   73.1% / BT 69.2%
+  gölgelerde karanlık (durak)       > 1.25   10 çift   90.0% / BT 50.0%
+  sahnenin tamamında karanlık       > 0.25   78 çift   71.8% / BT 79.5%
+  sahnenin tamamında karanlık       > 0.35   58 çift   74.1% / BT 81.0%
+  sahnenin tamamında karanlık       > 0.5    40 çift   80.0% / BT 75.0%
+  sahnenin tamamında karanlık       > 0.75   19 çift   89.5% / BT 73.7%
+  düz bölge gürültüsü               > 0.5   118 çift   52.5% / BT 53.4%
+  düz bölge gürültüsü               > 1      39 çift   51.3% / BT 53.8%
+  düz bölge gürültüsü               > 1.3    21 çift   42.9% / BT 61.9%
+  düz bölge gürültüsü               > 2       8 çift   62.5% / BT 62.5%
+  düz bölge gürültüsü               > 3       4 çift  100.0% / BT 50.0%
+  kaba ölçekli netliğin seri içi sağlam ölçeği (NOISE_SHARP_DROP): 0.138
+  seri içi gürültü açıklığı, %95 ve %99 dilimleri: 1.31 / 3.07
+
+doğrulama
+  gölgelerde karanlık (durak)       > 0.25  203 çift   62.1% / BT 74.4%
+  gölgelerde karanlık (durak)       > 0.5   117 çift   68.4% / BT 73.5%
+  gölgelerde karanlık (durak)       > 0.75   65 çift   75.4% / BT 75.4%
+  gölgelerde karanlık (durak)       > 1      26 çift   76.9% / BT 76.9%
+  gölgelerde karanlık (durak)       > 1.25   13 çift   69.2% / BT 69.2%
+  sahnenin tamamında karanlık       > 0.25   89 çift   79.8% / BT 73.0%
+  sahnenin tamamında karanlık       > 0.35   78 çift   80.8% / BT 74.4%
+  sahnenin tamamında karanlık       > 0.5    69 çift   81.2% / BT 73.9%
+  sahnenin tamamında karanlık       > 0.75   45 çift   86.7% / BT 80.0%
+  düz bölge gürültüsü               > 0.5   123 çift   58.5% / BT 62.6%
+  düz bölge gürültüsü               > 1      46 çift   52.2% / BT 54.3%
+  düz bölge gürültüsü               > 1.3    37 çift   54.1% / BT 45.9%
+  düz bölge gürültüsü               > 2      21 çift   52.4% / BT 42.9%
+  düz bölge gürültüsü               > 3      12 çift   58.3% / BT 41.7%
+  seri içi gürültü açıklığı, %95 ve %99 dilimleri: 1.68 / 3.60
+
+tam sistem, doğrulama (800 seri)
+  uyum >= %70: 1177 çift  yeni kurallarla 68.1%  önceki 68.3%  fark -0.3 [-1.1, +0.5]
+  tüm çiftler: 2074 çift  yeni kurallarla 62.2%  önceki 62.5%  fark -0.4 [-1.1, +0.3]
+  kuralın etkilediği çok kareli seri: az pozlama 51, gürültü 9, gürültü nedeniyle iki kare önerisi 4 / 800; birinci kare değişen 12
+
+bozulma: önerilen birinci karenin değiştiği seri oranı (yeni kurallarla [%95 GA] / önceki)
+  gurultu10 24.7% [18.0%, 31.3%] / 22.0%
+  gama0.7   16.7% [11.3%, 23.3%] / 15.3%
+  gama1.5   22.0% [15.3%, 28.7%] / 18.7%
+  jpeg70    15.3% [10.0%, 21.3%] / 14.0%
+  jpeg30    18.0% [12.0%, 24.0%] / 16.7%
+  yari      20.0% [14.0%, 26.0%] / 20.0%
+  karisik   22.0% [15.3%, 28.7%] / 22.0%

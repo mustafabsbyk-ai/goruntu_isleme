@@ -1,0 +1,11 @@
+Photo Triage doğrulama: 800 seri, 2102 kare; yüzlü kare 731
+  yüz başına ağız kararı: düzgün 1159, konuşurken 103, yamuk 31, ölçülemedi 30
+  elenen kare: konuşurken yakalanmış (ağız yarı açık) 53, yüz bulunamadı 83, ağız yamuk 15
+  [tüm çiftler] ağız yamuk: elenmeyen kareyi insanların seçtiği çift 16/31 = 51.6%
+  [tüm çiftler] konuşurken yakalanmış (ağız yarı açık): elenmeyen kareyi insanların seçtiği çift 59/97 = 60.8%
+  [tüm çiftler] yüz bulunamadı: elenmeyen kareyi insanların seçtiği çift 81/121 = 66.9%
+  [tüm çiftler] hepsi: elenmeyen kareyi insanların seçtiği çift 156/249 = 62.7%
+  [uyum ≥ %70] ağız yamuk: elenmeyen kareyi insanların seçtiği çift 8/12 = 66.7%
+  [uyum ≥ %70] konuşurken yakalanmış (ağız yarı açık): elenmeyen kareyi insanların seçtiği çift 32/50 = 64.0%
+  [uyum ≥ %70] yüz bulunamadı: elenmeyen kareyi insanların seçtiği çift 58/77 = 75.3%
+  [uyum ≥ %70] hepsi: elenmeyen kareyi insanların seçtiği çift 98/139 = 70.5%

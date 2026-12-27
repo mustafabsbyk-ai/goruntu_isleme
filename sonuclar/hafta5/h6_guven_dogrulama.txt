@@ -1,0 +1,20 @@
+Doğrulama: 800 seri; tam kapsam doğruluğu 61.0%. %80 kapsamda artış (puan):
+  güven ölçüsü                                   tüm çiftler  uyum≥%70
+  A  skor farkı |m| (kullanılan)                        +1.0      +2.2
+  B1 50 modellik topluluk: |ortalama| / std             +1.4      +2.3
+  B2 50 modellik topluluk: oy birliği                   +1.4      +1.9
+  C1 kareler arası fark Σ|Δz|                           -0.1      +0.9
+  C2 netlik farkı |Δz|                                  +1.2      +1.5
+  A·C1^0.5                                              +1.0      +2.2
+  A·C1^1                                                +1.2      +2.3
+  A·C1^2                                                +0.8      +1.8
+  D  doğru/yanlış seçici (lojistik, L2=0.1)             +0.8      +1.4
+  E  insan uyumu gücü tahmini (L2=0.1)                  +1.0      +1.3
+  D  doğru/yanlış seçici (lojistik, L2=1)               +0.8      +1.3
+  E  insan uyumu gücü tahmini (L2=1)                    +0.9      +1.4
+  D  doğru/yanlış seçici (lojistik, L2=10)              +0.8      +0.8
+  E  insan uyumu gücü tahmini (L2=10)                   +0.8      +1.6
+  D  doğru/yanlış seçici (lojistik, L2=100)             +0.6      +1.0
+  E  insan uyumu gücü tahmini (L2=100)                  +0.7      +1.4
+
+15 seçenek denendi; en iyisi (B1 50 modellik topluluk: |ortalama| / std) tüm çiftlerde +1.4 puan. Hiçbiri 3 puana yaklaşmadığından sınama serilerinde yeniden ölçüm yapılmadı.

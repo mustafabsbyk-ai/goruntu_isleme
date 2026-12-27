@@ -1,0 +1,39 @@
+c100_gf0.05_gc0.15        IoU 0.692   v2'den iyi 77%
+c100_gf0.05_gc0.25        IoU 0.692   v2'den iyi 73%
+c30_gf0.05_gc0.15         IoU 0.687   v2'den iyi 76%
+c300_gf0.05_gc0.25        IoU 0.686   v2'den iyi 72%
+c30_gf0.05_gc0.25         IoU 0.684   v2'den iyi 70%
+c300_gf0.05_gc0.15        IoU 0.678   v2'den iyi 76%
+c100_gf0.0_gc0.35         IoU 0.672   v2'den iyi 73%
+c1000_gf0.05_gc0.25       IoU 0.669   v2'den iyi 68%
+c300_gf0.0_gc0.35         IoU 0.666   v2'den iyi 76%
+c300_gf0.05_gc0.35        IoU 0.666   v2'den iyi 65%
+c100_gf0.05_gc0.35        IoU 0.663   v2'den iyi 66%
+c100_gf0.0_gc0.25         IoU 0.659   v2'den iyi 73%
+c30_gf0.0_gc0.35          IoU 0.659   v2'den iyi 70%
+c30_gf0.05_gc0.35         IoU 0.656   v2'den iyi 63%
+c30_gf0.0_gc0.25          IoU 0.655   v2'den iyi 71%
+c1000_gf0.05_gc0.35       IoU 0.650   v2'den iyi 60%
+c100_gf0.05_otsu          IoU 0.650   v2'den iyi 70%
+c1000_gf0.05_gc0.15       IoU 0.648   v2'den iyi 66%
+c30_gf0.05_otsu           IoU 0.647   v2'den iyi 67%
+c30_gf0.0_gc0.15          IoU 0.641   v2'den iyi 67%
+c100_gf0.0_gc0.15         IoU 0.639   v2'den iyi 68%
+c300_gf0.05_otsu          IoU 0.633   v2'den iyi 63%
+c30_gf0.0_otsu            IoU 0.632   v2'den iyi 62%
+c300_gf0.0_gc0.25         IoU 0.630   v2'den iyi 63%
+c1000_gf0.0_gc0.35        IoU 0.626   v2'den iyi 61%
+c100_gf0.0_otsu           IoU 0.625   v2'den iyi 58%
+c300_gf0.0_gc0.15         IoU 0.604   v2'den iyi 55%
+v2                        IoU 0.602   v2'den iyi 0%
+c1000_gf0.05_otsu         IoU 0.596   v2'den iyi 49%
+c300_gf0.0_otsu           IoU 0.590   v2'den iyi 46%
+c1000_gf0.0_gc0.25        IoU 0.562   v2'den iyi 43%
+c1000_gf0.0_gc0.15        IoU 0.536   v2'den iyi 35%
+c1000_gf0.0_otsu          IoU 0.521   v2'den iyi 28%
+
+real	11m18.621s
+user	0m0.015s
+sys	0m0.015s
+
+[exited with code 0]

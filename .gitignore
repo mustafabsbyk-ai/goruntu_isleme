@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+cache/
+ornekler/
+cekim/
+*_rapor.html
+risk_kapsam.png
+yuklemeler/
+.venv/

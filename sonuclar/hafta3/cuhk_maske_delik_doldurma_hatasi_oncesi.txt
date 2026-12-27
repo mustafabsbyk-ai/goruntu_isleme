@@ -1,0 +1,5 @@
+704 odak bulanıklığı görüntüsü
+
+yöntem                       IoU      F1  kesinlik  duyarlılık
+Otsu-Canny maskesi         0.474   0.609     0.542       0.891
+taban: tüm kare net        0.334   0.478     0.334       1.000

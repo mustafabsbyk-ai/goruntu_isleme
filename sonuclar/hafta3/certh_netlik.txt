@@ -1,0 +1,29 @@
+Eğitim: 1000 görüntü (370 bulanık)
+
+Değerlendirme: 1480 görüntü (861 bulanık); eklenen gürültü σ = 0; kestirilen gürültü σ ortancası 0.80
+ölçüt                                        eşik   eğitim    değ.   doğal  dijital  net→net  bul.→bul.    AUC
+Laplace varyansı (ham)                      7.053    83.9%   86.3%   83.1%    92.9%    90.5%      83.3%  0.938
+Gauss + Laplace (2. hafta)                  7.050    84.5%   86.4%   83.3%    92.7%    89.5%      84.1%  0.934
+Laplace − gürültü varyansı                  7.040    83.9%   86.2%   83.1%    92.7%    89.5%      83.9%  0.937
+Tenengrad − gürültü varyansı                7.807    78.2%   80.4%   76.5%    88.5%    85.5%      76.8%  0.896
+
+Değerlendirme: 1480 görüntü (861 bulanık); eklenen gürültü σ = 5; kestirilen gürültü σ ortancası 3.45
+ölçüt                                        eşik   eğitim    değ.   doğal  dijital  net→net  bul.→bul.    AUC
+Laplace varyansı (ham)                      7.053    83.9%   68.6%   68.8%    68.3%    99.7%      46.3%  0.907
+Gauss + Laplace (2. hafta)                  7.050    84.5%   85.3%   82.1%    92.1%    84.7%      85.8%  0.915
+Laplace − gürültü varyansı                  7.040    83.9%   84.5%   82.0%    89.8%    90.6%      80.1%  0.913
+Tenengrad − gürültü varyansı                7.807    78.2%   79.3%   76.2%    85.6%    86.3%      74.2%  0.887
+
+Değerlendirme: 1480 görüntü (861 bulanık); eklenen gürültü σ = 10; kestirilen gürültü σ ortancası 6.69
+ölçüt                                        eşik   eğitim    değ.   doğal  dijital  net→net  bul.→bul.    AUC
+Laplace varyansı (ham)                      7.053    83.9%   41.8%   58.9%     6.2%   100.0%       0.0%  0.880
+Gauss + Laplace (2. hafta)                  7.050    84.5%   70.7%   59.5%    94.0%    35.7%      95.8%  0.895
+Laplace − gürültü varyansı                  7.040    83.9%   82.0%   79.9%    86.5%    92.4%      74.6%  0.889
+Tenengrad − gürültü varyansı                7.807    78.2%   78.5%   75.1%    85.6%    87.2%      72.2%  0.881
+
+Değerlendirme: 1480 görüntü (861 bulanık); eklenen gürültü σ = 20; kestirilen gürültü σ ortancası 12.73
+ölçüt                                        eşik   eğitim    değ.   doğal  dijital  net→net  bul.→bul.    AUC
+Laplace varyansı (ham)                      7.053    83.9%   41.8%   58.9%     6.2%   100.0%       0.0%  0.827
+Gauss + Laplace (2. hafta)                  7.050    84.5%   58.2%   41.1%    93.8%     0.0%     100.0%  0.838
+Laplace − gürültü varyansı                  7.040    83.9%   61.7%   68.4%    47.7%    97.3%      36.1%  0.813
+Tenengrad − gürültü varyansı                7.807    78.2%   74.2%   72.6%    77.5%    90.0%      62.8%  0.859

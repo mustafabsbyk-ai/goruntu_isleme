@@ -1,0 +1,6 @@
+yöntem: v2
+995 seri, 2581 görüntü (seri başına ortalama 2.59)
+
+Tüm seriler
+  eşik    saflık      ±  ters saflık      ±       F   küme/gerçek
+  0.54     90.2%   2.3%        91.1%   2.1%   0.907   107.0/100

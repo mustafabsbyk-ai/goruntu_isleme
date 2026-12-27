@@ -1,0 +1,8 @@
+yöntem: v3
+800 seri, 2115 görüntü (seri başına ortalama 2.64)
+
+Tüm seriler
+     eşik    saflık      ±  ters saflık      ±       F   küme/gerçek
+     0.52     90.2%   2.8%        93.9%   1.3%   0.920   101.0/100
+uyarlanır     93.5%   1.7%        93.5%   1.4%   0.935   106.3/100
+           kullanılan eşik ort. 0.505 (en az 0.503, en çok 0.507); kare sayısı ort. 263.7

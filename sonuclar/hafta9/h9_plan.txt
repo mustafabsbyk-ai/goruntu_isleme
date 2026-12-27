@@ -1,0 +1,17 @@
+ÜÇÜNCÜ SINAMA PLANI (27.12.2026) - ölçümden ve sonuç görülmeden önce yazıldı
+
+Veri      Etiketli 4.755 Photo Triage serisinden eğitim, doğrulama, birinci ve ikinci sınamada kullanılmamış 1.360
+          serinin tamamı (3.590 kare; h9_seriler.txt). Örnekleme yapılmadı.
+Model     weights_tercih3.json; ikinci sınamadakiyle aynı ve dondurulmuş. Ağırlık, eşik, ölçüt ve kural değişmeyecek.
+Güven     Eğitim ve doğrulama serilerinde skor farkı, 20 modellik topluluk ve ayrı bir hata tahmin modeli 10 katlı
+ölçüsü    çapraz doğrulamayla üç tohumda karşılaştırıldı (artış 2,6-2,7; 2,5-2,6; 2,4-2,7 puan). Hiçbiri belirgin üstün
+          olmadığından kullanılan ölçü (skor farkı) değiştirilmedi.
+Ölçüm     Bir kez. Sonuç ne olursa olsun raporlanacak.
+
+Birincil  Genişletilmiş modelin, insanların en az %70'inin uyuştuğu çiftlerdeki doğruluğu ve ham netlikle farkı.
+          Farkın %95 GA alt sınırı 0'ın üstündeyse ikinci sınamadaki bulgu "yinelendi" denecek.
+H6        Tüm çiftlerde %80 kapsamda doğruluk artışı. Hem üçüncü sınamada hem ikinci+üçüncü sınama birleşiminde (2.160
+          seri) en az 3,0 puan ise "karşılandı"; değilse durum "kısmen karşılandı" kalacak. Yuvarlama yapılmaz.
+İkincil   İlk modelle fark; ikinci+üçüncü sınama birleşiminde bütün değerler; az pozlama ve gürültü kurallarını içeren
+          son sistemin genişletilmiş modele ve ham netliğe göre farkı (kurallar ilk kez bağımsız serilerde ölçülür).
+GA        Seri düzeyinde önyükleme (h9_ucuncu_sinama.py ozet: 5.000; h9_birlesik.py: 3.000 yineleme).

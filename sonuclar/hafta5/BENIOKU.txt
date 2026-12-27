@@ -1,0 +1,35 @@
+5.–7. hafta deney çıktıları (H3 maske v3, H5, H6). Raporlanan sayılar aşağıdaki dosyalardandır.
+
+Konu maskesi v3 (CUHK)
+  Not: cuhk_ornek_* klasörleri veri kümesi görüntülerinden üretildiği için depoya eklenmemiştir.
+  h3_iou_gelistirme_tarama2.txt, _tarama3.txt   parametre taraması, yalnızca geliştirme yarısı
+  h3_cuhk_maske_v3_tohumlu.txt                  RAPORLANAN sonuç (GrabCut tohumu sabit)
+  h3_cuhk_maske_v3_tohumlu_gurultu10.txt        RAPORLANAN sonuç, σ = 10 gürültü
+  cuhk_ornek_v3_tohumlu/                        örnekler (gt | v2 | v3)
+  h3_cuhk_maske_v3.txt, _gurultu10.txt          tohum eklenmeden önceki ilk ölçüm (GrabCut rastgele
+                                                başladığı için üçüncü basamakta farklı; kullanılmadı)
+  cuhk_ornek_v3/                                ilk örnekler; sütunlar gt | v1 | v2 (hatalı seçim, kullanılmadı)
+  cuhk_ornek_gt_v2_v3/                          tohumsuz örnekler (kullanılmadı)
+
+H5–H6 (Photo Triage; eğitim 995, doğrulama 800, sınama 800 seri)
+  h5_secim.txt          L2 ve çekimser eşik seçimi (eğitim -> doğrulama)
+  h5_maske_secimi.txt   seçim hattında v2 mi v3 mü (doğrulama; v2 kaldı)
+  h5_sinama.txt         sınama serilerinde tek ölçüm: baz yöntemler, risk–kapsam, ablasyon, gece, hata analizi
+  h6_dayaniklilik.txt   σ = 10, γ = 0,7 ve γ = 1,5 altında seçim değişimi
+  h6_risk_kapsam.png    risk–kapsam eğrisi (tüm çiftler)
+
+Kişili seriler (H4/H7; kontrollü çekim, 7 seri × 21 kare; fotoğraflar raporlanmaz)
+  h7_kisi_secimi.txt          ilk ölçüm: eski ve tam çözünürlükte yüz arama
+  h7_kisi_secimi_kural.txt    + kişili seri kuralı
+  h7_kisi_secimi_son.txt      + göreli göz açıklığı (kısık göz)
+  h7_kisi_secimi_final2.txt   RAPORLANAN: son hâl (arka plan yüzleri elenmiş, tek sahte yüze karşı koruma)
+  h7_kisi_secimi_final.txt    koruma eklenmeden önceki ara ölçüm
+  Not: kural ve %80 kısık eşiği bu serilere bakılarak tasarlandı; sonuçlar bağımsız sınama değildir.
+  h7_kural_dogrulama.txt      kuralın Photo Triage doğrulama çiftlerine etkisi (sınamaya dokunulmadı)
+
+Ağız/ifade kesin elemesi (18.12.2026)
+  h7_agiz_dagilim.txt         ağız ölçümlerinin dağılımı (kontrollü çekim, CEW) ve kullanıcı yüklemesi; eşiklerin dayanağı
+  h7_kisi_secimi_agiz.txt     kişili seri ölçümü, ağız elemesi eklenmiş beşinci yapılandırma (gerileme yok)
+  h7_agiz_dogrulama.txt       Photo Triage doğrulama: elenen kare ile elenmeyen kare çiftlerinde insan tercihi
+  h7_agiz_dogrulama_bt.txt    aynı çiftlerde Bradley–Terry ile karşılaştırma ve elemenin genel etkisi
+  h6_guven_dogrulama.txt      H6: skor farkı yerine 15 güven ölçüsü seçeneği, yalnızca doğrulamada (sınamaya dokunulmadı)

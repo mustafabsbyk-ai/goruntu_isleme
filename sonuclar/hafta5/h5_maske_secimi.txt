@@ -1,0 +1,4 @@
+v2: en iyi L2 3; doğrulama ≥%70 65.2%, tüm çiftler 61.0%
+v3: en iyi L2 100; doğrulama ≥%70 64.8%, tüm çiftler 60.4%
+
+v3 − v2: -0.4 puan -> seçim hattında v2 kalır (kural: ≥ +1 puan).

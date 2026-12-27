@@ -1,0 +1,61 @@
+Kontrollü çekim: 7 seri, 147 kare; ağırlıklar: eğitilmiş
+
+eski: yüz yalnızca çalışma boyutunda (1024 px)
+  (a) P1 (göz açık, kameraya bakış) ile kusurlu poz, iki karelik seri:
+      kusurlu poz         P1 seçildi  çekimser  yanlış   n
+      göz kapalı               79.4%     11.1%    9.5%  63
+      aşağı bakış              76.2%      4.8%   19.0%  63
+      sağa bakış               68.3%     11.1%   20.6%  63
+      sola bakış               69.8%      7.9%   22.2%  63
+      baş dönük                68.3%     23.8%    7.9%  63
+      yarı kapalı göz          54.0%     25.4%   20.6%  63
+      toplam                   69.3%     14.0%   16.7%  378   (karar verilenlerde doğruluk 80.6%)
+  (b) tüm seri: birinci sıradaki kare P1 olan seri 6/7 (şans %14,3); K01-G→sağa bakış, K01-Y→P1, K02-Y→P1, K03-Y→P1, K04-Y→P1, K05-Y→P1, K06-Y→P1
+
+yeni yüz arama: küçük yüzler tam çözünürlükte aranır
+  (a) P1 (göz açık, kameraya bakış) ile kusurlu poz, iki karelik seri:
+      kusurlu poz         P1 seçildi  çekimser  yanlış   n
+      göz kapalı               84.1%      6.3%    9.5%  63
+      aşağı bakış              81.0%      1.6%   17.5%  63
+      sağa bakış               79.4%      0.0%   20.6%  63
+      sola bakış               82.5%      1.6%   15.9%  63
+      baş dönük                92.1%      1.6%    6.3%  63
+      yarı kapalı göz          58.7%     20.6%   20.6%  63
+      toplam                   79.6%      5.3%   15.1%  378   (karar verilenlerde doğruluk 84.1%)
+  (b) tüm seri: birinci sıradaki kare P1 olan seri 7/7 (şans %14,3); K01-G→P1, K01-Y→P1, K02-Y→P1, K03-Y→P1, K04-Y→P1, K05-Y→P1, K06-Y→P1
+
+yeni yüz arama + kişili seri kuralı (gözü açık/kameraya bakan kare önce)
+  (a) P1 (göz açık, kameraya bakış) ile kusurlu poz, iki karelik seri:
+      kusurlu poz         P1 seçildi  çekimser  yanlış   n
+      göz kapalı               96.8%      1.6%    1.6%  63
+      aşağı bakış             100.0%      0.0%    0.0%  63
+      sağa bakış              100.0%      0.0%    0.0%  63
+      sola bakış               95.2%      1.6%    3.2%  63
+      baş dönük               100.0%      0.0%    0.0%  63
+      yarı kapalı göz          66.7%     20.6%   12.7%  63
+      toplam                   93.1%      4.0%    2.9%  378   (karar verilenlerde doğruluk 97.0%)
+  (b) tüm seri: birinci sıradaki kare P1 olan seri 7/7 (şans %14,3); K01-G→P1, K01-Y→P1, K02-Y→P1, K03-Y→P1, K04-Y→P1, K05-Y→P1, K06-Y→P1
+
++ göreli göz açıklığı (serinin en açık gözünün %80'inin altı: kısık)
+  (a) P1 (göz açık, kameraya bakış) ile kusurlu poz, iki karelik seri:
+      kusurlu poz         P1 seçildi  çekimser  yanlış   n
+      göz kapalı              100.0%      0.0%    0.0%  63
+      aşağı bakış             100.0%      0.0%    0.0%  63
+      sağa bakış              100.0%      0.0%    0.0%  63
+      sola bakış               95.2%      1.6%    3.2%  63
+      baş dönük               100.0%      0.0%    0.0%  63
+      yarı kapalı göz          96.8%      1.6%    1.6%  63
+      toplam                   98.7%      0.5%    0.8%  378   (karar verilenlerde doğruluk 99.2%)
+  (b) tüm seri: birinci sıradaki kare P1 olan seri 7/7 (şans %14,3); K01-G→P1, K01-Y→P1, K02-Y→P1, K03-Y→P1, K04-Y→P1, K05-Y→P1, K06-Y→P1
+
++ ağız/ifade kesin elemesi (yamuk ya da konuşurken açık ağız)
+  (a) P1 (göz açık, kameraya bakış) ile kusurlu poz, iki karelik seri:
+      kusurlu poz         P1 seçildi  çekimser  yanlış   n
+      göz kapalı              100.0%      0.0%    0.0%  63
+      aşağı bakış             100.0%      0.0%    0.0%  63
+      sağa bakış              100.0%      0.0%    0.0%  63
+      sola bakış               95.2%      1.6%    3.2%  63
+      baş dönük               100.0%      0.0%    0.0%  63
+      yarı kapalı göz          96.8%      1.6%    1.6%  63
+      toplam                   98.7%      0.5%    0.8%  378   (karar verilenlerde doğruluk 99.2%)
+  (b) tüm seri: birinci sıradaki kare P1 olan seri 7/7 (şans %14,3); K01-G→P1, K01-Y→P1, K02-Y→P1, K03-Y→P1, K04-Y→P1, K05-Y→P1, K06-Y→P1

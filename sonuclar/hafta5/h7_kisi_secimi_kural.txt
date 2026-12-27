@@ -1,0 +1,37 @@
+Kontrollü çekim: 7 seri, 147 kare; ağırlıklar: eğitilmiş
+
+eski: yüz yalnızca çalışma boyutunda (1024 px)
+  (a) P1 (göz açık, kameraya bakış) ile kusurlu poz, iki karelik seri:
+      kusurlu poz         P1 seçildi  çekimser  yanlış   n
+      göz kapalı               79.4%     11.1%    9.5%  63
+      aşağı bakış              76.2%      4.8%   19.0%  63
+      sağa bakış               68.3%     11.1%   20.6%  63
+      sola bakış               69.8%      7.9%   22.2%  63
+      baş dönük                68.3%     23.8%    7.9%  63
+      yarı kapalı göz          54.0%     25.4%   20.6%  63
+      toplam                   69.3%     14.0%   16.7%  378   (karar verilenlerde doğruluk 80.6%)
+  (b) tüm seri: birinci sıradaki kare P1 olan seri 4/7 (şans %14,3); K01-G→sağa bakış, K01-Y→P1, K02-Y→P1, K03-Y→yarı kapalı göz, K04-Y→P1, K05-Y→P1, K06-Y→yarı kapalı göz
+
+yeni yüz arama: küçük yüzler tam çözünürlükte aranır
+  (a) P1 (göz açık, kameraya bakış) ile kusurlu poz, iki karelik seri:
+      kusurlu poz         P1 seçildi  çekimser  yanlış   n
+      göz kapalı               92.1%      7.9%    0.0%  63
+      aşağı bakış              96.8%      3.2%    0.0%  63
+      sağa bakış               82.5%     17.5%    0.0%  63
+      sola bakış               87.3%     12.7%    0.0%  63
+      baş dönük                85.7%      4.8%    9.5%  63
+      yarı kapalı göz          31.7%     54.0%   14.3%  63
+      toplam                   79.4%     16.7%    4.0%  378   (karar verilenlerde doğruluk 95.2%)
+  (b) tüm seri: birinci sıradaki kare P1 olan seri 3/7 (şans %14,3); K01-G→yarı kapalı göz, K01-Y→P1, K02-Y→göz kapalı, K03-Y→P1, K04-Y→yarı kapalı göz, K05-Y→P1, K06-Y→yarı kapalı göz
+
+yeni yüz arama + kişili seri kuralı (gözü açık/kameraya bakan kare önce)
+  (a) P1 (göz açık, kameraya bakış) ile kusurlu poz, iki karelik seri:
+      kusurlu poz         P1 seçildi  çekimser  yanlış   n
+      göz kapalı               96.8%      3.2%    0.0%  63
+      aşağı bakış             100.0%      0.0%    0.0%  63
+      sağa bakış              100.0%      0.0%    0.0%  63
+      sola bakış               96.8%      3.2%    0.0%  63
+      baş dönük               100.0%      0.0%    0.0%  63
+      yarı kapalı göz          31.7%     54.0%   14.3%  63
+      toplam                   87.6%     10.1%    2.4%  378   (karar verilenlerde doğruluk 97.4%)
+  (b) tüm seri: birinci sıradaki kare P1 olan seri 3/7 (şans %14,3); K01-G→yarı kapalı göz, K01-Y→P1, K02-Y→göz kapalı, K03-Y→P1, K04-Y→yarı kapalı göz, K05-Y→P1, K06-Y→yarı kapalı göz

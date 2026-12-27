@@ -1,0 +1,11 @@
+Sınama ölçümünden sonraki denetimler (25.12.2026). Photo Triage sınama serilerine dokunulmadı.
+
+  h6_tam_sistem.txt    tam sistem (kural katmanı + BT) ile insan tercihi uyumu, 800 doğrulama serisi; JPEG, küçültme ve
+                       karışık çözünürlükte seçim değişimi, 250 seri (scripts/h6_tam_sistem.py)
+  h6_telefon.txt       kontrollü çekimde bilinen kusurların ayırt edilmesi (scripts/h6_telefon.py)
+  h6_kisi_secimi.txt   kişili seri ölçümünün güncel kodla yinelenmesi (scripts/eval_kisi_secimi.py); hafta5/h7_kisi_secimi_*
+                       dosyalarının yerine RAPORLANAN sonuç budur
+
+Not: netlik, hareket ve kompozisyonun ölçüm bölgesi yalnızca çalışma boyutunda bulunan yüzlerden kurulur
+(features.py, roi_faces). Tam çözünürlükte bulunan küçük yüzler bölgeye katıldığında doğrulama doğruluğu (>= %70)
+%65,4 yerine %63,0 oluyordu; ağırlıklar bu tanımla öğrenilmediğinden düzeltildi.

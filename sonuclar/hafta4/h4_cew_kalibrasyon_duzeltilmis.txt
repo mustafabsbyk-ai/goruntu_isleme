@@ -1,0 +1,9 @@
+
+grup                       n  MediaPipe açık/kapalı/belirsiz   MP doğr.  Haar açık/kapalı/belirsiz  Haar doğr.
+açık                    1231  1132/32/67                          92.0%  838/248/145                     68.1%
+kapalı                  1192  108/902/182                         75.7%  269/789/134                     66.2%
+MediaPipe  açık/kapalı ayrımı: doğruluk 93.6% (karar verilen 2174/2423), belirsiz oranı 10.3%
+Haar       açık/kapalı ayrımı: doğruluk 75.9% (karar verilen 2144/2423), belirsiz oranı 11.5%
+MediaPipe üç durumlu genel doğruluk: 83.9%  (n=2423)
+
+En iyi eşikler: EAR_CLOSED=0.12 EAR_OPEN=0.2 BLINK_CLOSED=0.55 BLINK_OPEN=0.35 -> doğruluk 93.7%, kapsam 90.2%  (config.py'ye elle işleyin)

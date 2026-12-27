@@ -1,0 +1,36 @@
+mevcut (0,5·hs_kor + 0,5·tiny32)                             average  hedef≥0.90 eşik 0.482 | geliştirme-sınama saflık 91.6% ± 3.4%  ters saflık 83.9%
+mevcut (0,5·hs_kor + 0,5·tiny32)                             average  hedef≥0.93 eşik 0.465 | geliştirme-sınama saflık 93.1% ± 3.0%  ters saflık 83.4%
+mevcut (0,5·hs_kor + 0,5·tiny32)                             complete hedef≥0.90 eşik 0.534 | geliştirme-sınama saflık 90.8% ± 2.6%  ters saflık 85.2%
+mevcut (0,5·hs_kor + 0,5·tiny32)                             complete hedef≥0.93 eşik 0.499 | geliştirme-sınama saflık 93.2% ± 2.3%  ters saflık 82.4%
+1.00·hs2x2                                                   average  hedef≥0.90 eşik 0.550 | geliştirme-sınama saflık 90.5% ± 5.3%  ters saflık 90.1%
+1.00·hs2x2                                                   average  hedef≥0.93 eşik 0.537 | geliştirme-sınama saflık 93.1% ± 3.1%  ters saflık 89.6%
+1.00·hs2x2                                                   complete hedef≥0.90 eşik 0.589 | geliştirme-sınama saflık 90.5% ± 4.9%  ters saflık 90.1%
+1.00·hs2x2                                                   complete hedef≥0.93 eşik 0.563 | geliştirme-sınama saflık 93.4% ± 3.8%  ters saflık 88.6%
+0.66·hs2x2 + 0.34·tiny32                                     average  hedef≥0.90 eşik 0.562 | geliştirme-sınama saflık 91.7% ± 3.2%  ters saflık 91.8%
+0.66·hs2x2 + 0.34·tiny32                                     average  hedef≥0.93 eşik 0.551 | geliştirme-sınama saflık 93.5% ± 3.4%  ters saflık 90.8%
+0.66·hs2x2 + 0.34·tiny32                                     complete hedef≥0.90 eşik 0.596 | geliştirme-sınama saflık 91.6% ± 3.1%  ters saflık 91.3%
+0.66·hs2x2 + 0.34·tiny32                                     complete hedef≥0.93 eşik 0.574 | geliştirme-sınama saflık 94.3% ± 2.3%  ters saflık 90.5%
+0.82·hs2x2 + 0.18·kaydirmali                                 average  hedef≥0.90 eşik 0.564 | geliştirme-sınama saflık 90.8% ± 3.8%  ters saflık 92.3%
+0.82·hs2x2 + 0.18·kaydirmali                                 average  hedef≥0.93 eşik 0.551 | geliştirme-sınama saflık 92.9% ± 3.8%  ters saflık 91.1%
+0.82·hs2x2 + 0.18·kaydirmali                                 complete hedef≥0.90 eşik 0.603 | geliştirme-sınama saflık 90.7% ± 3.7%  ters saflık 90.9%
+0.82·hs2x2 + 0.18·kaydirmali                                 complete hedef≥0.93 eşik 0.577 | geliştirme-sınama saflık 93.9% ± 2.9%  ters saflık 90.2%
+0.72·hs2x2 + 0.28·hog                                        average  hedef≥0.90 eşik 0.538 | geliştirme-sınama saflık 92.2% ± 4.0%  ters saflık 90.9%
+0.72·hs2x2 + 0.28·hog                                        average  hedef≥0.93 eşik 0.527 | geliştirme-sınama saflık 93.8% ± 3.1%  ters saflık 89.9%
+0.72·hs2x2 + 0.28·hog                                        complete hedef≥0.90 eşik 0.571 | geliştirme-sınama saflık 91.5% ± 4.0%  ters saflık 90.9%
+0.72·hs2x2 + 0.28·hog                                        complete hedef≥0.93 eşik 0.560 | geliştirme-sınama saflık 93.0% ± 3.6%  ters saflık 89.6%
+0.54·hs2x2 + 0.28·tiny32 + 0.19·hog                          average  hedef≥0.90 eşik 0.553 | geliştirme-sınama saflık 93.3% ± 3.5%  ters saflık 92.2%
+0.54·hs2x2 + 0.28·tiny32 + 0.19·hog                          average  hedef≥0.93 eşik 0.543 | geliştirme-sınama saflık 94.8% ± 3.0%  ters saflık 91.1%
+0.54·hs2x2 + 0.28·tiny32 + 0.19·hog                          complete hedef≥0.90 eşik 0.594 | geliştirme-sınama saflık 89.6% ± 3.5%  ters saflık 92.8%
+0.54·hs2x2 + 0.28·tiny32 + 0.19·hog                          complete hedef≥0.93 eşik 0.573 | geliştirme-sınama saflık 93.6% ± 3.4%  ters saflık 91.2%
+0.40·hs2x2 + 0.27·lab + 0.17·tiny32 + 0.05·kaydirmali + 0.12·hog average  hedef≥0.90 eşik 0.525 | geliştirme-sınama saflık 91.0% ± 4.1%  ters saflık 93.0%
+0.40·hs2x2 + 0.27·lab + 0.17·tiny32 + 0.05·kaydirmali + 0.12·hog average  hedef≥0.93 eşik 0.515 | geliştirme-sınama saflık 93.3% ± 4.0%  ters saflık 92.4%
+0.40·hs2x2 + 0.27·lab + 0.17·tiny32 + 0.05·kaydirmali + 0.12·hog complete hedef≥0.90 eşik 0.557 | geliştirme-sınama saflık 90.1% ± 3.8%  ters saflık 92.6%
+0.40·hs2x2 + 0.27·lab + 0.17·tiny32 + 0.05·kaydirmali + 0.12·hog complete hedef≥0.93 eşik 0.536 | geliştirme-sınama saflık 93.5% ± 3.7%  ters saflık 91.3%
+Traceback (most recent call last):
+  File "birlesim.py", line 67, in <module>
+    pickle.dump((configs.keys(), out), open(sys.argv[2], "wb"))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: cannot pickle 'dict_keys' object
+when serializing tuple item 0
+
+[exited with code 1]

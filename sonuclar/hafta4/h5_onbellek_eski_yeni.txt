@@ -1,0 +1,15 @@
+eski: 2581 kare, yeni: 2581 kare, ortak: 2581, yalnız eskide: 0, yalnız yenide: 0
+
+ölçüt              ikisinde tanımlı  değişen  yalnız eskide  yalnız yenide
+sharp_lapvar                   2581        0              0              0
+sharp_tenengrad                2581        0              0              0
+motion_aniso                   2581        0              0              0
+noise_sigma                    2581        0              0              0
+clip_high                      2581        0              0              0
+crushed_dark                   2581        0              0              0
+exposure_dev                   2581        0              0              0
+composition                    2581        0              0              0
+eyes_open                       284        6              1             19
+gaze_center                     271       14              0             21
+lapvar_raw                     2581        0              0              0
+mean_brightness                2581        0              0              0

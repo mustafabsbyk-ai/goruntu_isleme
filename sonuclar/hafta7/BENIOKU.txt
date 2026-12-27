@@ -1,0 +1,15 @@
+Tercih ölçütleriyle genişletilmiş model (26.12.2026). Birinci sınama serilerine dokunulmadı.
+RAPORLANAN sonuçlar h7_bagimsiz* ve adı _son ile biten dosyalardadır:
+
+  h7_bagimsiz.txt              ikinci sınama: hiç kullanılmamış 800 seri, dondurulmuş model, tek ölçüm
+  h7_bagimsiz_plan.txt         ölçüm planı; seri listesiyle birlikte sonuçtan önce kaydedildi (6cb21a9). Sonradan
+                               yalnızca indirme kodu düzeltildi (zip ve PNG içerik), ölçüm ve özet kodu değişmedi
+  h7_bagimsiz_denetim.txt      ana sayıların proje fonksiyonları kullanılmadan yeniden hesabı
+
+  h7_tercih_secim_son.txt      L2 ve çekimser eşik seçimi, doğrulama ve 10 katlı çapraz doğrulama
+  h7_tam_sistem_son.txt        kurallarla birlikte tam sistem ve bozulma dayanıklılığı (doğrulama)
+  h7_telefon_son.txt           telefon fotoğraflarında bilinen kusurlar (scripts/h6_telefon.py)
+  h7_kesif_olcut_secimi.txt    85 aday ölçütten seçim; seçim çapraz doğrulamanın içinde (scripts/h7_kesif)
+
+Ara sürümler: _son içermeyen dosyalar. İlk sürümde renklilik, entropi ve yeniden bulanıklaştırma ölçütlerini gürültü
+artırıyordu (telefonda gürültülü kopya 42'de 34 kez seçildi); gürültünün katkısı çıkarılarak düzeltildi.

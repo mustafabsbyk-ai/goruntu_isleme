@@ -1,0 +1,29 @@
+800 seri, 2134 kare, 2233 çift; model: weights_tercih3.json
+
+uyum ≥ %70: 1300 çift, 590 seri; insan çoğunluğu 84.6%
+  genişletilmiş   69.7% [66.3%, 72.9%]
+  ilk model       65.2% [61.7%, 68.4%]
+  ham netlik      62.1% [58.3%, 65.5%]
+  tam sistem      67.5% [64.1%, 70.8%]
+  ilk model, tam  64.3% [61.0%, 67.6%]
+  genişletilmiş − ham netlik: +7.6 [+3.8, +11.5]
+  genişletilmiş − ilk model: +4.5 [+1.1, +8.0]
+  tam sistem − genişletilmiş: -2.2 [-4.2, -0.2]
+  tam sistem − ham netlik: +5.5 [+1.6, +9.3]
+  tam sistem − ilk model, tam: +3.2 [+0.4, +5.9]
+  %80 kapsamda 69.7% → 73.4% (+3.7 puan)
+
+tüm çiftler: 2217 çift, 800 seri; insan çoğunluğu 74.5%
+  genişletilmiş   63.2% [60.5%, 66.0%]
+  ilk model       60.2% [57.4%, 62.9%]
+  ham netlik      58.5% [55.7%, 61.2%]
+  tam sistem      61.4% [58.6%, 64.2%]
+  ilk model, tam  59.4% [56.5%, 62.2%]
+  genişletilmiş − ham netlik: +4.8 [+2.0, +7.6]
+  genişletilmiş − ilk model: +3.1 [+0.5, +5.6]
+  tam sistem − genişletilmiş: -1.8 [-3.3, -0.4]
+  tam sistem − ham netlik: +2.9 [+0.1, +5.7]
+  tam sistem − ilk model, tam: +2.0 [-0.0, +4.1]
+  %80 kapsamda 63.2% → 65.9% (+2.7 puan)
+
+tek kare önerilen seri oranı (eşik 0.52): 77.8%

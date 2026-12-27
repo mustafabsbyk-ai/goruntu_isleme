@@ -1,0 +1,67 @@
+OK   5.1 K=40 saflık: %88,6 ± 4,1
+OK   5.1 K=40 ters: %84,4
+OK   5.1 K=100 saflık: %94,5 ± 2,0
+OK   5.1 K=100 ters: %75,0
+OK   6.4 v2 eşik: 0,54
+OK   6.4 v1 eşik: 0,45
+OK   7.3 v3 eşik: 0,52
+OK   7.2 aday çift: 497.732
+OK   7.2 aynı ≥15: %71,3
+OK   7.2 yabancı ≥15: %0,32
+OK   6.3 v1 ince ızgara saflık: %93,1 ± 3,0
+OK   6.3 v1 ince ızgara ters: %83,4
+OK   6.3 2×2 HSV saflık: %93,1 ± 3,1
+OK   6.3 2×2 HSV ters: %89,6
+OK   6.3 2×2+gri saflık: %93,5 ± 3,4
+OK   6.3 2×2+gri ters: %90,8
+OK   6.3 2×2+kaydırmalı saflık: %92,9 ± 3,8
+OK   6.3 2×2+kaydırmalı ters: %91,1
+OK   6.3 2×2+hog saflık: %93,8 ± 3,1
+OK   6.3 2×2+hog ters: %89,9
+OK   6.3 v2 saflık: %94,8 ± 3,0
+OK   6.3 v2 ters: %91,1
+OK   6.3 tümü saflık: %93,3 ± 4,0
+OK   6.3 tümü ters: %92,4
+OK   6.1 hs_korelasyon (mevcut) AUC: 0,937
+OK   6.1 hs_korelasyon (mevcut) oran: %19,7
+OK   6.1 hs_bhattacharyya AUC: 0,955
+OK   6.1 hs_bhattacharyya oran: %12,1
+OK   6.1 hs2x2_bhattacharyya AUC: 0,964
+OK   6.1 hs2x2_bhattacharyya oran: %7,2
+OK   6.1 lab_bhattacharyya AUC: 0,947
+OK   6.1 lab_bhattacharyya oran: %15,2
+OK   6.1 tiny32_L1 (mevcut) AUC: 0,883
+OK   6.1 tiny32_L1 (mevcut) oran: %36,4
+OK   6.1 tiny16_L1 AUC: 0,883
+OK   6.1 tiny16_L1 oran: %37,5
+OK   6.1 tiny32_ncc AUC: 0,852
+OK   6.1 tiny32_ncc oran: %44,0
+OK   6.1 kaydirmali_ncc_32±4 AUC: 0,869
+OK   6.1 kaydirmali_ncc_32±4 oran: %42,0
+OK   6.1 hog_4x4x8 AUC: 0,857
+OK   6.1 hog_4x4x8 oran: %52,0
+OK   6.1 mevcut_birlesik AUC: 0,967
+OK   6.1 mevcut_birlesik oran: %8,0
+OK   3.3 EXIF: 7.238 görüntünün yalnızca 10'unda
+OK   7.1 EXIF: 7.238 görüntüden 10'unda
+OK   5.2 seri no farkı: 1.059
+OK   6.1 v2 AUC: 0,980
+OK   6.1 v2 oran: %3,5
+OK   5.2 seri içi >0.5: %28'
+OK   5.2 ortanca: 0,38
+OK   5.2 yabancı <0.5: %1,2
+OK   8 calisma3/sinama v1 K=40: %88,3 ± 4,9 / %84,6 ± 4,8
+OK   8 calisma3/sinama v1 K=40: %93,6 ± 3,1 / %81,5 ± 4,8
+OK   8 calisma3/sinama v2 K=40: %93,9 ± 3,2 / %91,7 ± 3,1
+OK   8 calisma3/sinama v1 K=100: %80,9 ± 3,9 / %83,8 ± 2,3
+OK   8 calisma3/sinama v1 K=100: %89,4 ± 3,2 / %80,5 ± 2,0
+OK   8 calisma3/sinama v2 K=100: %90,2 ± 2,3 / %91,1 ± 2,1
+OK   8 calisma4/sinama2 v1 K=40: %88,3 ± 3,6 / %82,6 ± 3,7
+OK   8 calisma4/sinama2 v1 K=40: %93,5 ± 2,9 / %79,1 ± 4,8
+OK   8 calisma4/sinama2 v2 K=40: %93,8 ± 2,7 / %89,5 ± 3,1
+OK   8 calisma4/sinama2 v3 K=40: %93,8 ± 3,5 / %93,7 ± 2,3
+OK   8 calisma4/sinama2 v1 K=100: %81,8 ± 2,9 / %82,9 ± 2,3
+OK   8 calisma4/sinama2 v1 K=100: %89,4 ± 2,3 / %79,2 ± 2,7
+OK   8 calisma4/sinama2 v2 K=100: %88,7 ± 2,3 / %90,3 ± 1,8
+OK   8 calisma4/sinama2 v3 K=100: %89,7 ± 2,1 / %94,6 ± 1,7
+OK   şekil = h2_v1_v2_v3_odunlesim_duzeltilmis.png: 

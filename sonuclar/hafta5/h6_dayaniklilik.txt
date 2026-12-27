@@ -1,0 +1,4 @@
+bozulma                       seri   değişim oranı   (hedef ≤ %25; tek kareli seriler hariç)
+pt_sinama3_800_noise10         800           13.0%   (rastgele seçimde 58.3%)
+pt_sinama3_800_gamma0.7        800           12.2%   (rastgele seçimde 58.3%)
+pt_sinama3_800_gamma1.5        800           15.5%   (rastgele seçimde 58.3%)

@@ -1,0 +1,15 @@
+BAĞIMSIZ SINAMA PLANI (26.12.2026) - görüntüler indirilmeden ve sonuç görülmeden önce yazıldı
+
+Veri      Etiketli 4.755 Photo Triage serisinden eğitim (995), doğrulama (800) ve ilk sınamada (800) kullanılmamış 2.160
+          seri; içlerinden 2612 tohumuyla rastgele 800 seri (h7_bagimsiz_seriler.txt).
+Model     weights_tercih3.json; dondurulmuş. Ağırlık, eşik, ölçüt ve kural değiştirilmeyecek.
+Ölçüm     Bir kez. Sonuç ne olursa olsun raporlanacak.
+
+Birincil  Genişletilmiş Bradley-Terry modelinin, insanların en az %70'inin uyuştuğu çiftlerdeki doğruluğu ve ham netlikle
+          farkı. Farkın %95 GA alt sınırı 0'ın üstündeyse "netliği anlamlı biçimde geçti" denecek (H5).
+%64,3     İlk modelin ilk sınamadaki değeri başka serilere aittir. Doğruluğun %95 GA alt sınırı 64,3'ün üstündeyse
+          "geçildi" denecek; yalnızca nokta değeri üstündeyse "nokta değeri yüksek, fark kesin değil" denecek.
+          Asıl karşılaştırma, ilk modelin AYNI 800 serideki doğruluğuyla olan farktır.
+İkincil   Tüm çiftler; tam sistem (kurallarla); %80 kapsamda artış (H6 hedefi: tüm çiftlerde en az 3 puan).
+GA        Seri düzeyinde önyükleme, 5.000 yineleme (scripts/h7_bagimsiz.py).
+902daf1218301e6cda2aed40f5ac9b6a678846b0a57fbd858bfa15311ce00503 *weights_tercih3.json

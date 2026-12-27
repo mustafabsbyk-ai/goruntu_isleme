@@ -1,0 +1,34 @@
+Photo Triage doğrulama, 800 seri; model yalnızca eğitimde öğrenildi (L2 = 100)
+  bütün seriler    tüm    2074 çift  tam sistem 62.6%  yalnız BT      64.0%  fark -1.4 [-3.0, +0.0]
+  bütün seriler    tüm    2074 çift  tam sistem 62.6%  ilk model, tam 61.1%  fark +1.5 [-0.7, +3.7]
+  bütün seriler    tüm    2074 çift  tam sistem 62.6%  netlik         58.2%  fark +4.4 [+1.5, +7.2]
+  bütün seriler    ≥%70   1177 çift  tam sistem 68.4%  yalnız BT      70.3%  fark -2.0 [-3.9, +0.0]
+  bütün seriler    ≥%70   1177 çift  tam sistem 68.4%  ilk model, tam 65.6%  fark +2.8 [+0.0, +5.6]
+  bütün seriler    ≥%70   1177 çift  tam sistem 68.4%  netlik         61.6%  fark +6.8 [+3.0, +10.7]
+  kişi yok         tüm    1466 çift  tam sistem 62.1%  yalnız BT      62.8%  fark -0.7 [-1.8, +0.4]
+  kişi yok         tüm    1466 çift  tam sistem 62.1%  ilk model, tam 61.3%  fark +0.9 [-1.9, +3.6]
+  kişi yok         tüm    1466 çift  tam sistem 62.1%  netlik         58.8%  fark +3.3 [+0.1, +6.4]
+  kişi yok         ≥%70    819 çift  tam sistem 67.5%  yalnız BT      69.0%  fark -1.5 [-3.1, +0.1]
+  kişi yok         ≥%70    819 çift  tam sistem 67.5%  ilk model, tam 65.1%  fark +2.4 [-1.2, +6.1]
+  kişi yok         ≥%70    819 çift  tam sistem 67.5%  netlik         61.5%  fark +6.0 [+2.0, +10.1]
+  tek kişi         tüm     351 çift  tam sistem 62.4%  yalnız BT      64.4%  fark -2.0 [-8.3, +4.4]
+  tek kişi         tüm     351 çift  tam sistem 62.4%  ilk model, tam 60.7%  fark +1.7 [-1.5, +4.9]
+  tek kişi         tüm     351 çift  tam sistem 62.4%  netlik         54.4%  fark +8.0 [+0.3, +15.6]
+  tek kişi         ≥%70    209 çift  tam sistem 68.9%  yalnız BT      70.8%  fark -1.9 [-9.4, +6.0]
+  tek kişi         ≥%70    209 çift  tam sistem 68.9%  ilk model, tam 66.0%  fark +2.9 [-1.3, +7.0]
+  tek kişi         ≥%70    209 çift  tam sistem 68.9%  netlik         58.4%  fark +10.5 [-1.0, +22.3]
+  iki ve üstü kişi tüm     257 çift  tam sistem 65.4%  yalnız BT      70.4%  fark -5.1 [-9.6, +0.0]
+  iki ve üstü kişi tüm     257 çift  tam sistem 65.4%  ilk model, tam 60.7%  fark +4.7 [-0.8, +10.0]
+  iki ve üstü kişi tüm     257 çift  tam sistem 65.4%  netlik         59.5%  fark +5.8 [-3.8, +15.8]
+  iki ve üstü kişi ≥%70    149 çift  tam sistem 72.5%  yalnız BT      77.2%  fark -4.7 [-10.7, +1.4]
+  iki ve üstü kişi ≥%70    149 çift  tam sistem 72.5%  ilk model, tam 67.8%  fark +4.7 [-2.7, +12.0]
+  iki ve üstü kişi ≥%70    149 çift  tam sistem 72.5%  netlik         66.4%  fark +6.0 [-4.8, +16.9]
+
+önerilen birinci karenin değiştiği seri oranı
+  gurultu10  150 seri  23.3% [16.7%, 30.0%]   ilk model 21.3%
+  gama0.7    150 seri  18.7% [12.7%, 25.3%]   ilk model 15.3%
+  gama1.5    150 seri  16.7% [10.7%, 22.7%]   ilk model 18.0%
+  jpeg70     150 seri  12.7% [7.3%, 18.0%]   ilk model 14.7%
+  jpeg30     150 seri  16.0% [10.0%, 22.0%]   ilk model 22.0%
+  yari       150 seri  20.7% [14.7%, 27.3%]   ilk model 26.7%
+  karisik    150 seri  20.7% [14.7%, 27.3%]   ilk model 22.0%

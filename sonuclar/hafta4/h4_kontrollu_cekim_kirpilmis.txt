@@ -1,0 +1,24 @@
+Yüz kırpma yöntemi: {'sabit_bolge': 64, 'haar_profil': 17, 'haar_onden': 66}
+
+grup                       n  MediaPipe açık/kapalı/belirsiz   MP doğr.  Haar açık/kapalı/belirsiz  Haar doğr.
+P1 acik                   21  19/0/2                              90.5%  21/0/0                         100.0%
+P2 kapali                 21  0/20/1                              95.2%  1/17/3                          81.0%
+P3 acik_asagi             21  3/15/3                              14.3%  4/15/2                          19.0%
+P4 acik_sag               21  21/0/0                             100.0%  16/3/2                          76.2%
+P5 acik_sol               21  19/0/2                              90.5%  17/4/0                          81.0%
+P6 belirsiz_bas_donuk     21  4/0/17                              81.0%  11/8/2                           9.5%
+P7 belirsiz_yari_kapali   21  7/6/8                               38.1%  14/5/2                           9.5%
+MediaPipe  açık/kapalı ayrımı: doğruluk 84.5% (karar verilen 97/105), belirsiz oranı 7.6%
+Haar       açık/kapalı ayrımı: doğruluk 76.5% (karar verilen 98/105), belirsiz oranı 6.7%
+MediaPipe üç durumlu genel doğruluk: 72.8%  (n=147)
+
+Gözlük durumuna göre:
+
+grup                       n  MediaPipe açık/kapalı/belirsiz   MP doğr.  Haar açık/kapalı/belirsiz  Haar doğr.
+G                         21  10/7/4                              66.7%  3/18/0                          28.6%
+Y                        126  63/34/29                            73.8%  81/34/11                        57.9%
+MediaPipe  açık/kapalı ayrımı: doğruluk 84.5% (karar verilen 97/105), belirsiz oranı 7.6%
+Haar       açık/kapalı ayrımı: doğruluk 76.5% (karar verilen 98/105), belirsiz oranı 6.7%
+MediaPipe üç durumlu genel doğruluk: 72.8%  (n=147)
+
+En iyi eşikler: EAR_CLOSED=0.12 EAR_OPEN=0.2 BLINK_CLOSED=0.45 BLINK_OPEN=0.25 -> doğruluk 85.1%, kapsam 96.2%  (config.py'ye elle işleyin)

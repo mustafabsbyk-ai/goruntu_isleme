@@ -1,0 +1,15 @@
+(a) Sentetik doğrusal hareket bulanıklığı, CERTH net görüntüleri (630 görüntü)
+    özgün görüntülerde anizotropi ortancası 0.170; eşik 0.35 ile yanlış alarm oranı 15.9%
+     uzunluk  aniz. ort.   tespit     AUC   yön hatası ortanca  ≤15° oranı
+         9px       0.357    51.3%   0.792                9.0°       67.6%
+        15px       0.499    81.1%   0.898                6.5°       79.0%
+        25px       0.562    89.0%   0.934                5.1°       86.5%
+
+(b) Kaynak ayrımı, CUHK odak görüntüleri, konu = gt net bölgesi (701 görüntü × 3 koşul, L = 15 px)
+    gerçek \ tahmin                      yok    kamera titremesi       konu hareketi  arka plan hareketi             karışık  doğruluk
+    yok                                  504                  35                  65                  87                  10     71.9%
+    kamera titremesi                     114                 314                 200                  60                  13     44.8%
+    konu hareketi                        179                  71                 381                  36                  34     54.4%
+    genel doğruluk 57.0%
+
+(c) CUHK gerçek görüntüler, gt bulanık bölgesinde anizotropi: hareket (296) ortanca 0.537, odak (704) ortanca 0.197; AUC 0.799; eşik 0.35 ile hareket görüntülerinde tespit 66.9%, odak görüntülerinde yanlış alarm 19.2%

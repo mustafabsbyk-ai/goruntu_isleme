@@ -1,0 +1,6 @@
+Pozlama kuralı (config.CLIP_RULE = 0,20) eklendikten sonraki ölçümler. RAPORLANAN sonuçlar bu dosyalardadır.
+
+  h6_pozlama_kurali.txt               eşik seçimi (yalnızca eğitim) ve denetimi (doğrulama); scripts/h6_pozlama_kurali.py
+  h6_tam_sistem_pozlama_kurali.txt    h6_tam_sistem.txt'nin kurallı yinelenmesi. Kırpılma farkı 20 puanı aşmayan seriler
+                                      kuraldan etkilenmediği için önceki ölçümden aktarıldı; 32 seri-koşul yeniden ölçüldü
+  h6_telefon_pozlama_kurali.txt       h6_telefon.txt'nin kurallı yinelenmesi

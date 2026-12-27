@@ -1,0 +1,6 @@
+CUHK odak bulanıklığı gt kutbu denetimi (beyaz ve siyah bölgelerdeki ortalama Laplace enerjisinin log oranı)
+704 görüntünün 5'inde beyaz (bulanık) bölgenin enerjisi daha yüksek. Görsel inceleme:
+  out_of_focus0508, out_of_focus0509: etiket ters (beyaz bölge net konuyu gösteriyor)
+  out_of_focus0701: etiket doğru; arka plandaki afiş yazıları keskin
+  out_of_focus0350, out_of_focus0375: oran sıfıra yakın; belirgin bir sorun yok
+Sonuçlar bu görüntüler dahil verilmiştir.

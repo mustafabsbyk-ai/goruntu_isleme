@@ -1,0 +1,12 @@
+yöntem: v3
+967 seri, 2555 görüntü (seri başına ortalama 2.64)
+K=  10  ort. kare    26.1  seçilen eşik 0.55  saflık 94.4%  ters saflık 95.6%
+K=  20  ort. kare    52.5  seçilen eşik 0.55  saflık 94.1%  ters saflık 96.8%
+K=  40  ort. kare   108.0  seçilen eşik 0.53  saflık 93.6%  ters saflık 93.8%
+K=  70  ort. kare   185.7  seçilen eşik 0.51  saflık 94.6%  ters saflık 94.2%
+K= 100  ort. kare   261.9  seçilen eşik 0.50  saflık 94.1%  ters saflık 93.8%
+K= 150  ort. kare   394.3  seçilen eşik 0.49  saflık 94.5%  ters saflık 92.8%
+K= 200  ort. kare   525.7  seçilen eşik 0.49  saflık 93.7%  ters saflık 92.8%
+K= 300  ort. kare   795.0  seçilen eşik 0.48  saflık 93.5%  ters saflık 92.3%
+
+uydurulan kural: t(N) = 0.6327 − 0.0231 · ln N   (en büyük artık 0.0088; ölçülen N aralığı 26–795)

@@ -1,0 +1,39 @@
+L2 taraması (eğitim → doğrulama)
+  L2     3: tüm 63.9%, ≥%70 69.9%, ölçüt 14
+  L2    10: tüm 64.0%, ≥%70 70.0%, ölçüt 14
+  L2    30: tüm 64.0%, ≥%70 70.1%, ölçüt 14
+  L2   100: tüm 64.0%, ≥%70 70.3%, ölçüt 14
+  L2   300: tüm 63.5%, ≥%70 69.8%, ölçüt 15
+  L2  1000: tüm 63.0%, ≥%70 69.1%, ölçüt 17
+seçilen L2: 100
+
+ağırlıklar (eğitim)
+  gülümseme                       +0.115
+  orta bölge netliği (Sobel)      +0.093
+  göz kırpma katsayısı            -0.082
+  çizgi yoğunluğu (Hough)         -0.066
+  renklilik                       +0.055
+  yakınlık (ORB ölçeği)           +0.048
+  yarı ölçek netliği (Laplace)    +0.041
+  konunun dikey konumu            +0.037
+  histogram entropisi             +0.030
+  netlik (Laplace)                +0.029
+  yeniden bulanıklaştırma oranı   -0.027
+  hareket bulanıklığı             -0.023
+  görünen yüz sayısı              +0.012
+  kompozisyon                     +0.011
+çıkarılanlar (işaret tutarsız): netlik (Sobel/Tenengrad), gürültü, kırpılmış parlak bölge, kurtarılamaz karanlık, pozlama sapması, göz durumu, bakış yönü
+
+doğrulama
+                tüm çiftler    2074 çift  genişletilmiş 64.0%  ilk model 61.0%  fark +3.1 [+0.5, +5.7]
+                tüm çiftler    2074 çift  genişletilmiş 64.0%  ham netlik 58.8%  fark +5.2 [+2.3, +8.1]
+                uyum ≥ %70     1177 çift  genişletilmiş 70.3%  ilk model 65.2%  fark +5.1 [+1.6, +8.6]
+                uyum ≥ %70     1177 çift  genişletilmiş 70.3%  ham netlik 62.2%  fark +8.0 [+4.0, +12.0]
+%80 çift kapsamına karşılık gelen çekimser eşik: 0.520; doğruluk 64.0% → 66.5%
+bu eşikte tek kare önerilen seri oranı: 74.5%
+
+10 katlı çapraz doğrulama (eğitim+doğrulama)
+                tüm çiftler    4547 çift  genişletilmiş 62.9%  ilk model 59.4%  fark +3.6 [+1.9, +5.2]
+                tüm çiftler    4547 çift  genişletilmiş 62.9%  ham netlik 58.5%  fark +4.4 [+2.5, +6.4]
+                uyum ≥ %70     2548 çift  genişletilmiş 68.4%  ilk model 62.9%  fark +5.5 [+3.1, +7.9]
+                uyum ≥ %70     2548 çift  genişletilmiş 68.4%  ham netlik 62.2%  fark +6.2 [+3.5, +9.0]

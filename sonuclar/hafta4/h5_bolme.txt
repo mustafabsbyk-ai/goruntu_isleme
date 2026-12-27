@@ -1,0 +1,9 @@
+Bölme yazıldı: sonuclar\hafta4\h5_bolme.csv
+
+bölüm        seri   kare   çift   uyum≥%70  önbellek kapsamı
+egitim        995   2581   2487       1371        995/995 seri
+dogrulama     800   2102   2087       1177        800/800 seri
+sinama        800   2115   2126       1216        800/800 seri
+toplam       2595   6798   6700       3764
+
+Denetimler: bölümler ayrık; her serinin tercih çifti var; çiftlerin tüm kareleri klasörde.

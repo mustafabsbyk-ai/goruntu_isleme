@@ -1,0 +1,12 @@
+bilesen,auc,yabanci_cift_orani
+hs_korelasyon (mevcut),0.9372,19.69
+hs_bhattacharyya,0.9546,12.14
+hs2x2_bhattacharyya,0.9636,7.15
+lab_bhattacharyya,0.9471,15.23
+tiny32_L1 (mevcut),0.8833,36.37
+tiny16_L1,0.8827,37.50
+tiny32_ncc,0.8519,43.97
+kaydirmali_ncc_32±4,0.8688,42.00
+hog_4x4x8,0.8575,52.04
+mevcut_birlesik,0.9675,8.03
+v2_birlesik (proje kodu),0.9799,3.47

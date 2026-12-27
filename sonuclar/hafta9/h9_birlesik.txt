@@ -1,0 +1,59 @@
+h7_bagimsiz: 800 seri, 2134 kare, 2217 çift (oy eşitliği hariç)
+ uyum ≥ %70: 1300 çift; insan çoğunluğu 84.6
+  genişletilmiş   +69.69 [+66.27, +72.97]
+  ilk model       +65.15 [+61.71, +68.41]
+  ham netlik      +62.08 [+58.32, +65.50]
+  netlik farkı    +7.62 [+3.80, +11.45]
+  ilk model farkı +4.54 [+1.06, +8.05]
+  artış           +3.67 [+2.29, +5.09]
+  atlanan %20 çiftte doğruluk 55.00
+ tüm çiftler: 2217 çift; insan çoğunluğu 74.5
+  genişletilmiş   +63.24 [+60.48, +65.95]
+  ilk model       +60.17 [+57.35, +62.89]
+  ham netlik      +58.46 [+55.65, +61.13]
+  netlik farkı    +4.78 [+1.99, +7.52]
+  ilk model farkı +3.07 [+0.53, +5.59]
+  artış           +2.66 [+1.60, +3.85]
+  atlanan %20 çiftte doğruluk 52.60
+
+h9_ucuncu: 1360 seri, 3590 kare, 3587 çift (oy eşitliği hariç)
+ uyum ≥ %70: 2004 çift; insan çoğunluğu 84.9
+  genişletilmiş   +70.26 [+67.81, +72.73]
+  ilk model       +64.87 [+62.47, +67.29]
+  ham netlik      +61.93 [+59.25, +64.81]
+  son sistem      +69.01 [+66.57, +71.34]
+  netlik farkı    +8.33 [+5.38, +11.38]
+  ilk model farkı +5.39 [+2.86, +7.90]
+  artış           +4.16 [+2.84, +5.24]
+  son − geniş.    -1.25 [-2.87, +0.28]
+  son − netlik    +7.09 [+3.87, +10.29]
+  atlanan %20 çiftte doğruluk 53.62
+ tüm çiftler: 3587 çift; insan çoğunluğu 73.8
+  genişletilmiş   +63.84 [+61.98, +65.81]
+  ilk model       +59.94 [+58.01, +61.95]
+  ham netlik      +58.46 [+56.34, +60.50]
+  son sistem      +63.14 [+61.24, +65.00]
+  netlik farkı    +5.38 [+3.10, +7.76]
+  ilk model farkı +3.90 [+1.97, +5.76]
+  artış           +2.71 [+1.89, +3.58]
+  son − geniş.    -0.70 [-2.01, +0.52]
+  son − netlik    +4.68 [+2.32, +7.10]
+  atlanan %20 çiftte doğruluk 53.00
+
+birleşik: 2160 seri, 5724 kare, 5804 çift (oy eşitliği hariç)
+ uyum ≥ %70: 3304 çift; insan çoğunluğu 84.7
+  genişletilmiş   +70.04 [+68.09, +71.94]
+  ilk model       +64.98 [+62.93, +66.95]
+  ham netlik      +61.99 [+59.81, +64.17]
+  netlik farkı    +8.05 [+5.65, +10.41]
+  ilk model farkı +5.05 [+3.01, +7.08]
+  artış           +3.93 [+3.03, +4.81]
+  atlanan %20 çiftte doğruluk 54.31
+ tüm çiftler: 5804 çift; insan çoğunluğu 74.1
+  genişletilmiş   +63.61 [+61.95, +65.27]
+  ilk model       +60.03 [+58.44, +61.64]
+  ham netlik      +58.46 [+56.78, +60.09]
+  netlik farkı    +5.15 [+3.36, +6.93]
+  ilk model farkı +3.58 [+2.12, +5.06]
+  artış           +2.73 [+2.05, +3.38]
+  atlanan %20 çiftte doğruluk 52.71

@@ -1,0 +1,16 @@
+uyum ≥ %70: 1300 çift
+  genişletilmiş           69.69
+  ham netlik              62.08
+  ilk kare                52.00
+  varsayılan ağırlıklar   64.85
+  fark (ham netlik): +7.6 [+3.6, +11.5]
+  fark (ilk kare): +17.7 [+13.0, +22.3]
+  fark (varsayılan ağırlıklar): +4.8 [+1.1, +8.5]
+tüm çiftler: 2217 çift
+  genişletilmiş           63.24
+  ham netlik              58.46
+  ilk kare                51.33
+  varsayılan ağırlıklar   60.71
+  fark (ham netlik): +4.8 [+2.0, +7.7]
+  fark (ilk kare): +11.9 [+7.9, +15.7]
+  fark (varsayılan ağırlıklar): +2.5 [-0.2, +5.2]

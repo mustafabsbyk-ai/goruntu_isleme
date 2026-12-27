@@ -1,0 +1,6 @@
+Doğrulama: 800 seri, 2087 çift; yüzlü seri 133; kuralın kararı belirlediği çift 190
+                                     tüm çiftler    uyum≥%70
+  Bradley–Terry                            61.0%       65.2%
+  Bradley–Terry + kişili seri kuralı       61.3%       64.9%
+    yalnızca kuralın değiştirdiği çiftler: BT      57.4% (n=190)   64.6% (n=113)
+    aynı çiftler: kural                            60.5% (n=190)   61.1% (n=113)

@@ -1,0 +1,25 @@
+WARNING: Logging before InitGoogle() is written to STDERR
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+
+grup                       n  MediaPipe açık/kapalı/belirsiz   MP doğr.  Haar açık/kapalı/belirsiz  Haar doğr.
+P1 acik                   21  14/0/7                              66.7%  14/0/7                          66.7%
+P2 kapali                 21  1/12/8                              57.1%  1/11/9                          52.4%
+P3 acik_asagi             21  0/13/8                               0.0%  5/9/7                           23.8%
+P4 acik_sag               21  9/3/9                               42.9%  8/2/11                          38.1%
+P5 acik_sol               21  10/0/11                             47.6%  8/2/11                          38.1%
+P6 belirsiz_bas_donuk     21  0/0/21                             100.0%  0/2/19                          90.5%
+P7 belirsiz_yari_kapali   21  7/3/11                              52.4%  4/3/14                          66.7%
+MediaPipe  açık/kapalı ayrımı: doğruluk 72.6% (karar verilen 62/105), belirsiz oranı 41.0%
+Haar       açık/kapalı ayrımı: doğruluk 76.7% (karar verilen 60/105), belirsiz oranı 42.9%
+MediaPipe üç durumlu genel doğruluk: 52.4%  (n=147)
+
+Gözlük durumuna göre:
+
+grup                       n  MediaPipe açık/kapalı/belirsiz   MP doğr.  Haar açık/kapalı/belirsiz  Haar doğr.
+G                         21  1/1/19                              28.6%  0/2/19                          23.8%
+Y                        126  40/30/56                            56.3%  40/27/59                        58.7%
+MediaPipe  açık/kapalı ayrımı: doğruluk 72.6% (karar verilen 62/105), belirsiz oranı 41.0%
+Haar       açık/kapalı ayrımı: doğruluk 76.7% (karar verilen 60/105), belirsiz oranı 42.9%
+MediaPipe üç durumlu genel doğruluk: 52.4%  (n=147)
+
+En iyi eşikler: EAR_CLOSED=0.12 EAR_OPEN=0.2 BLINK_CLOSED=0.45 BLINK_OPEN=0.25 -> doğruluk 75.0%, kapsam 93.8%  (config.py'ye elle işleyin)

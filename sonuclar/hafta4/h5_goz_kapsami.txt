@@ -1,0 +1,5 @@
+Göz ölçütünün (eyes_open) Photo Triage önbelleklerindeki kapsamı (göz eşikleri 0,12/0,20/0,55/0,35)
+egitim      2581 kare, göz ölçütü tanımlı  303 (11.7%); 995 seriden 152 seride en az bir karede tanımlı
+dogrulama   2102 kare, göz ölçütü tanımlı  268 (12.7%); 800 seriden 133 seride en az bir karede tanımlı
+sinama      2115 kare, göz ölçütü tanımlı  268 (12.7%); 800 seriden 133 seride en az bir karede tanımlı
+toplam      6798 kare, göz ölçütü tanımlı  839 (12.3%); 2595 seriden 418 seride

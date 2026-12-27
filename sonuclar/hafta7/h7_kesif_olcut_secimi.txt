@@ -1,0 +1,19 @@
+netlik             çıkarınca 65.8  mevcut+bu grup 65.3
+arka plan          çıkarınca 69.4  mevcut+bu grup 63.0
+hareket            çıkarınca 69.7  mevcut+bu grup 63.0
+gürültü            çıkarınca 69.0  mevcut+bu grup 63.1
+pozlama/kontrast   çıkarınca 69.0  mevcut+bu grup 63.2
+renk               çıkarınca 68.2  mevcut+bu grup 64.1
+kadraj             çıkarınca 68.3  mevcut+bu grup 63.0
+geometri           çıkarınca 68.2  mevcut+bu grup 64.3
+yüz                çıkarınca 67.0  mevcut+bu grup 65.2
+yüzlü çift 710 mevcut/zengin 58.128078817733986 72.41379310344827 yüzsüz 63.912231559290376 68.30065359477125
+6 ölçüt (iç içe seçim) 61.8 67.3 (np.float64(4.356357927786499), array([1.98089585, 6.74243619]))
+8 ölçüt (iç içe seçim) 63.0 68.4 (np.float64(5.376766091051805), array([3.00767278, 7.67055811]))
+10 ölçüt (iç içe seçim) 63.2 68.8 (np.float64(5.847723704866562), array([3.57694928, 8.18402782]))
+12 ölçüt (iç içe seçim) 63.7 69.0 (np.float64(6.004709576138147), array([3.73272257, 8.32363638]))
+15 ölçüt (iç içe seçim) 63.2 68.5 (np.float64(5.4945054945054945), array([3.17329922, 7.83603018]))
+18 ölçüt (iç içe seçim) 63.3 68.7 (np.float64(5.6907378335949765), array([3.35245548, 8.04920097]))
+20 ölçüt (iç içe seçim) 63.1 69.1 (np.float64(6.122448979591836), array([3.66338398, 8.6132297 ]))
+[('ten_merkez', np.float64(0.6811), np.float64(0.109)), ('renklilik', np.float64(0.6775), np.float64(0.083)), ('yuz_gulus', np.float64(0.6746), np.float64(0.222)), ('geo_yakin', np.float64(0.6731), np.float64(0.077)), ('lap1_konu', np.float64(0.6719), np.float64(0.114)), ('cizgi', np.float64(0.6703), np.float64(-0.072)), ('yuz_blink', np.float64(0.6692), np.float64(-0.117)), ('yeniden_bulanik', np.float64(0.6685), np.float64(-0.059)), ('entropi', np.float64(0.6677), np.float64(0.065)), ('motion_aniso', np.float64(0.6673), np.float64(-0.039)), ('konu_y', np.float64(0.6669), np.float64(0.045)), ('yuz_n', np.float64(0.6665), np.float64(0.059)), ('exposure_dev', np.float64(0.6663), np.float64(0.025)), ('lap0_tum', np.float64(0.6662), np.float64(-0.018)), ('sharp_lapvar', np.float64(0.666), np.float64(0.102)), ('lap0_konu', np.float64(0.6658), np.float64(-0.079)), ('sharp_tenengrad', np.float64(0.6656), np.float64(-0.051)), ('tipiklik', np.float64(0.6655), np.float64(-0.029)), ('yuz_boy', np.float64(0.6653), np.float64(0.047)), ('yuz_mx', np.float64(0.6652), np.float64(-0.049))]
+[('ten_merkez', 10), ('renklilik', 10), ('yuz_gulus', 10), ('geo_yakin', 10), ('cizgi', 10), ('konu_y', 10), ('entropi', 10), ('yuz_n', 10), ('yeniden_bulanik', 10), ('yuz_blink', 9), ('lap1_konu', 9), ('tipiklik', 8), ('motion_aniso', 7), ('kenar_mx', 4), ('lap3_ap', 3), ('sinir_kenar', 3), ('exposure_dev', 3), ('yon_entropi', 2), ('lap0_konu', 2), ('lap0_tum', 1), ('konu_fark', 1), ('yuz_blink_min', 1), ('yuz_boy', 1), ('geo_y', 1), ('geo_eslesme', 1), ('lap2_ap', 1), ('ten_ust', 1), ('blok_ust', 1), ('sharp_lapvar', 1)]

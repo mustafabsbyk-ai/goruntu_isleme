@@ -1,0 +1,7 @@
+Pozlama deneyi, CERTH net görüntüleri (630 görüntü); her bozulmaya σ = 1,5 algılayıcı gürültüsü eklendi
+(a) Net ama karanlık kare, normal pozlanmış ama bulanık (Gauss σ = 1,5) kareden net bulunuyor mu?
+    ×0,25 karartma: düzeltmesiz 86.8%, gama düzeltmeli 99.7% (gama ortancası 0.37)
+    ×0,06 karartma: düzeltmesiz 0.0%, gama düzeltmeli 98.6% (gama ortancası 0.22)
+(b) Kurtarılamaz bilgi oranları (ortanca; %90'lık değer)
+    kırpılmış parlak: özgün 0.13% (6.48%), ×2 aşırı pozlama 44.00% (64.95%); AUC 0.993
+    gama sonrası ezik karanlık: ×0,25 0.07% (1.52%), ×0,06 3.32% (11.51%); AUC 0.901
