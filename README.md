@@ -62,7 +62,7 @@ pip install pillow-heif        # isteğe bağlı: iPhone HEIC fotoğrafları
 python scripts/kontrol.py
 ```
 
-Python 3.10–3.12 önerilir. Proje Python 3.14.7, numpy 2.5.4, opencv-python 5.0.0, mediapipe 1.1.1 ve
+Python 3.12 ya da üzeri gerekir; `requirements.txt` raporda kullanılan paket sürümlerini sabitler. Proje Python 3.14.7, numpy 2.5.4, opencv-python 5.0.0, mediapipe 1.1.1 ve
 Flask 3.1.3 ile denenmiştir. `models/` klasöründe Haar kaskadları (OpenCV deposundan) ve MediaPipe
 `face_landmarker.task` hazırdır; internet bağlantısı yalnızca paket kurulumunda gerekir.
 
@@ -121,6 +121,7 @@ Flask 3.1.3 ile denenmiştir. `models/` klasöründe Haar kaskadları (OpenCV de
 | H6 tam hat (kural katmanı + BT) ve sıkıştırma/küçültme dayanıklılığı (yalnızca doğrulama serileri) | `python scripts/h6_tam_sistem.py hesapla --workers 7`, ardından `... ozet --out sonuclar/hafta6/h6_tam_sistem_pozlama_kurali.txt` |
 | telefon fotoğraflarında denetim (kontrollü çekim) | `python scripts/h6_telefon.py --images cekim --labels ../etiketler_v2.csv --out sonuclar/hafta6/h6_telefon_pozlama_kurali.txt` |
 | H7 tercih ölçütleri: ölçüm, seçim, ağırlıklar | `python scripts/h7_tercih_olc.py --images <klasör> --out cache/tercih3_<bölüm>.csv`, `python scripts/h7_tercih_modeli.py secim --out <txt>`, `... yaz --l2 100 --abstain 0.52` |
+| H7 genişletilmiş modelin grup ablasyonu (eğitim → doğrulama) | `python scripts/h7_ablasyon.py --out <txt>` (sonuç `sonuclar/hafta7/h7_ablasyon.txt`) |
 | H7 ikinci sınama: kullanılmamış 800 seri, bir kez (sonuç `sonuclar/hafta7/h7_bagimsiz.txt`) | `python scripts/h7_bagimsiz.py sec`, `indir`, `hesapla`, `ozet --out <txt>`; denetim: `python scripts/h7_bagimsiz_denetim.py` |
 | H9 üçüncü sınama: kalan 1.360 serinin tamamı, bir kez (sonuç `sonuclar/hafta9/h9_ucuncu_sinama.txt`) | `python scripts/h9_ucuncu_sinama.py sec`, `indir`, `hesapla`, `ozet --out <txt>`; denetim ve birleşik sonuç: `python scripts/h9_birlesik.py --caches cache/h7_bagimsiz.csv cache/h9_ucuncu.csv --out <txt>` |
 | H7 tam sistem ve dayanıklılık (yalnızca doğrulama) | `python scripts/h7_tam_sistem.py hesapla`, ardından `... ozet --out <txt>` |
@@ -130,7 +131,9 @@ Flask 3.1.3 ile denenmiştir. `models/` klasöründe Haar kaskadları (OpenCV de
 | eski tek bölmeli betik (ilk denemeler; raporlanan sonuçlar `h5_deney.py` ile alındı) | `python scripts/eval_triage.py train/ablation/coverage/robustness/night ...` |
 
 `h5_deney.py sinama --weights weights.json` eğitilmiş ağırlıkları ve doğrulamada seçilen çekimser eşiği
-yazar (dosya varsa üzerine yazmaz). Seçici ve arayüz bu dosyayı otomatik kullanır. Dosya yoksa
+yazar (dosya varsa üzerine yazmaz); bu dosya on ölçütlü ilk modeldir ve karşılaştırma için saklanır. Seçici ve
+arayüz, genişletilmiş modelin ağırlıklarını içeren `weights_tercih3.json` dosyasını kullanır
+(`python scripts/h7_tercih_modeli.py yaz --l2 100 --abstain 0.52`). Dosya yoksa
 `config.py` içindeki varsayılan ağırlıklar devreye girer. Deney çıktılarının dökümü:
 `sonuclar/hafta5/BENIOKU.txt` ve `sonuclar/hafta6/BENIOKU.txt`.
 

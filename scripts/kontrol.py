@@ -34,7 +34,7 @@ def main():
     a = ap.parse_args()
 
     v = sys.version_info
-    line(v >= (3, 9), f"Python {v.major}.{v.minor}.{v.micro}", "Python 3.9 veya üstü gerekir (3.10–3.12 önerilir)")
+    line(v >= (3, 12), f"Python {v.major}.{v.minor}.{v.micro}", "Python 3.12 veya üstü gerekir")
 
     need = [("numpy", "numpy"), ("cv2", "opencv-python"), ("flask", "flask"), ("mediapipe", "mediapipe")]
     for mod, pkg in need:

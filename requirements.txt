@@ -1,7 +1,7 @@
-numpy>=1.24
-opencv-python>=4.8
-mediapipe>=0.10.14
-flask>=3.0
-pandas>=2.0
-openpyxl>=3.1   # yalnızca CERTH değerlendirme kümesinin .xlsx etiketleri için
-matplotlib>=3.7 # yalnızca risk-kapsam eğrisi grafiği için
+numpy==2.5.4
+opencv-python==5.0.0.93
+mediapipe==1.1.1
+flask==3.1.3
+pandas==3.0.5
+openpyxl==3.1.5   # yalnızca CERTH değerlendirme kümesinin .xlsx etiketleri için
+matplotlib==3.11.1 # yalnızca risk-kapsam eğrisi grafiği için

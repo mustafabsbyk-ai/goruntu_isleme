@@ -1,0 +1,17 @@
+eğitim 995 seri -> doğrulama 800 seri; L2 = 100; fark = grup çıkarılmış - tam model (puan, %95 GA)
+
+uyum >= %70: tam model 70.3, 1177 çift
+  netlik                   çıkarılınca 64.4  fark -5.9 [-9.2, -2.6]  yalnız bu grup 64.4
+  hareket bulanıklığı      çıkarılınca 69.6  fark -0.7 [-1.9, +0.5]  yalnız bu grup 53.8
+  gürültü ve pozlama       çıkarılınca 70.3  fark +0.0 [+0.0, +0.0]  yalnız bu grup 51.9
+  ton ve renk              çıkarılınca 67.4  fark -2.9 [-5.1, -0.6]  yalnız bu grup 61.1
+  kompozisyon ve kadraj    çıkarılınca 66.8  fark -3.4 [-5.8, -1.1]  yalnız bu grup 54.8
+  yüz, göz ve ifade        çıkarılınca 68.2  fark -2.0 [-3.6, -0.6]  yalnız bu grup 53.4
+
+tüm çiftler: tam model 64.0, 2074 çift
+  netlik                   çıkarılınca 59.9  fark -4.1 [-6.6, -1.5]  yalnız bu grup 60.1
+  hareket bulanıklığı      çıkarılınca 63.7  fark -0.3 [-1.3, +0.6]  yalnız bu grup 53.2
+  gürültü ve pozlama       çıkarılınca 64.0  fark +0.0 [+0.0, +0.0]  yalnız bu grup 52.3
+  ton ve renk              çıkarılınca 62.5  fark -1.5 [-3.2, +0.2]  yalnız bu grup 56.9
+  kompozisyon ve kadraj    çıkarılınca 61.5  fark -2.5 [-4.3, -0.6]  yalnız bu grup 54.1
+  yüz, göz ve ifade        çıkarılınca 62.6  fark -1.4 [-2.5, -0.4]  yalnız bu grup 52.6

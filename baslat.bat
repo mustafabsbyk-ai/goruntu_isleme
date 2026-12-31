@@ -17,7 +17,7 @@ set "SYS="
 where py >nul 2>nul && set "SYS=py -3"
 if not defined SYS where python >nul 2>nul && set "SYS=python"
 if not defined SYS (
-  echo Python bulunamadi. https://www.python.org/downloads/ adresinden Python 3.11 veya 3.12 kurun
+  echo Python bulunamadi. https://www.python.org/downloads/ adresinden Python 3.12 veya ustunu kurun
   echo ve kurulumda "Add python.exe to PATH" kutusunu isaretleyin.
   pause
   exit /b 1
@@ -45,6 +45,6 @@ pause
 exit /b 0
 
 :hata
-echo Kurulum basarisiz. Internet baglantisini ve Python surumunu (3.10-3.12 onerilir) kontrol edin.
+echo Kurulum basarisiz. Internet baglantisini ve Python surumunu (3.12 veya ustu gerekir) kontrol edin.
 pause
 exit /b 1
