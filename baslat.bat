@@ -22,7 +22,7 @@ if not defined SYS (
   pause
   exit /b 1
 )
-%SYS% -c "import cv2, numpy, flask" >nul 2>nul && (
+%SYS% -c "import cv2, numpy, flask, mediapipe" >nul 2>nul && (
   set "PY=%SYS%"
   goto calistir
 )
