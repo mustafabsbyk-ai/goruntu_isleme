@@ -1,0 +1,4 @@
+doğrulama, uyum >= %70: 1177 çift
+  ham Laplace, ilk ölçüm (Tablo 19)           62.2
+  düzeltilmiş Laplace, ilk ölçüm              62.0
+  düzeltilmiş Laplace, güncel kod (Tablo 20)  61.6

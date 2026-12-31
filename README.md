@@ -122,6 +122,7 @@ Flask 3.1.3 ile denenmiştir. `models/` klasöründe Haar kaskadları (OpenCV de
 | telefon fotoğraflarında denetim (kontrollü çekim) | `python scripts/h6_telefon.py --images cekim --labels ../etiketler_v2.csv --out sonuclar/hafta6/h6_telefon_pozlama_kurali.txt` |
 | H7 tercih ölçütleri: ölçüm, seçim, ağırlıklar | `python scripts/h7_tercih_olc.py --images <klasör> --out cache/tercih3_<bölüm>.csv`, `python scripts/h7_tercih_modeli.py secim --out <txt>`, `... yaz --l2 100 --abstain 0.52` |
 | H7 genişletilmiş modelin grup ablasyonu (eğitim → doğrulama) | `python scripts/h7_ablasyon.py --out <txt>` (sonuç `sonuclar/hafta7/h7_ablasyon.txt`) |
+| H7 ham ve düzeltilmiş netlik (doğrulama; Tablo 19 ile 20 arasındaki fark) | `python scripts/h7_netlik_farki.py --out <txt>` (sonuç `sonuclar/hafta7/h7_netlik_farki.txt`) |
 | H7 ikinci sınama: kullanılmamış 800 seri, bir kez (sonuç `sonuclar/hafta7/h7_bagimsiz.txt`) | `python scripts/h7_bagimsiz.py sec`, `indir`, `hesapla`, `ozet --out <txt>`; denetim: `python scripts/h7_bagimsiz_denetim.py` |
 | H9 üçüncü sınama: kalan 1.360 serinin tamamı, bir kez (sonuç `sonuclar/hafta9/h9_ucuncu_sinama.txt`) | `python scripts/h9_ucuncu_sinama.py sec`, `indir`, `hesapla`, `ozet --out <txt>`; denetim ve birleşik sonuç: `python scripts/h9_birlesik.py --caches cache/h7_bagimsiz.csv cache/h9_ucuncu.csv --out <txt>` |
 | H7 tam sistem ve dayanıklılık (yalnızca doğrulama) | `python scripts/h7_tam_sistem.py hesapla`, ardından `... ozet --out <txt>` |
