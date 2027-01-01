@@ -30,7 +30,7 @@ kontrolü kişi başına yapılır: her kişinin göz açıklığı kendi en aç
 yüzler "kişi 1, 2, …" (soldan sağa) olarak gösterilir.
 
 **Ağız/ifade kesin elemesi:** Bu bir ceza puanı değil, kesin bir kuraldır. Sahnede ağzı düzgün en az bir kare varsa,
-ağzı yamuk ya da konuşurken yarı açık yakalanmış kare aday olmaz ve kartında kırmızı çerçeveyle "elendi" yazar.
+ağzı yamuk ya da konuşurken yarı açık yakalanmış kare aday olmaz ve kartında fotoğrafın üstü çizilir.
 Ölçümler MediaPipe yüz noktalarından, yüzün kendi 3B ekseninde yapılır (x: göz köşesinden göz köşesine,
 y: çeneden alına). Bu sayede başın yana dönük olması asimetriyi yapay olarak büyütmez.
 - dikey fark: dudak köşelerinin göz çizgisine göre yükseklik farkı / gözler arası > 0,065

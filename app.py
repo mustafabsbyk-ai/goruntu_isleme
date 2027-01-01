@@ -41,27 +41,42 @@ RUN_LOCK = threading.Lock()     # MediaPipe/OpenCV nesneleri paylaşıldığı i
 MAX_JOBS = 12
 
 UI_CSS = r"""
-.bant{background:var(--ana);color:var(--anayazi)}
-.tepe{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding-block:14px}
-.tepe b{padding-top:44px;font:600 clamp(30px,3.6vw,42px)/1.15 Bahnschrift,"DIN Alternate","Segoe UI",sans-serif}
+.bant{background:radial-gradient(90% 130% at 82% 30%,#16308a 0,transparent 62%),linear-gradient(180deg,var(--ana2),var(--ana) 70%);color:var(--anayazi);overflow:clip}
+.tepe{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-block:20px 14px;position:relative;z-index:1}
+.tepe b{display:flex;align-items:center;gap:.4em;font:700 clamp(25px,3.5vw,42px)/1.1 Unbounded,"Segoe UI",sans-serif;letter-spacing:-.02em}
+.tepe b::before{content:"";flex:none;width:1.15em;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#050d2b 0 22%,transparent 23% 34%,#050d2b 35% 46%,transparent 47%),conic-gradient(from 210deg,#4de8ff,#7c9bff,#c77dff,#ff86c4,#ffd68a,#4de8ff)}
 .tepe button{min-height:44px;background:transparent;border:0;color:inherit;font:inherit;font-size:15px;text-decoration:underline;
 text-underline-offset:4px;cursor:pointer}
-.giris{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px 56px;align-items:center;padding-block:26px 104px}
-.giris p{font-size:18px;max-width:33em;margin:16px 0 0}
+.giris{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px 64px;align-items:center;padding-block:34px 132px;position:relative;isolation:isolate}
+.giris h1{font-size:clamp(36px,6.1vw,80px);line-height:1.06;font-weight:800;letter-spacing:-.035em;padding-bottom:.08em;color:transparent;
+background:var(--yanar) calc(var(--px,30)*1%) 0/170% 100%;-webkit-background-clip:text;background-clip:text;animation:parla 2.4s .2s cubic-bezier(.3,.1,.2,1) backwards}
+@keyframes parla{from{background-position:140% 0}}
+.giris p{font-size:19px;max-width:33em;margin:20px 0 0;color:#d3def8}
+/* objektif kaplaması: halkalar yalnızca döndürülür (transform), yeniden çizilmez */
+.giris::before{content:"";position:absolute;z-index:-1;width:min(900px,120vw);aspect-ratio:1;right:max(-180px,-14vw);top:50%;margin-top:max(-480px,-64vw);border-radius:50%;opacity:.62;
+background:conic-gradient(#4de8ff,#3b62ff 14%,#c77dff 30%,#ff86c4 42%,#ffd68a 50%,#1b3bb5 62%,#4de8ff 76%,#8a5cff 90%,#4de8ff);
+-webkit-mask:radial-gradient(closest-side,transparent 52%,rgba(0,0,0,.28) 52.4% 60%,transparent 60.4% 63%,#000 63.3% 64.4%,transparent 64.8% 76%,rgba(0,0,0,.4) 76.3% 88%,transparent 88.4% 94%,#000 94.4% 95.4%,transparent 95.8%);
+mask:radial-gradient(closest-side,transparent 52%,rgba(0,0,0,.28) 52.4% 60%,transparent 60.4% 63%,#000 63.3% 64.4%,transparent 64.8% 76%,rgba(0,0,0,.4) 76.3% 88%,transparent 88.4% 94%,#000 94.4% 95.4%,transparent 95.8%);
+animation:don 60s linear infinite;will-change:transform}
+@keyframes don{to{transform:rotate(1turn)}}
+body:has(.banyo.on) .giris::before{animation-play-state:paused}
 .ornek{background:var(--film);color:var(--filmyazi);transform:rotate(-1.6deg);padding:30px 12px;display:grid;
-grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px;position:relative;box-shadow:0 18px 34px -16px rgba(0,0,0,.6);
-background-image:repeating-linear-gradient(90deg,transparent 0 10px,var(--ana) 10px 22px,transparent 22px 31px),
-repeating-linear-gradient(90deg,transparent 0 10px,var(--ana) 10px 22px,transparent 22px 31px);
+grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px;position:relative;box-shadow:0 30px 70px -20px rgba(1,4,22,.9);
+background-image:repeating-linear-gradient(90deg,transparent 0 10px,#2a4296 10px 22px,transparent 22px 31px),
+repeating-linear-gradient(90deg,transparent 0 10px,#2a4296 10px 22px,transparent 22px 31px);
 background-size:100% 11px;background-position:0 9px,0 calc(100% - 9px);background-repeat:no-repeat}
+/* film yüzeyindeki yansıma imleçle kayar */
+.ornek::after{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:.5;
+background:linear-gradient(115deg,transparent 30%,#4de8ff66 40%,#c77dff77 48%,#ff86c466 55%,#ffd68a55 61%,transparent 70%) calc(var(--px,30)*1%) 0/240% 100% no-repeat}
 .ornek div{position:relative}.ornek svg.r{display:block;width:100%;height:auto}
-.ornek span{position:absolute;left:10px;bottom:5px;font-size:17px;color:#fff;text-shadow:0 1px 3px #000}
-.ornek .cember{inset:-5%;width:110%;height:110%}.ornek .cember path{stroke:#ff4a2e;stroke-width:1.9}
+.ornek span{position:absolute;left:10px;bottom:7px;font-size:clamp(11px,1.15vw,14px);color:#fff;text-shadow:0 1px 4px #000,0 0 10px #0008}
+.ornek .cember{inset:-5%;width:110%;height:110%}.ornek .cember path{stroke:url(#halka0);stroke-width:2.4}
 .ornek .dalga{animation:dalga 5s ease-in-out infinite alternate}@keyframes dalga{to{transform:translateX(-7px)}}
 .ornek .vapur{animation:vapur 7s ease-in-out infinite alternate}@keyframes vapur{to{transform:translate(9px,1px)}}
-.masa{background:var(--kagit);border-radius:7px;padding:22px clamp(16px,2.6vw,32px) 26px;margin-top:-70px;position:relative;
-box-shadow:0 1px 2px rgba(0,0,0,.2),0 16px 34px -20px rgba(0,0,0,.45)}
+.masa{background:linear-gradient(var(--kagit),var(--kagit)) padding-box,var(--yanar) border-box;border:2px solid transparent;border-radius:14px;padding:22px clamp(16px,2.6vw,32px) 26px;margin-top:-84px;position:relative;
+box-shadow:0 26px 60px -24px rgba(1,4,22,.8)}
 .sekmeler{display:flex;gap:26px;margin-bottom:18px;border-bottom:1.5px solid var(--cizgi)}
-.sekme{min-height:44px;padding:0 0 4px;border:0;border-bottom:4px solid transparent;margin-bottom:-1.5px;background:none;color:var(--soluk);font-size:17px;cursor:pointer}
+.sekme{min-height:44px;padding:0 0 4px;border:0;border-bottom:4px solid transparent;margin-bottom:-1.5px;background:none;color:var(--soluk);font-size:14px;font-weight:500;cursor:pointer}
 .sekme.on{color:var(--ink);border-color:var(--kalem)}
 .bolme{display:none}.bolme.on{display:block}
 .birak{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;min-height:128px;padding:20px 24px;border:2px dashed var(--soluk);
@@ -70,32 +85,33 @@ border-radius:5px;cursor:pointer;transition:background .15s,border-color .15s}
 .birak input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer}
 .birak:focus-within{outline:3px solid var(--kenar);outline-offset:2px}
 .birak svg{width:86px;flex:none;transition:transform .25s}.birak:hover svg,.birak.ust2 svg{transform:rotate(-5deg) translateY(-3px)}
-.birak strong{display:block;font-size:20px;line-height:1.25}.birak small{font-size:15px;color:var(--soluk)}
+.birak strong{display:block;font:500 17px/1.35 Unbounded,"Segoe UI",sans-serif;margin-bottom:4px}.birak small{font-size:15px;color:var(--soluk)}
 .onizle{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.onizle:empty{display:none}
 .onizle>*{width:74px;height:74px;object-fit:cover;background:var(--film);color:var(--filmyazi);display:grid;place-items:center;font-size:13px}
 .onizle{max-height:340px;overflow-y:auto}.onizle>.kare{position:relative;width:96px;height:96px}
-.kare>:first-child{width:100%;height:100%;object-fit:cover;display:grid;place-items:center}
+.onizle>.kare>:first-child{width:100%;height:100%;object-fit:cover;display:grid;place-items:center}
 .kare .sil{position:absolute;top:0;right:0;width:32px;height:32px;padding:0;border:0;background:rgba(0,0,0,.72);color:#fff;font:700 20px/1 "Segoe UI",sans-serif;cursor:pointer}
-.kare .sil:hover,.kare .sil:focus-visible{background:var(--kalem)}.kare .sil:focus-visible,.onizle .daha:focus-visible{outline:3px solid var(--kenar);outline-offset:-3px}
+.kare .sil:hover,.kare .sil:focus-visible{background:#b3245c}.kare .sil:focus-visible,.onizle .daha:focus-visible{outline:3px solid var(--kenar);outline-offset:-3px}
 .onizle .daha{width:96px;height:96px;border:0;font:inherit;font-size:15px;cursor:pointer}
 .temizle{min-height:44px;padding:0;border:0;background:none;color:var(--ink);font:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.temizle[hidden]{display:none}
 .satir{display:flex;gap:10px 22px;align-items:center;flex-wrap:wrap;margin-top:18px}
 .satir .bilgi{flex:1 1 200px;color:var(--soluk)}
 input[type=text]{width:100%;min-height:50px;padding:10px 14px;border:1.5px solid var(--soluk);border-radius:5px;background:var(--masa);color:var(--ink);font:inherit}
-.hata{border:1.5px solid var(--kalem);border-radius:5px;padding:11px 15px;margin:16px 0 0}
+.hata{border:1.5px solid var(--eksi);border-radius:5px;padding:11px 15px;margin:16px 0 0}
 .banyo{display:none}.banyo.on{display:block}
 .banyo h2{margin-bottom:3px}.banyo p{margin:0;color:var(--soluk);font-variant-numeric:tabular-nums}
-.kuvet{display:flex;flex-wrap:wrap;gap:8px;background:#3a0d09;padding:16px;margin:16px 0 12px;border-radius:5px;min-height:122px}
-.kuvet>*{width:88px;height:88px;object-fit:cover;background:#7d2a20;filter:sepia(1) saturate(5) hue-rotate(-40deg) brightness(.38) contrast(.7);transition:filter 1.2s ease}
-.kuvet>.cikti{filter:none}.kuvet>div.cikti{background:#e8e4da}
+.kuvet{display:flex;flex-wrap:wrap;gap:8px;background:#050d2b;padding:16px;margin:16px 0 12px;border-radius:5px;min-height:122px}
+.kuvet>*{width:88px;height:88px;object-fit:cover;background:#27408f;filter:sepia(1) saturate(4) hue-rotate(185deg) brightness(.42) contrast(.75);transition:filter 1.2s ease}
+.kuvet>.cikti{filter:none}.kuvet>div.cikti{background:#dfe8ff}
 .kuvet>.sirada{animation:calkala 1s ease-in-out infinite alternate}@keyframes calkala{from{transform:rotate(-2deg)}to{transform:rotate(2deg) translateY(-3px)}}
-.ray{height:6px;background:var(--cizgi)}.ray i{display:block;height:100%;width:1%;background:var(--kalem);transition:width .4s}
+.ray{height:6px;background:var(--cizgi)}.ray i{display:block;height:100%;width:1%;background:var(--yanar) 0 0/100vw 100%;transition:width .4s}
 .arac{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding-top:36px}
+.arac h1{width:fit-content;padding-bottom:.08em}
+:root:not([data-theme=light]) .arac h1{color:transparent;background:var(--yanar);-webkit-background-clip:text;background-clip:text}
 .arac div{display:flex;gap:10px;flex-wrap:wrap}
 .nasil{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 48px;padding-block:52px 60px}
-.nasil h3{font-size:20px;margin:0 0 5px}.nasil p{margin:0;color:var(--soluk)}
-@media (min-width:821px){.giris{margin-top:-34px}}
-@media (max-width:820px){.tepe b{padding-top:30px}.giris{grid-template-columns:minmax(0,1fr)}.nasil{grid-template-columns:minmax(0,1fr)}}
+.nasil h3{font-size:16px;font-weight:500;margin:0 0 8px}.nasil p{margin:0;color:var(--soluk)}
+@media (max-width:820px){.giris::before{top:auto;bottom:-60px;margin:0;opacity:.4}.giris{padding-top:20px;grid-template-columns:minmax(0,1fr)}.nasil{grid-template-columns:minmax(0,1fr)}}
 """
 
 # Açılıştaki örnek şerit: aynı sahnenin dört çekimi (çizim; gerçek fotoğraf kullanılmaz).
@@ -103,7 +119,7 @@ SAHNE = """<svg class=r viewBox="0 0 240 150" aria-hidden=true><use href="#manza
 ORNEK = ("<div class=ornek role=img aria-label='Aynı sahnenin dört karesi; net olan işaretli'>"
          "<div>" + SAHNE.format(ek='filter="url(#bul)"', ust="") + "<span class=el>bulanık</span></div>"
          "<div>" + SAHNE.format(ek="", ust='<rect width=240 height=150 fill="#04090d" opacity=".74"/>') + "<span class=el>karanlık</span></div>"
-         "<div>" + SAHNE.format(ek="", ust="") + "<span class=el>bu kalsın</span>" + CEMBER + "</div>"
+         "<div>" + SAHNE.format(ek="", ust="") + "<span class=el>bu kalsın</span>" + CEMBER.replace("halka", "halka0") + "</div>"
          "<div>" + SAHNE.format(ek="", ust='<rect width=240 height=150 fill="#fff" opacity=".7"/>') + "<span class=el>patlamış</span></div></div>"
          """<svg width=0 height=0 style="position:absolute" aria-hidden=true><defs>
 <filter id=bul x="0" y="0" width="1" height="1"><feGaussianBlur stdDeviation="5 1.2"/></filter>
@@ -122,8 +138,8 @@ ORNEK = ("<div class=ornek role=img aria-label='Aynı sahnenin dört karesi; net
 
 PAGE = r"""<!doctype html><html lang=tr><head><meta charset=utf-8>
 <meta name=viewport content='width=device-width,initial-scale=1'><title>En İyi Kare</title>
-<link rel=icon href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2317191a' d='M2 5h28v22H2z'/%3E%3Cpath fill='%23fbfbf8' d='M8 10h16v12H8z'/%3E%3Cellipse cx='16' cy='16' rx='11' ry='8' fill='none' stroke='%23dd3018' stroke-width='3'/%3E%3C/svg%3E">
-<script>try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel=icon href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23071233' d='M2 5h28v22H2z'/%3E%3Cpath fill='%23fbfbf8' d='M8 10h16v12H8z'/%3E%3Cellipse cx='16' cy='16' rx='11' ry='8' fill='none' stroke='%23c77dff' stroke-width='3'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('gorunum');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>@@CSS@@ @@UICSS@@</style></head><body>
 <header class=bant><div class="kap tepe"><b>En İyi Kare</b><button type=button id=tema>Işığı değiştir</button></div>
 <div class="kap giris" id=tanitim><div><h1>Hangisi kalsın?</h1>
@@ -155,9 +171,11 @@ ve nedenini yazar. Fark çok küçükse kararı size bırakır.</p></div>@@ORNEK
 <script>
 (function(){
 var $=function(s){return document.querySelector(s)},hepsi=function(s){return [].slice.call(document.querySelectorAll(s))};
-$('#tema').onclick=function(){var r=document.documentElement,c=r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),
-  n=c==='light'?'dark':'light';r.dataset.theme=n;try{localStorage.setItem('tema',n)}catch(e){}};
+$('#tema').onclick=function(){var r=document.documentElement,c=r.dataset.theme||'dark',
+  n=c==='light'?'dark':'light';r.dataset.theme=n;try{localStorage.setItem('gorunum',n)}catch(e){}};
 hepsi('.sekme').forEach(function(t){t.onclick=function(){hepsi('.sekme,.bolme').forEach(function(e){e.classList.toggle('on',e.dataset.b===t.dataset.b)})}});
+// Başlık ve film üzerindeki yansıma imleci izler; fare yoksa durağan kalır.
+$('.bant').addEventListener('pointermove',function(ev){this.style.setProperty('--px',(ev.clientX/innerWidth*100).toFixed(1))});
 var birak=$('#birak'),sec=$('#photos'),url=[],hepsiAcik=false;
 function kucuk(f,k){var e;if(url[k]){e=new Image();e.src=url[k];e.alt=''}else{e=document.createElement('div');e.textContent=f?(f.name.split('.').pop()||'').toUpperCase():''}return e}
 function goster(){url.forEach(function(u){if(u)URL.revokeObjectURL(u)});hepsiAcik=false;

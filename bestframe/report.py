@@ -129,7 +129,7 @@ def _sahne(r, k, live):
     else:   # P(1. ≻ 2.) 0,5 ile 1 arasındadır
         conf = (f"<div class=guven>İkinci kareye göre tercih olasılığı: %{100 * r.prob:.0f}"
                 f"<div class=cetvel><i style='left:{min(100, max(0, 200 * (r.prob - 0.5))):.0f}%'></i></div>"
-                "<div class=uc><span>%50, ayırt edilemez</span><span>%100, kesin</span></div></div>")
+                "<div class=uc><span>%50, ayırt edilemez</span><span>%100, herkes bunu seçer</span></div></div>")
     why = "<ul class=neden>" + "".join(f"<li>{html.escape(t)}</li>" for t in lines) + "</ul>" if lines else ""
     rest = "".join(_kare(r, k, i, r.order.index(i) + 1, live) for i in order if i not in r.best)
     return (f"<section class=sahne><div class=sbas><h2>Sahne {k + 1}</h2><span>{len(r.frames)} fotoğraf</span></div>"

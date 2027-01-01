@@ -1,44 +1,57 @@
 """Arayüz ve HTML raporunun ortak görünümü (CSS ve betik). Dış kaynak yüklenmez; çevrimdışı çalışır.
 
-Görünüm, fotoğrafçıların kontak baskı üzerinde kare seçmesinden alınmıştır: kareler film şeridinde durur,
-kalacak kare yağlı kalemle daire içine alınır, elenen karenin üstü çizilir.
+Görünüm, objektif camının kaplamasından alınmıştır: koyu mavi zemin üzerinde bakış açısına göre renk değiştiren
+yansımalar. Kareler film şeridinde durur, kalacak kare yanardöner bir halkayla çevrilir, elenenin üstü çizilir.
+Fotoğrafların çevresi yansızdır; renkli yansıma yalnızca başlık, düğme, ilerleme çubuğu ve halkada kullanılır.
+Başlık yazısı Unbounded, metin yazısı Figtree'dir (SIL Open Font License; fontlar klasörü). İnternetsiz çalışması ve tek
+dosyalık raporda da görünmesi için ikisi de CSS'e gömülür.
 """
+import base64
+from pathlib import Path
 
-_ACIK = ("--masa:#eceeea;--kagit:#fbfbf8;--ink:#16211f;--soluk:#5a6764;--cizgi:#cfd5cf;--ana:#3c4222;--ana2:#2f341a;"
-         "--anayazi:#f3f8f5;--kalem:#dd3018;--film:#17191a;--delik:#eceeea;--filmyazi:#f1f1ec;--filmsoluk:#a9b0ad;"
-         "--kenar:#f0b93a;--art:#525b26;--eksi:#c9412b;color-scheme:light;")
-_KOYU = ("--masa:#1d1413;--kagit:#291c1a;--ink:#f4e9e4;--soluk:#bba59e;--cizgi:#4a3430;--ana:#6d1c14;--ana2:#561610;"
-         "--anayazi:#fdeee8;--kalem:#ff6a4d;--film:#0b0908;--delik:#38241f;--filmyazi:#f4ece7;--filmsoluk:#b09f98;"
-         "--kenar:#f0b93a;--art:#5cc0ae;--eksi:#ff8369;color-scheme:dark;")
 
-CSS = """
+def _font(ad, agirlik):
+    veri = base64.b64encode((Path(__file__).resolve().parent / "fontlar" / f"{ad.lower()}.woff2").read_bytes()).decode()
+    return (f"@font-face{{font-family:{ad};font-weight:{agirlik};font-display:block;"
+            f"src:url(data:font/woff2;base64,{veri}) format('woff2')}}\n")
+
+
+_KOYU = ("--masa:#071233;--kagit:#0d1c4c;--ink:#eaf1ff;--soluk:#a9b9e2;--cizgi:#28397c;--ana:#0a1846;--ana2:#050d2b;"
+         "--anayazi:#f2f6ff;--kalem:#6fe3ff;--film:#030820;--delik:#1d2f72;--filmyazi:#eaf1ff;--filmsoluk:#a9b9e2;"
+         "--kenar:#ffd27a;--art:#45e0c6;--eksi:#ff86ad;color-scheme:dark;")
+_ACIK = ("--masa:#e9effd;--kagit:#fbfcff;--ink:#0b1a4a;--soluk:#47588b;--cizgi:#c3cff0;--ana:#0a1846;--ana2:#050d2b;"
+         "--anayazi:#f2f6ff;--kalem:#3346d3;--film:#071233;--delik:#e9effd;--filmyazi:#eaf1ff;--filmsoluk:#a9b9e2;"
+         "--kenar:#b07a10;--art:#0e8f7c;--eksi:#c8336b;color-scheme:light;")
+
+CSS = _font("Unbounded", "200 900") + _font("Figtree", "300 900") + """
 :root{%s}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){%s}}
-:root[data-theme=dark]{%s}
+:root[data-theme=light]{%s}
+:root{--yanar:linear-gradient(100deg,#4de8ff,#7c9bff 24%%,#c77dff 46%%,#ff86c4 66%%,#ffd68a 84%%,#4de8ff)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--masa);color:var(--ink);overflow-x:clip;
-font:16px/1.55 "Segoe UI","Helvetica Neue",Arial,sans-serif}
-h1,h2,h3,.say b,.ad,.dugme,.sekme{font-family:Bahnschrift,"DIN Alternate","Segoe UI",sans-serif}
-h1{font-size:clamp(32px,4.6vw,52px);line-height:1.05;margin:0;font-weight:600}
-h2{font-size:27px;line-height:1.15;margin:0;font-weight:600}
+body{margin:0;min-height:100vh;background:var(--masa);color:var(--ink);overflow-x:clip;
+font:17px/1.55 Figtree,"Segoe UI",Arial,sans-serif}
+h1,h2,h3,.say b,.dugme,.sekme{font-family:Unbounded,"Segoe UI",sans-serif}
+h1{font-size:clamp(26px,3.7vw,44px);line-height:1.12;letter-spacing:-.02em;margin:0;font-weight:600}
+h2{font-size:23px;line-height:1.2;margin:0;font-weight:500}
 a{color:inherit}
 .kap{max-width:1240px;margin:0 auto;padding:0 max(16px,3vw)}
-.el{font-family:"Segoe Print","Ink Free","Bradley Hand","Comic Sans MS",cursive}
+.el{font-family:Unbounded,"Segoe UI",sans-serif;font-weight:500}
 .dugme{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:9px 20px;border-radius:5px;
-border:1.5px solid var(--ink);background:transparent;color:var(--ink);font-size:16px;cursor:pointer;text-decoration:none}
+border:1.5px solid var(--ink);background:transparent;color:var(--ink);font-size:14px;font-weight:500;cursor:pointer;text-decoration:none}
 .dugme:hover{background:var(--ink);color:var(--masa)}
-.dugme.dolu{background:var(--kalem);border-color:var(--kalem);color:#fff}
-.dugme.dolu:hover{filter:brightness(1.1)}
+.dugme.dolu{background:var(--yanar) 0 0/260%% 100%%;border-color:transparent;background-origin:border-box;color:#071233;font-weight:600;transition:background-position .7s ease}
+.dugme.dolu:hover{background-position:85%% 0}
 .dugme:disabled{opacity:.45;cursor:not-allowed}
 :focus-visible{outline:3px solid var(--kenar);outline-offset:2px}
-:root[data-theme=dark] .dugme.dolu{color:#260a05}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .dugme.dolu{color:#260a05}}
 
 /* özet satırı */
 .say{display:flex;flex-wrap:wrap;gap:4px 30px;align-items:baseline;margin:10px 0 0;color:var(--soluk)}
-.say b{font-size:34px;line-height:1.1;color:var(--ink);font-weight:600;margin-right:7px;font-variant-numeric:tabular-nums}
+.say b{font-size:28px;line-height:1.1;color:var(--ink);font-weight:600;margin-right:7px;font-variant-numeric:tabular-nums}
 .uyari{background:var(--kagit);border:1.5px solid var(--kalem);border-radius:5px;padding:12px 16px 12px 34px;margin:20px 0 0}
 .uyari li{margin:3px 0}
+
+/* yansıma: açık temada kontrast için düz renk kalır */
+:root:not([data-theme=light]) body{background:radial-gradient(1100px 620px at 88%% 4%%,rgba(58,84,214,.34),transparent 70%%),radial-gradient(900px 620px at 4%% 46%%,rgba(126,72,214,.17),transparent 70%%) var(--masa)}
 
 /* sahne */
 .sahne{padding:34px 0 38px;border-top:1.5px solid var(--cizgi);margin-top:32px}
@@ -51,21 +64,21 @@ border:1.5px solid var(--ink);background:transparent;color:var(--ink);font-size:
 .kare{margin:0;position:relative}
 .foto{position:relative;display:block;width:fit-content;max-width:100%%}
 .foto img{display:block;max-width:100%%;cursor:zoom-in}
-.secilen .foto img{max-height:520px;border:9px solid #fff;box-shadow:0 2px 3px rgba(0,0,0,.22),0 14px 26px -12px rgba(0,0,0,.45)}
+.secilen .foto img{max-height:520px;border:7px solid #f4f7ff;box-shadow:0 18px 50px -14px rgba(2,6,28,.75),0 0 110px -18px rgba(132,108,255,.55)}
 .iki .secilen .foto img{max-height:430px}
 .iki>div:last-child{order:-1}
 .iki .secilen{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%%,330px),1fr));align-items:start}
 .secilen figcaption{margin-top:16px;width:0;min-width:100%%}
 .cember{position:absolute;inset:-3.5%%;width:107%%;height:107%%;pointer-events:none;overflow:visible}
-.cember path{fill:none;stroke:var(--kalem);stroke-width:1.25;stroke-linecap:round;opacity:.92;stroke-dasharray:1;stroke-dashoffset:0;
+.cember path{fill:none;stroke:url(#halka);stroke-width:1.5;stroke-linecap:round;opacity:.92;stroke-dasharray:1;stroke-dashoffset:0;
 animation:ciz 1.1s .25s cubic-bezier(.5,.1,.3,1) both}
 @keyframes ciz{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-.karar{font-size:21px;line-height:1.35;margin:0 0 12px;overflow-wrap:anywhere}
+.karar{font-size:24px;line-height:1.35;margin:0 0 12px;overflow-wrap:anywhere}
 .neden{margin:0;padding-left:20px}.neden li{margin:5px 0;overflow-wrap:anywhere}
 .guven{margin:18px 0 0;color:var(--soluk);font-size:15px}
 .cetvel{position:relative;height:18px;margin:7px 0 3px;border-bottom:1.5px solid var(--ink);
 background:repeating-linear-gradient(90deg,var(--soluk) 0 1px,transparent 1px 10%%) 0 100%%/100%% 7px no-repeat}
-.cetvel i{position:absolute;bottom:-5px;width:4px;height:22px;margin-left:-2px;background:var(--kalem);border-radius:2px}
+.cetvel i{position:absolute;bottom:-6px;width:6px;height:25px;margin-left:-3px;background:linear-gradient(#4de8ff,#c77dff 55%%,#ffd68a);border-radius:3px}
 .uc{display:flex;justify-content:space-between;font-size:13px}
 
 /* film şeridi */
@@ -80,12 +93,12 @@ background-size:100%% 9px,100%% 9px;background-position:0 8px,0 calc(100%% - 8px
 .serit .foto:hover img{opacity:.85}
 .serit .elendi img{filter:grayscale(1) brightness(.62)}
 .carpi{position:absolute;inset:6%%;width:88%%;height:88%%;pointer-events:none}
-.carpi path{fill:none;stroke:#ff4a2e;stroke-width:3;stroke-linecap:round;stroke-dasharray:1;animation:ciz .5s .5s both}
-.no{color:var(--kenar);font:600 13px/1 Consolas,monospace;margin:9px 0 5px;display:flex;justify-content:space-between;gap:8px}
+.carpi path{fill:none;stroke:#ff6f9c;stroke-width:3;stroke-linecap:round;stroke-dasharray:1;animation:ciz .5s .5s both}
+.no{color:#ffd27a;font:500 11px/1 Unbounded,"Segoe UI",sans-serif;margin:9px 0 5px;display:flex;justify-content:space-between;gap:8px}
 .ad{font-weight:600;font-size:15px;overflow-wrap:anywhere;margin:0}
 .serit .ad{font-size:14px;color:var(--filmsoluk);font-weight:400}
 .not{margin:3px 0 0;font-size:15px;line-height:1.4}
-.serit .elendi .not{color:#ff9d8a}
+.serit .elendi .not{color:#ff9dbb}
 .tut{display:inline-flex;gap:9px;align-items:center;min-height:44px;cursor:pointer;font-size:15px;user-select:none}
 .tut input{width:20px;height:20px;accent-color:var(--kalem);margin:0;cursor:pointer}
 
@@ -96,7 +109,7 @@ details summary{cursor:pointer;font-size:14px;min-height:32px;display:list-item;
 .cubuk{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) 42px;gap:7px;align-items:center;font-size:13px;margin:4px 0;line-height:1.2}
 .yol{position:relative;height:9px;border-left:0;background:linear-gradient(currentColor,currentColor) 50%% 0/1px 100%% no-repeat}
 .yol i{position:absolute;top:1px;bottom:1px}.yol .arti{background:var(--art)}.yol .eksi{background:var(--eksi)}
-.serit .yol .arti{background:#58bfae}.serit .yol .eksi{background:#ff7d63}
+.serit .yol .arti{background:#45e0c6}.serit .yol .eksi{background:#ff86ad}
 .cubuk .deg{text-align:right;font-variant-numeric:tabular-nums}
 .notlar{font-size:13px;margin:6px 0 0;padding-left:17px;overflow-wrap:anywhere}
 .teknik{margin-top:20px}.teknik ul{margin:6px 0;padding-left:20px;font-size:14px;overflow-wrap:anywhere}
@@ -107,24 +120,26 @@ details summary{cursor:pointer;font-size:14px;min-height:32px;display:list-item;
 .dip i{display:inline-block;width:13px;height:13px;border-width:2px;border-style:solid;margin-right:6px;vertical-align:-2px}
 
 /* yan yana karşılaştırma */
-#bak{position:fixed;inset:0;z-index:20;background:#0c0d0d;color:#f1f1ec;display:none;flex-direction:column;padding:14px max(14px,2vw)}
+#bak{position:fixed;inset:0;z-index:20;background:#040a24;color:#eaf1ff;display:none;flex-direction:column;padding:14px max(14px,2vw)}
 #bak.on{display:flex}
 #bak .ub{display:flex;justify-content:space-between;gap:14px;align-items:center;font-size:15px;min-height:46px}
-#bak button{min-height:44px;padding:6px 16px;background:transparent;color:inherit;border:1.5px solid #6e7573;border-radius:5px;font:inherit;cursor:pointer}
+#bak button{min-height:44px;padding:6px 16px;background:transparent;color:inherit;border:1.5px solid #5f74bd;border-radius:5px;font:inherit;cursor:pointer}
 #bak button:hover{border-color:#fff}
 #bak .iki2{flex:1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%%,340px),1fr));gap:14px;min-height:0;margin-top:8px}
 #bak figure{margin:0;display:flex;flex-direction:column;min-height:0}
 #bak .cer{flex:1;min-height:0;overflow:hidden;display:grid;place-items:center;cursor:crosshair}
 #bak .cer img{max-width:100%%;max-height:100%%;object-fit:contain;transition:transform .12s linear}
 #bak figcaption{padding:9px 0 2px;font-size:15px;overflow-wrap:anywhere}
-#bak figcaption b{color:#ff8b75;font-weight:600}
+#bak figcaption b{color:#7fe9ff;font-weight:600}
 @media (max-width:820px){.ust{grid-template-columns:minmax(0,1fr)}.secilen{gap:26px}}
 @media (max-width:560px){.serit .kare{width:50%%;padding-inline:6px}.serit .foto,.serit .foto .ic,.serit .foto img{height:128px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-@media print{body{background:#fff}.sahne{break-inside:avoid}.tut,.arac,#bak{display:none!important}}
-""" % (_ACIK, _KOYU, _KOYU)
+@media print{:root,:root[data-theme]{%s}:root:not([data-theme=light]) body,body{background:#fff}.sahne{break-inside:avoid}.tut,.arac,#bak{display:none!important}}
+""" % (_KOYU, _ACIK, _ACIK)
 
-CEMBER = ("<svg class=cember viewBox='0 0 100 100' preserveAspectRatio=none aria-hidden=true><path pathLength=1 "
+CEMBER = ("<svg class=cember viewBox='0 0 100 100' preserveAspectRatio=none aria-hidden=true>"
+          "<defs><linearGradient id=halka x1=0 y1=0 x2=1 y2=1><stop offset=0 stop-color='#4de8ff'/><stop offset=.28 stop-color='#7c9bff'/>"
+          "<stop offset=.52 stop-color='#c77dff'/><stop offset=.76 stop-color='#ff86c4'/><stop offset=1 stop-color='#ffd68a'/></linearGradient></defs><path pathLength=1 "
           "d='M61 2.6C39-.6 10 .8 3.4 11.500-1.5 24 1.200 62 2.600 80c1.200 14 14 17.600 40 18.200 27 .7 50 .4 54-9 3.400-12 2.800-50 "
           "1.200-68C96.500 6 80 2.300 47 3.900'/></svg>")
 CARPI = ("<svg class=carpi viewBox='0 0 100 100' preserveAspectRatio=none aria-hidden=true>"
