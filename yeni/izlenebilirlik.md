@@ -33,3 +33,13 @@ Ağırlık dosyası `weights_tercih3.json`, çalışmanın başında (SHA-256, s
 | US 8,416,312 B2 | Google Patents sayfası açıldı; kişiye göre eşik metinde geçiyor ("sets a threshold of blink determination for each person") |
 | 10.1109/TMM.2024.3382469 | Crossref kaydı ile Semantic Scholar ve OpenAlex'teki özet okundu; yayıncı sayfası otomatik erişime yanıt vermedi |
 | arXiv 2203.09736 | PDF metni tarandı; çiftler için uyum eşiği belirtilmiyor (%74,7) |
+
+## Faz 2 (gerekçe örtüşmesi)
+
+Plan, sözlük ve betik ölçümden önce kaydedildi: `e7dc1e9`. Ölçüm bir kez yapıldı.
+
+| Sayı | Kaynak |
+|---|---|
+| örtüşme %26,5; karıştırılmış yorumlar %19,4, fark +7,1 [+5,3; +8,8]; her zaman "kadraj" %25,1, fark +1,5 [−1,3; +4,3] | `sonuclar/hafta14/h14_gerekce.txt`, BİRİNCİL |
+| modelin yanıldığı çiftler: %16,2; karıştırılmış %17,2, fark −0,8 [−2,7; +1,1] | aynı dosya, ikincil |
+| grup dağılımları ve gruba girmeyen yorumlar | aynı dosya |

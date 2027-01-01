@@ -1,0 +1,57 @@
+Eğitimde en sık anılan grup: kadraj  {'netlik': 2722, 'ışık/ton': 2185, 'renk': 521, 'kadraj': 3875, 'yüz': 1319}
+
+BİRİNCİL: uyum ≥ %70, model doğru: 826 çift, 439 seri, 4888 yorum
+  modelin en çok katkı veren grubunu anan yorumlar  %26.5
+  taban 1, karıştırılmış yorumlar (1.000)          %19.4 (en yüksek %21.6); p = 0.001
+    fark +7.1 [+5.3, +8.8]
+  taban 2, her zaman 'kadraj'                        %25.1
+    fark +1.5 [-1.3, +4.3]
+  hiçbir gruba girmeyen yorumlar %32.2
+  grup        modelde en çok katkı   yorumlarda anılma   model bu grubu seçince anılma
+  netlik                     54.8%               21.8%                           25.4%
+  ışık/ton                    2.1%               17.3%                           18.7%
+  renk                       12.7%                4.5%                            9.9%
+  kadraj                     22.4%               25.1%                           32.6%
+  yüz                         8.0%               10.2%                           46.0%
+
+ikincil: aynı çiftler, yalnızca modelle aynı kareyi seçenlerin yorumları: 653 çift, 389 seri, 2295 yorum
+  modelin en çok katkı veren grubunu anan yorumlar  %26.4
+  taban 1, karıştırılmış yorumlar (1.000)          %18.1 (en yüksek %20.7); p = 0.001
+    fark +8.6 [+6.2, +10.8]
+  taban 2, her zaman 'kadraj'                        %23.5
+    fark +2.9 [-1.0, +6.8]
+  hiçbir gruba girmeyen yorumlar %33.1
+  grup        modelde en çok katkı   yorumlarda anılma   model bu grubu seçince anılma
+  netlik                     54.7%               20.3%                           24.4%
+  ışık/ton                    1.7%               18.2%                           17.9%
+  renk                       13.5%                4.4%                            9.8%
+  kadraj                     21.7%               23.5%                           32.4%
+  yüz                         8.4%               11.4%                           48.7%
+
+ikincil: uyum ≥ %70, model yanlış: 350 çift, 228 seri, 1984 yorum
+  modelin en çok katkı veren grubunu anan yorumlar  %16.2
+  taban 1, karıştırılmış yorumlar (1.000)          %17.2 (en yüksek %20.5); p = 0.854
+    fark -0.8 [-2.7, +1.1]
+  taban 2, her zaman 'kadraj'                        %24.6
+    fark -8.4 [-11.7, -5.1]
+  hiçbir gruba girmeyen yorumlar %38.1
+  grup        modelde en çok katkı   yorumlarda anılma   model bu grubu seçince anılma
+  netlik                     48.3%               17.9%                           16.6%
+  ışık/ton                    3.1%               14.9%                           12.3%
+  renk                       16.9%                4.9%                            3.2%
+  kadraj                     27.4%               24.6%                           21.6%
+  yüz                         4.3%               10.4%                           30.0%
+
+ikincil: oyları eşit olmayan bütün çiftler: 2071 çift, 800 seri, 12052 yorum
+  modelin en çok katkı veren grubunu anan yorumlar  %22.6
+  taban 1, karıştırılmış yorumlar (1.000)          %18.4 (en yüksek %19.7); p = 0.001
+    fark +4.0 [+3.0, +5.1]
+  taban 2, her zaman 'kadraj'                        %26.5
+    fark -3.9 [-5.6, -2.2]
+  hiçbir gruba girmeyen yorumlar %35.6
+  grup        modelde en çok katkı   yorumlarda anılma   model bu grubu seçince anılma
+  netlik                     53.3%               19.2%                           20.6%
+  ışık/ton                    2.6%               15.5%                           16.5%
+  renk                       12.2%                4.3%                            6.8%
+  kadraj                     25.0%               26.5%                           30.3%
+  yüz                         7.0%                9.3%                           38.7%
