@@ -1,0 +1,128 @@
+İkinci ve üçüncü sınamanın üç ve daha çok kareli serileri: 832; insanların birincisi belirlenebilen 832
+Farklar yüzde puan; %95 GA seri düzeyinde önyükleme (5.000 yineleme)
+
+BİRLEŞİK (birincil): 832 seri
+  rastgele (beklenen)     Top-1 28.6
+  genişletilmiş model     Top-1 45.8 [42.4, 49.3]   Top-2 74.5
+  prototip                Top-1 43.1 [39.9, 46.6]   Top-2 73.1
+  yalnızca netlik         Top-1 39.5 [36.2, 42.8]   Top-2 67.9
+  güçlü netlik modeli     Top-1 40.7 [37.4, 44.1]   Top-2 68.0
+  SnapGrade               Top-1 36.6 [33.4, 40.0]   Top-2 66.2
+  bppicker                Top-1 38.1 [34.7, 41.5]   Top-2 67.3
+  bppicker (yüz kapalı)   Top-1 38.5 [35.3, 41.8]   Top-2 68.3
+  fark Top-1 genişletilmiş model − yalnızca netlik: +6.31 [+2.40, +10.10]
+  fark Top-1 genişletilmiş model − güçlü netlik modeli: +5.11 [+1.74, +8.41]
+  fark Top-1 genişletilmiş model − SnapGrade: +9.19 [+5.11, +13.40]
+  fark Top-1 genişletilmiş model − bppicker: +7.69 [+3.25, +12.14]
+  fark Top-1 genişletilmiş model − bppicker (yüz kapalı): +7.27 [+3.31, +11.18]
+  fark Top-1 prototip − yalnızca netlik: +3.67 [-0.24, +7.33]
+  fark Top-1 prototip − güçlü netlik modeli: +2.46 [-0.90, +5.95]
+  fark Top-1 prototip − SnapGrade: +6.55 [+2.46, +10.58]
+  fark Top-1 prototip − bppicker: +5.05 [+0.72, +9.38]
+  fark Top-1 prototip − bppicker (yüz kapalı): +4.63 [+0.66, +8.59]
+  fark Top-1 prototip − genişletilmiş model: -2.64 [-4.57, -0.72]
+
+ikinci sınama: 306 seri
+  rastgele (beklenen)     Top-1 28.3
+  genişletilmiş model     Top-1 40.5 [35.3, 45.8]   Top-2 70.6
+  prototip                Top-1 38.2 [32.7, 43.8]   Top-2 67.3
+  yalnızca netlik         Top-1 33.8 [28.6, 39.2]   Top-2 66.0
+  güçlü netlik modeli     Top-1 35.5 [30.2, 40.8]   Top-2 65.0
+  SnapGrade               Top-1 34.2 [28.9, 39.5]   Top-2 61.1
+  bppicker                Top-1 37.6 [32.0, 42.8]   Top-2 65.0
+  bppicker (yüz kapalı)   Top-1 36.1 [30.7, 41.3]   Top-2 66.7
+  fark Top-1 genişletilmiş model − yalnızca netlik: +6.70 [+0.65, +12.58]
+  fark Top-1 genişletilmiş model − güçlü netlik modeli: +5.07 [-0.33, +10.29]
+  fark Top-1 genişletilmiş model − SnapGrade: +6.37 [-0.33, +12.75]
+  fark Top-1 genişletilmiş model − bppicker: +2.94 [-4.25, +10.13]
+  fark Top-1 genişletilmiş model − bppicker (yüz kapalı): +4.41 [-1.80, +10.78]
+  fark Top-1 prototip − yalnızca netlik: +4.41 [-1.47, +10.13]
+  fark Top-1 prototip − güçlü netlik modeli: +2.78 [-2.78, +8.33]
+  fark Top-1 prototip − SnapGrade: +4.08 [-2.29, +10.30]
+  fark Top-1 prototip − bppicker: +0.65 [-6.54, +8.17]
+  fark Top-1 prototip − bppicker (yüz kapalı): +2.12 [-4.25, +8.66]
+  fark Top-1 prototip − genişletilmiş model: -2.29 [-5.56, +0.98]
+
+üçüncü sınama: 526 seri
+  rastgele (beklenen)     Top-1 28.8
+  genişletilmiş model     Top-1 48.9 [44.7, 53.0]   Top-2 76.8
+  prototip                Top-1 46.0 [41.8, 50.2]   Top-2 76.4
+  yalnızca netlik         Top-1 42.8 [38.6, 47.1]   Top-2 69.0
+  güçlü netlik modeli     Top-1 43.7 [39.6, 48.0]   Top-2 69.8
+  SnapGrade               Top-1 38.0 [33.8, 42.2]   Top-2 69.2
+  bppicker                Top-1 38.4 [34.2, 42.6]   Top-2 68.6
+  bppicker (yüz kapalı)   Top-1 39.9 [35.7, 44.1]   Top-2 69.2
+  fark Top-1 genişletilmiş model − yalnızca netlik: +6.08 [+1.14, +10.84]
+  fark Top-1 genişletilmiş model − güçlü netlik modeli: +5.13 [+0.76, +9.41]
+  fark Top-1 genişletilmiş model − SnapGrade: +10.84 [+5.70, +16.16]
+  fark Top-1 genişletilmiş model − bppicker: +10.46 [+4.75, +15.97]
+  fark Top-1 genişletilmiş model − bppicker (yüz kapalı): +8.94 [+3.80, +14.07]
+  fark Top-1 prototip − yalnızca netlik: +3.23 [-1.90, +8.17]
+  fark Top-1 prototip − güçlü netlik modeli: +2.28 [-2.28, +6.75]
+  fark Top-1 prototip − SnapGrade: +7.98 [+2.47, +13.31]
+  fark Top-1 prototip − bppicker: +7.60 [+1.90, +13.12]
+  fark Top-1 prototip − bppicker (yüz kapalı): +6.08 [+0.95, +11.22]
+  fark Top-1 prototip − genişletilmiş model: -2.85 [-5.32, -0.57]
+
+birincisi belirgin seriler: 334 seri
+  rastgele (beklenen)     Top-1 29.3
+  genişletilmiş model     Top-1 53.6 [48.2, 59.0]   Top-2 80.2
+  prototip                Top-1 50.0 [44.6, 55.4]   Top-2 78.4
+  yalnızca netlik         Top-1 46.1 [40.7, 51.5]   Top-2 72.8
+  güçlü netlik modeli     Top-1 48.2 [42.8, 53.6]   Top-2 72.8
+  SnapGrade               Top-1 39.2 [33.8, 44.3]   Top-2 71.0
+  bppicker                Top-1 41.0 [35.9, 46.4]   Top-2 73.4
+  bppicker (yüz kapalı)   Top-1 44.6 [39.2, 50.0]   Top-2 74.9
+  fark Top-1 genişletilmiş model − yalnızca netlik: +7.49 [+1.20, +13.77]
+  fark Top-1 genişletilmiş model − güçlü netlik modeli: +5.39 [+0.00, +10.78]
+  fark Top-1 genişletilmiş model − SnapGrade: +14.37 [+8.08, +20.66]
+  fark Top-1 genişletilmiş model − bppicker: +12.57 [+5.39, +19.76]
+  fark Top-1 genişletilmiş model − bppicker (yüz kapalı): +8.98 [+2.69, +15.27]
+  fark Top-1 prototip − yalnızca netlik: +3.89 [-2.40, +9.88]
+  fark Top-1 prototip − güçlü netlik modeli: +1.80 [-3.75, +7.49]
+  fark Top-1 prototip − SnapGrade: +10.78 [+4.19, +17.37]
+  fark Top-1 prototip − bppicker: +8.98 [+1.80, +16.17]
+  fark Top-1 prototip − bppicker (yüz kapalı): +5.39 [-1.20, +11.98]
+  fark Top-1 prototip − genişletilmiş model: -3.59 [-6.89, -0.60]
+
+üç kareli: 473 seri
+  rastgele (beklenen)     Top-1 33.3
+  genişletilmiş model     Top-1 48.6 [44.0, 53.1]   Top-2 80.8
+  prototip                Top-1 47.1 [42.3, 51.6]   Top-2 80.8
+  yalnızca netlik         Top-1 45.2 [40.8, 49.7]   Top-2 76.7
+  güçlü netlik modeli     Top-1 45.1 [40.7, 49.6]   Top-2 75.1
+  SnapGrade               Top-1 40.4 [35.9, 44.8]   Top-2 74.6
+  bppicker                Top-1 43.6 [39.1, 48.2]   Top-2 75.3
+  bppicker (yüz kapalı)   Top-1 43.8 [39.3, 48.2]   Top-2 75.9
+  fark Top-1 genişletilmiş model − yalnızca netlik: +3.38 [-1.69, +8.46]
+  fark Top-1 genişletilmiş model − güçlü netlik modeli: +3.49 [-0.74, +7.72]
+  fark Top-1 genişletilmiş model − SnapGrade: +8.25 [+2.75, +13.74]
+  fark Top-1 genişletilmiş model − bppicker: +5.07 [-0.85, +11.21]
+  fark Top-1 genişletilmiş model − bppicker (yüz kapalı): +4.86 [-0.63, +10.15]
+  fark Top-1 prototip − yalnızca netlik: +1.90 [-3.17, +6.77]
+  fark Top-1 prototip − güçlü netlik modeli: +2.01 [-2.64, +6.45]
+  fark Top-1 prototip − SnapGrade: +6.77 [+1.27, +12.26]
+  fark Top-1 prototip − bppicker: +3.59 [-2.54, +9.51]
+  fark Top-1 prototip − bppicker (yüz kapalı): +3.38 [-1.90, +8.67]
+  fark Top-1 prototip − genişletilmiş model: -1.48 [-4.02, +1.06]
+
+dört ve üstü kareli: 359 seri
+  rastgele (beklenen)     Top-1 22.5
+  genişletilmiş model     Top-1 42.1 [36.8, 47.4]   Top-2 66.3
+  prototip                Top-1 37.9 [32.9, 42.9]   Top-2 63.0
+  yalnızca netlik         Top-1 31.9 [27.0, 36.6]   Top-2 56.3
+  güçlü netlik modeli     Top-1 34.8 [29.9, 39.6]   Top-2 58.8
+  SnapGrade               Top-1 31.6 [26.7, 36.5]   Top-2 55.2
+  bppicker                Top-1 30.9 [26.2, 35.7]   Top-2 56.8
+  bppicker (yüz kapalı)   Top-1 31.6 [26.7, 36.4]   Top-2 58.2
+  fark Top-1 genişletilmiş model − yalnızca netlik: +10.17 [+4.32, +16.16]
+  fark Top-1 genişletilmiş model − güçlü netlik modeli: +7.24 [+2.09, +12.81]
+  fark Top-1 genişletilmiş model − SnapGrade: +10.45 [+4.18, +16.71]
+  fark Top-1 genişletilmiş model − bppicker: +11.14 [+4.74, +18.11]
+  fark Top-1 genişletilmiş model − bppicker (yüz kapalı): +10.45 [+4.74, +16.57]
+  fark Top-1 prototip − yalnızca netlik: +5.99 [+0.14, +11.98]
+  fark Top-1 prototip − güçlü netlik modeli: +3.06 [-2.37, +8.64]
+  fark Top-1 prototip − SnapGrade: +6.27 [+0.14, +12.53]
+  fark Top-1 prototip − bppicker: +6.96 [+0.84, +13.65]
+  fark Top-1 prototip − bppicker (yüz kapalı): +6.27 [+0.28, +12.40]
+  fark Top-1 prototip − genişletilmiş model: -4.18 [-7.24, -1.39]
