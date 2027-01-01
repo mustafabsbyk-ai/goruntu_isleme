@@ -1,0 +1,32 @@
+{'geliştirme': (1795, 4683), 'sinama2': (800, 2134), 'sinama3': (1360, 3590)}
+aynı seri içi en küçük uzaklık: %25/ortanca/%75 [156. 202. 234.]
+sinama2 eşik 20 kare 1 seri 1
+sinama2 eşik 40 kare 1 seri 1
+sinama2 eşik 60 kare 1 seri 1
+sinama2 eşik 80 kare 4 seri 4
+sinama2 eşik 100 kare 16 seri 13
+    3938 4125 10
+    2458 2455 68
+    558 2797 76
+    4417 4418 78
+    4417 399 84
+    2683 2685 89
+    1834 1823 90
+    3546 3328 92
+    3546 2542 92
+    5752 5751 94
+sinama3 eşik 20 kare 0 seri 0
+sinama3 eşik 40 kare 0 seri 0
+sinama3 eşik 60 kare 0 seri 0
+sinama3 eşik 80 kare 4 seri 4
+sinama3 eşik 100 kare 15 seri 11
+    2457 2455 70
+    2450 1823 73
+    2522 2531 74
+    3955 2322 75
+    4073 4077 85
+    4477 3108 88
+    3955 2322 92
+    3548 222 93
+    4555 2116 94
+    4477 2542 94

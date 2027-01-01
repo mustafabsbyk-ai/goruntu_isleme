@@ -1,0 +1,29 @@
+
+A. Her kural tek başına, kuralsız modele eklendiğinde birinci öneri
+  goz                      bütün  değişen  38  düzelen  11  bozulan  17  ikisi de yanlış  10  ikinci öneri 190
+  goz                      3+     değişen  25  düzelen   4  bozulan  11  ikisi de yanlış  10  ikinci öneri 101
+  eleme (ağız, kayıp yüz)  bütün  değişen  45  düzelen  18  bozulan  18  ikisi de yanlış   9  ikinci öneri 187
+  eleme (ağız, kayıp yüz)  3+     değişen  20  düzelen   6  bozulan   5  ikisi de yanlış   9  ikinci öneri 104
+  parlak                   bütün  değişen   4  düzelen   0  bozulan   4  ikisi de yanlış   0  ikinci öneri 202
+  parlak                   3+     değişen   3  düzelen   0  bozulan   3  ikisi de yanlış   0  ikinci öneri 108
+  karanlik                 bütün  değişen  10  düzelen   3  bozulan   5  ikisi de yanlış   2  ikinci öneri 199
+  karanlik                 3+     değişen   4  düzelen   0  bozulan   2  ikisi de yanlış   2  ikinci öneri 106
+  gurultu                  bütün  değişen   3  düzelen   2  bozulan   1  ikisi de yanlış   0  ikinci öneri 206
+  gurultu                  3+     değişen   2  düzelen   1  bozulan   1  ikisi de yanlış   0  ikinci öneri 108
+  hepsi                    bütün  değişen  89  düzelen  28  bozulan  44  ikisi de yanlış  17  ikinci öneri 179
+  hepsi                    3+     değişen  48  düzelen   9  bozulan  22  ikisi de yanlış  17  ikinci öneri 100
+son sistem Top-1 0.53625 beklenen .536
+
+B0. Çok ölçütlü netlik tabanı (5 netlik ölçütü, aynı eğitim) {'sharp_lapvar': 0.017, 'sharp_tenengrad': 0.0, 'tenengrad_center': 0.088, 'laplace_half': 0.053, 'reblur': 0.0}
+  bütün  {'bt': 55.5, 'ham': 50.4, 'cok': 50.9, 'son': 53.6}  bt-çok +4.6 [+1.1; +8.2]  son-çok +2.8 [-0.9; +6.5]  bt-ham +5.1 [+1.1; +9.0]
+  iki    {'bt': 64.3, 'ham': 58.5, 'cok': 60.0, 'son': 63.7}  bt-çok +4.4 [-0.2; +8.9]  son-çok +3.7 [-1.0; +8.5]  bt-ham +5.8 [+0.6; +11.0]
+  3+     {'bt': 42.1, 'ham': 38.1, 'cok': 37.1, 'son': 38.4}  bt-çok +5.0 [-0.6; +10.7]  son-çok +1.3 [-4.7; +7.2]  bt-ham +4.1 [-2.5; +10.4]
+  çift 0.0 bt/çok (0.6403085824493732, 0.6012536162005786, '+3.9 [+1.2, +6.6]', 2074) bt/ham (0.6403085824493732, 0.5879942140790743, '+5.2 [+2.3, +8.1]', 2074)
+  çift 0.7 bt/çok (0.7017841971112999, 0.6444350042480883, '+5.7 [+2.3, +9.4]', 1177) bt/ham (0.7017841971112999, 0.6223449447748514, '+7.9 [+3.8, +12.0]', 1177)
+
+C. Eşit ikinci öneri bütçesi, 3+ kareli seriler
+  bütçe 109/318: BT farkı 52.5%, BT sırası+rastgele seri 52.2%, BT sırası+netlik farkı 50.0%, netlik sırası+netlik farkı 48.1%
+    BT−rastgele +0.4 [-2.4; +3.3]  BT−netlik farkı +2.5 [-1.3; +6.3]  BT−yalnız netlik +4.4 [-1.9; +10.7]
+  bütçe 100/318: BT farkı 51.9%, BT sırası+rastgele seri 51.3%, BT sırası+netlik farkı 50.0%, netlik sırası+netlik farkı 47.8%
+    BT−rastgele +0.6 [-2.2; +3.5]  BT−netlik farkı +1.9 [-2.2; +5.7]  BT−yalnız netlik +4.1 [-2.2; +10.4]
+  prototip 0.49056603773584906 kendi sırası+rastgele 0.48846960167714887 +0.2 [-2.6; +3.2]

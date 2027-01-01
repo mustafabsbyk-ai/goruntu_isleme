@@ -131,6 +131,8 @@ Flask 3.1.3 ile denenmiştir. `models/` klasöründe Haar kaskadları (OpenCV de
 | H10 tercih olasılığının kalibrasyonu (yalnızca doğrulama) | `python scripts/h10_kalibrasyon.py --out <txt>` (sonuç `sonuclar/hafta10/h10_kalibrasyon.txt`) |
 | H10 uçtan uca işlem süresi (Tablo 18) | `python scripts/h10_sure.py --telefon cekim --out <txt>` (sonuç `sonuclar/hafta10/h10_sure.txt`; `--telefon` isteğe bağlıdır) |
 | H11 SnapGrade ve bppicker ile karşılaştırma (yalnızca doğrulama; rapor Bölüm 5.4.8) | `python scripts/h11_rakip_kiyas.py --out <txt>` (sonuç `sonuclar/hafta11/h11_rakip_kiyas.txt`); puanların üretilmesi: `scripts/h11_rakip_olc.py` (yazılımların kaynak kodu depoda yoktur) |
+| H12 kuralların tek tek etkisi, güçlü netlik modeli, eşit ikinci öneri bütçesi (yalnızca doğrulama; rapor Bölüm 5.4.6, Tablo 25 ve 26) | `python scripts/h12_kural_butce.py --out <txt>` (sonuç `sonuclar/hafta12/h12_kural_butce.txt`) |
+| H12 bölümler arası benzerlik (rapor Bölüm 6.2) | etkisi, eğitim ve doğrulama serilerinde: `python scripts/h12_album_etkisi.py --out <txt>`; benzer karelerin aranması: `python scripts/h12_benzer_seri.py --out <txt>` (sonuçlar `sonuclar/hafta12/`) |
 | pozlama kuralının eşiği (eğitimde seçim, doğrulamada denetim) | `python scripts/h6_pozlama_kurali.py --out sonuclar/hafta6/h6_pozlama_kurali.txt` |
 | seçimde maske v2 mi v3 mü (doğrulama) | v3 önbellekleri `--mask-method v3` ile üretilir; `python scripts/h5_maske_secimi.py` |
 | eski tek bölmeli betik (ilk denemeler; raporlanan sonuçlar `h5_deney.py` ile alındı) | `python scripts/eval_triage.py train/ablation/coverage/robustness/night ...` |
