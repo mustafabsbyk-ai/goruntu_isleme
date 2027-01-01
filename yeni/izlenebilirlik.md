@@ -1,6 +1,6 @@
 # Sayıların kaynakları
 
-Rapora sonradan giren her sayının kaynağı. Yollar proje klasörüne göredir.
+Tablo numaraları "(teslim 22)" raporuna göredir. Rapora sonradan giren her sayının kaynağı. Yollar proje klasörüne göredir.
 Ağırlık dosyası `weights_tercih3.json`, çalışmanın başında (SHA-256, satır sonu LF):
 `71faf586e2914c60fc161800d9b7449251ea040fdbc35fb846a8ae4016cdeb74`
 
@@ -15,15 +15,15 @@ Ağırlık dosyası `weights_tercih3.json`, çalışmanın başında (SHA-256, s
 | 5.2, H4, kırpmasız ilk ölçüm | %72,6; belirsiz %41,0 | `sonuclar/hafta4/h4_kontrollu_cekim.txt` |
 | 5.2, H4, her zaman "açık" | 81/101 = %80,2 | `h4_kontrollu_kirpilmis_son.txt`: karar verilen açık göz 21+18+21+21 |
 | 5.2, H4, gözlük | gözlüksüz 75/87 = %86,2; gözlüklü 11/14 = %78,6 | fotoğraf bazındaki ham ölçüm (KVKK gereği depoda yok) |
-| Tablo 20 ve 6.2, H2 | 7 seri tek sahnede; 21/147 = %14,3 | `sonuclar/hafta10/h10_sure.txt`, telefon satırı; oran hesaplandı |
+| Tablo 21 ve 6.2, H2 | 7 seri tek sahnede; 21/147 = %14,3 | `sonuclar/hafta10/h10_sure.txt`, telefon satırı; oran hesaplandı |
 | 5.1, etkin ölçüt sayısı | 14 (yalnızca eğitim), 16 (teslim edilen) | `sonuclar/hafta7/h7_tercih_secim_son.txt`, `weights_tercih3.json` |
 | 6.2, gürültü kuralı | fark > 3: eğitimde 4, doğrulamada 12 çift | `sonuclar/hafta8/h8_kusur_kurali_son.txt` |
 | 6.1, çekimser karar | olasılık 0,520–0,547: uyum %55,2 | `sonuclar/hafta10/h10_kalibrasyon.txt` |
 | 1.3, kümeleme eşiği | 100 seride %90,2 → %93,5; 40 seride %95,5 → %94,5 | `sonuclar/calisma5/sinama3_v3_K100.txt`, `sinama3_v3_K40.txt` |
 | 1.3, kuralların bedeli | 832 seride Top-1 −2,6 puan | `sonuclar/hafta13/h13_seri_sinama.txt` |
 | 6.1, literatür farkı | 4,4 ile 11,5 puan | 74,7 − 70,3 ve 74,7 − 63,2 |
-| Tablo 28, eşikler | bütün değerler | `bestframe/config.py`, `bestframe/faces.py` (`eye_decision`, `mouth_status`) |
-| Tablo 28 notu, ağız | 0,058 ve 0,414 | `sonuclar/hafta5/h7_agiz_dagilim.txt` |
+| Tablo 29, eşikler | bütün değerler | `bestframe/config.py`, `bestframe/faces.py` (`eye_decision`, `mouth_status`) |
+| Tablo 29 notu, ağız | 0,058 ve 0,414 | `sonuclar/hafta5/h7_agiz_dagilim.txt` |
 
 ## Kaynakça denetimi
 
@@ -43,3 +43,20 @@ Plan, sözlük ve betik ölçümden önce kaydedildi: `e7dc1e9`. Ölçüm bir ke
 | örtüşme %26,5; karıştırılmış yorumlar %19,4, fark +7,1 [+5,3; +8,8]; her zaman "kadraj" %25,1, fark +1,5 [−1,3; +4,3] | `sonuclar/hafta14/h14_gerekce.txt`, BİRİNCİL |
 | modelin yanıldığı çiftler: %16,2; karıştırılmış %17,2, fark −0,8 [−2,7; +1,1] | aynı dosya, ikincil |
 | grup dağılımları ve gruba girmeyen yorumlar | aynı dosya |
+
+## WhatsApp benzeri sıkıştırma
+
+Plan ve betik ölçümden önce kaydedildi: `e863372`. Ölçüm bir kez yapıldı.
+
+| Sayı | Kaynak |
+|---|---|
+| %68,1 → %67,3; fark −0,8 [−2,6; +1,0]; birinci önerinin değiştiği seriler %13,2 | `sonuclar/hafta15/h15_whatsapp.txt`, (a) |
+| kusursuz poz önde %97,1 → %98,9; kapalı göz 19/21 → 17/21 | aynı dosya, (b), "özgün" ve "küçük" |
+
+## Katkılar, özet ve tartışma (teslim 22)
+
+| Sayı | Kaynak |
+|---|---|
+| 832 seride %45,8; %43,1; SnapGrade %36,6; bppicker %38,1 | `sonuclar/hafta13/h13_seri_sinama.txt` |
+| 14.626 eğitim yorumu, 995 seri | `sonuclar/hafta14/h14_plan.txt` |
+| arXiv 1606.03556 ve 2606.29689 | PDF'leri açılıp okundu |

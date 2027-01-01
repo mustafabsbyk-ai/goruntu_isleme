@@ -1,0 +1,11 @@
+(a) Photo Triage doğrulama: 800 seri; küçük WhatsApp sürümü ile özgün, prototip
+  BİRİNCİL uyum ≥ %70    1177 çift   özgün %68.1   WhatsApp %67.3   fark -0.8 [-2.6, +1.0]
+  bütün çiftler          2074 çift   özgün %62.2   WhatsApp %61.5   fark -0.7 [-2.0, +0.7]
+  birinci önerinin değiştiği seriler %13.2 [11.0, 15.6]
+  iki kare önerilen seriler: özgün %22.4, küçük %20.9
+
+(b) telefon: 7 seri, 147 kare; teslim edilen ağırlıklar
+  özgün     birinci öneri kusursuz poz 6/7; kusursuz poz önde 367/378 (%97.1); göz kararı özgünle aynı 147/147; açık göz 21/21, kapalı göz 19/21
+  yüksek    birinci öneri kusursuz poz 7/7; kusursuz poz önde 359/378 (%95.0); göz kararı özgünle aynı 139/147; açık göz 21/21, kapalı göz 18/21
+  küçük     birinci öneri kusursuz poz 6/7; kusursuz poz önde 374/378 (%98.9); göz kararı özgünle aynı 135/147; açık göz 21/21, kapalı göz 17/21
+  karışık   birinci öneri kusursuz poz 6/7; kusursuz poz önde 372/378 (%98.4); göz kararı özgünle aynı 143/147; açık göz 21/21, kapalı göz 18/21
