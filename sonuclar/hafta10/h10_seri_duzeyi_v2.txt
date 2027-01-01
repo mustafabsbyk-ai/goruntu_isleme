@@ -1,0 +1,96 @@
+Photo Triage doğrulama: 800 seri (sıra bilgisi eksik ya da birincisi eşit 0 seri dışarıda); ağırlıklar yalnızca eğitimde öğrenildi
+
+bütün seriler: 800 seri, ortalama 2.63 kare
+  rastgele              Top-1 41.8 [41.0, 42.5]   Top-2 83.6
+  ilk kare              Top-1 39.5 [36.1, 42.9]   Top-2 83.1
+  yalnızca netlik       Top-1 50.4 [47.0, 53.8]   Top-2 88.2
+  ilk model             Top-1 51.4 [47.9, 54.8]   Top-2 88.2
+  genişletilmiş model   Top-1 55.5 [52.0, 58.9]   Top-2 88.6
+  tam sistem            Top-1 53.9 [50.4, 57.4]   Top-2 88.6
+  son sistem            Top-1 53.6 [50.1, 57.1]   Top-2 88.8
+  fark Top-1 genişletilmiş model - yalnızca netlik: +5.1 [+1.1, +9.0]
+  fark Top-1 son sistem - yalnızca netlik: +3.2 [-1.0, +7.4]
+  fark Top-1 son sistem - genişletilmiş model: -1.9 [-4.0, +0.2]
+  fark Top-1 genişletilmiş model - ilk kare: +16.0 [+11.0, +20.6]
+  fark Top-2 genişletilmiş model - yalnızca netlik: +0.4 [-1.9, +2.6]
+  fark Top-2 son sistem - yalnızca netlik: +0.5 [-1.9, +2.9]
+  fark Top-2 son sistem - genişletilmiş model: +0.1 [-1.1, +1.5]
+  fark Top-2 genişletilmiş model - ilk kare: +5.5 [+2.8, +8.3]
+  genişletilmiş model önerisi: içinde 64.4; iki kare önerilen 205 seri (25.6%); Top-1 tek kare önerilende 58.3, iki kare önerilende 47.3 (ikisinden biri 82.0)
+  son sistem önerisi: içinde 61.5; iki kare önerilen 179 seri (22.4%); Top-1 tek kare önerilende 55.4, iki kare önerilende 47.5 (ikisinden biri 82.7)
+
+iki kareli: 482 seri, ortalama 2.00 kare
+  rastgele              Top-1 50.0 [50.0, 50.0]   Top-2 100.0
+  ilk kare              Top-1 48.3 [44.0, 52.9]   Top-2 100.0
+  yalnızca netlik       Top-1 58.5 [54.1, 62.9]   Top-2 100.0
+  ilk model             Top-1 58.9 [54.6, 63.3]   Top-2 100.0
+  genişletilmiş model   Top-1 64.3 [60.0, 68.7]   Top-2 100.0
+  tam sistem            Top-1 63.7 [59.3, 68.0]   Top-2 100.0
+  son sistem            Top-1 63.7 [59.3, 68.0]   Top-2 100.0
+  fark Top-1 genişletilmiş model - yalnızca netlik: +5.8 [+0.6, +11.0]
+  fark Top-1 son sistem - yalnızca netlik: +5.2 [-0.2, +10.6]
+  fark Top-1 son sistem - genişletilmiş model: -0.6 [-3.3, +2.1]
+  fark Top-1 genişletilmiş model - ilk kare: +16.0 [+9.5, +22.6]
+  fark Top-2 genişletilmiş model - yalnızca netlik: +0.0 [+0.0, +0.0]
+  fark Top-2 son sistem - yalnızca netlik: +0.0 [+0.0, +0.0]
+  fark Top-2 son sistem - genişletilmiş model: +0.0 [+0.0, +0.0]
+  fark Top-2 genişletilmiş model - ilk kare: +0.0 [+0.0, +0.0]
+  genişletilmiş model önerisi: içinde 72.2; iki kare önerilen 96 seri (19.9%); Top-1 tek kare önerilende 65.3, iki kare önerilende 60.4 (ikisinden biri 100.0)
+  son sistem önerisi: içinde 69.7; iki kare önerilen 79 seri (16.4%); Top-1 tek kare önerilende 63.8, iki kare önerilende 63.3 (ikisinden biri 100.0)
+
+üç ve üstü kareli: 318 seri, ortalama 3.58 kare
+  rastgele              Top-1 29.4 [28.8, 30.0]   Top-2 58.7
+  ilk kare              Top-1 26.1 [21.4, 30.8]   Top-2 57.5
+  yalnızca netlik       Top-1 38.1 [33.0, 43.4]   Top-2 70.4
+  ilk model             Top-1 39.9 [34.6, 45.3]   Top-2 70.4
+  genişletilmiş model   Top-1 42.1 [36.8, 47.5]   Top-2 71.4
+  tam sistem            Top-1 39.0 [34.0, 44.3]   Top-2 71.4
+  son sistem            Top-1 38.4 [33.3, 43.7]   Top-2 71.7
+  fark Top-1 genişletilmiş model - yalnızca netlik: +4.1 [-2.5, +10.4]
+  fark Top-1 son sistem - yalnızca netlik: +0.3 [-6.3, +6.9]
+  fark Top-1 son sistem - genişletilmiş model: -3.8 [-7.2, -0.3]
+  fark Top-1 genişletilmiş model - ilk kare: +16.0 [+8.8, +23.6]
+  fark Top-2 genişletilmiş model - yalnızca netlik: +0.9 [-4.7, +6.6]
+  fark Top-2 son sistem - yalnızca netlik: +1.3 [-4.4, +7.2]
+  fark Top-2 son sistem - genişletilmiş model: +0.3 [-3.1, +3.8]
+  fark Top-2 genişletilmiş model - ilk kare: +13.8 [+6.9, +20.8]
+  genişletilmiş model önerisi: içinde 52.5; iki kare önerilen 109 seri (34.3%); Top-1 tek kare önerilende 45.5, iki kare önerilende 35.8 (ikisinden biri 66.1)
+  son sistem önerisi: içinde 49.1; iki kare önerilen 100 seri (31.4%); Top-1 tek kare önerilende 39.9, iki kare önerilende 35.0 (ikisinden biri 69.0)
+
+belirgin birincili, bütün: 422 seri, ortalama 2.50 kare
+  rastgele              Top-1 43.4 [42.4, 44.3]   Top-2 86.7
+  ilk kare              Top-1 41.5 [36.7, 46.2]   Top-2 87.9
+  yalnızca netlik       Top-1 56.6 [51.9, 61.6]   Top-2 92.7
+  ilk model             Top-1 56.4 [51.7, 61.1]   Top-2 92.9
+  genişletilmiş model   Top-1 64.9 [60.4, 69.4]   Top-2 92.7
+  tam sistem            Top-1 62.8 [58.3, 67.5]   Top-2 91.7
+  son sistem            Top-1 62.8 [58.3, 67.5]   Top-2 92.2
+  fark Top-1 genişletilmiş model - yalnızca netlik: +8.3 [+2.8, +14.0]
+  fark Top-1 son sistem - yalnızca netlik: +6.2 [+0.5, +11.8]
+  fark Top-1 son sistem - genişletilmiş model: -2.1 [-5.0, +0.7]
+  fark Top-1 genişletilmiş model - ilk kare: +23.5 [+16.8, +30.1]
+  fark Top-2 genişletilmiş model - yalnızca netlik: +0.0 [-2.4, +2.4]
+  fark Top-2 son sistem - yalnızca netlik: -0.5 [-3.1, +2.1]
+  fark Top-2 son sistem - genişletilmiş model: -0.5 [-2.4, +1.2]
+  fark Top-2 genişletilmiş model - ilk kare: +4.7 [+1.4, +8.3]
+  genişletilmiş model önerisi: içinde 73.2; iki kare önerilen 98 seri (23.2%); Top-1 tek kare önerilende 69.1, iki kare önerilende 51.0 (ikisinden biri 86.7)
+  son sistem önerisi: içinde 69.4; iki kare önerilen 82 seri (19.4%); Top-1 tek kare önerilende 65.3, iki kare önerilende 52.4 (ikisinden biri 86.6)
+
+belirgin birincili, üç ve üstü: 136 seri, ortalama 3.57 kare
+  rastgele              Top-1 29.4 [28.5, 30.4]   Top-2 58.9
+  ilk kare              Top-1 30.1 [22.8, 38.2]   Top-2 62.5
+  yalnızca netlik       Top-1 46.3 [37.5, 54.4]   Top-2 77.2
+  ilk model             Top-1 45.6 [36.8, 53.7]   Top-2 77.9
+  genişletilmiş model   Top-1 50.7 [42.6, 58.8]   Top-2 77.2
+  tam sistem            Top-1 42.6 [33.8, 51.5]   Top-2 74.3
+  son sistem            Top-1 42.6 [33.8, 51.5]   Top-2 75.7
+  fark Top-1 genişletilmiş model - yalnızca netlik: +4.4 [-5.1, +14.0]
+  fark Top-1 son sistem - yalnızca netlik: -3.7 [-14.0, +6.6]
+  fark Top-1 son sistem - genişletilmiş model: -8.1 [-14.0, -2.2]
+  fark Top-1 genişletilmiş model - ilk kare: +20.6 [+9.6, +31.6]
+  fark Top-2 genişletilmiş model - yalnızca netlik: +0.0 [-8.1, +8.1]
+  fark Top-2 son sistem - yalnızca netlik: -1.5 [-9.6, +6.6]
+  fark Top-2 son sistem - genişletilmiş model: -1.5 [-6.6, +3.7]
+  fark Top-2 genişletilmiş model - ilk kare: +14.7 [+4.4, +25.0]
+  genişletilmiş model önerisi: içinde 61.8; iki kare önerilen 48 seri (35.3%); Top-1 tek kare önerilende 55.7, iki kare önerilende 41.7 (ikisinden biri 72.9)
+  son sistem önerisi: içinde 52.9; iki kare önerilen 41 seri (30.1%); Top-1 tek kare önerilende 44.2, iki kare önerilende 39.0 (ikisinden biri 73.2)
