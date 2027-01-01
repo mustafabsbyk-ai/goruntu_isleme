@@ -1,0 +1,20 @@
+Doğrulama: 800 seri; farklar puan, seri düzeyinde önyükleme %95 GA (5.000 yineleme)
+
+SnapGrade: 2102 karenin 639 tanesinde yüz bulundu (%30)
+bppicker: 2102 karenin 1731 tanesinde yüz bulundu (%82)
+bppicker (yüz kapalı): 2102 karenin 0 tanesinde yüz bulundu (%0)
+
+yöntem                    uyum≥%70     tüm   Top-1
+genişletilmiş model           70.2    64.0    55.5
+prototip                      68.1    62.2    53.6
+yalnızca netlik               62.2    58.8    50.4
+SnapGrade                     59.0    55.4    45.9
+bppicker                      55.5    54.8    45.6
+bppicker (yüz kapalı)         61.3    57.8    48.8
+
+genişletilmiş model − SnapGrade: uyum≥%70 +11.2 [+7.1, +15.5]; tüm +8.6 [+5.4, +11.8]; Top-1 +9.6 [+5.2, +13.9]
+genişletilmiş model − bppicker: uyum≥%70 +14.7 [+10.2, +19.4]; tüm +9.2 [+6.0, +12.4]; Top-1 +9.9 [+5.2, +14.6]
+genişletilmiş model − bppicker (yüz kapalı): uyum≥%70 +8.9 [+4.7, +13.0]; tüm +6.2 [+3.3, +9.1]; Top-1 +6.7 [+2.6, +10.8]
+prototip − SnapGrade: uyum≥%70 +9.0 [+5.0, +13.4]; tüm +6.7 [+3.5, +9.9]; Top-1 +7.7 [+3.3, +11.9]
+prototip − bppicker: uyum≥%70 +12.5 [+8.1, +17.1]; tüm +7.3 [+4.1, +10.5]; Top-1 +8.1 [+3.4, +12.6]
+prototip − bppicker (yüz kapalı): uyum≥%70 +6.8 [+2.7, +10.9]; tüm +4.3 [+1.4, +7.2]; Top-1 +4.8 [+0.4, +9.0]
