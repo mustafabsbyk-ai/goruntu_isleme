@@ -1,0 +1,16 @@
+WHATSAPP ÖLÇÜMÜ PLANI (02.01.2027) - ölçümden önce yazıldı
+
+Soru      Fotoğraflar WhatsApp'tan geçince prototipin önerileri ve insan tercihiyle uyumu değişiyor mu?
+Ayarlar   WhatsApp'tan alınmış gerçek dosyaların yalnızca boyut ve niceleme tablosu okundu (görüntülere bakılmadı):
+          768x1024 ve 3840x5120; JPEG kalitesi yaklaşık 91, 4:2:0. Koşullar bu iki boyuta göre kuruldu.
+          Gerçek gönderim değil, benzetimdir. WhatsApp'ın başka boyutları (ör. 1600 piksel) bu örneklerde görülmedi.
+Önceki    h6_telefon.py (1600 piksel, kalite 70) biliniyordu: kusursuz poz önde %97,1 -> %89,4.
+(a)       800 Photo Triage doğrulama serisi, model yalnızca eğitim serilerinde öğrenilmiş (L2 = 100), kurallar açık.
+          Her kare "küçük" sürüme çevrilir. Bu kareler çoğunlukla zaten 1024 pikselden küçüktür; (a) esas olarak
+          yeniden sıkıştırmanın etkisini ölçer. Sınama serileri kullanılmaz.
+Birincil  Uyumu >= %70 olan çiftlerde doğruluk farkı (WhatsApp - özgün); seri düzeyinde önyükleme %95 GA, 5.000, tohum 0.
+Karar     GA alt sınırı > -2 puan: "2 puandan büyük kayıp dışlandı". GA bütünüyle 0'ın altında: "doğruluk düşüyor".
+          İkisi birden sağlanırsa "küçük ama anlamlı düşüş". Hiçbiri sağlanmazsa "belirsiz".
+(b)       Kontrollü telefon çekimi: 7 seri, 147 kare, teslim edilen ağırlıklar. Özgün; yüksek; küçük; karışık (her serinin
+          karelerinin yarısı küçük, yarısı özgün). Yalnızca sayılar verilir; 7 seri güven aralığı için azdır.
+Kural     Ağırlıklar, eşikler ve kurallar değişmez. Bir kez ölçülür; sonuç ne olursa olsun raporlanır.
