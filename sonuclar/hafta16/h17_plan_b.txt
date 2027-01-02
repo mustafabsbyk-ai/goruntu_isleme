@@ -1,0 +1,23 @@
+HAZIR DERİN MODELLERLE KARŞILAŞTIRMA: PLAN (02.01.2027) - ölçümden önce yazıldı
+
+Soru      Önceden eğitilmiş, bu veriyle eğitilmemiş derin kalite ve estetik modelleri, insanların birinci seçtiği kareyi
+          önerilen sistemden daha sık buluyor mu?
+Modeller  pyiqa adlarıyla topiq_nr (TOPIQ), musiq (MUSIQ), clipiqa+ (CLIP-IQA+), nima (NIMA); kütüphanenin varsayılan
+          ağırlıkları. Eğitim, ince ayar ya da ağırlık seçimi yapılmaz. Dördü de raporlanır; en iyisi öne çıkarılmaz.
+Girdi     Yönü EXIF'e göre düzeltilmiş, özgün boyutta RGB görüntü; ön işleme kütüphanenin kendisinindir.
+Yön       Kütüphanenin lower_better bilgisi kullanılır; doğrulama karelerinde, bulanıklaştırılan karenin daha kötü puan
+          almasıyla denetlenir. Düşük puanın iyi olduğu modelde işaret çevrilir.
+Veri      İkinci (306) ve üçüncü (526) sınamanın üç ve daha çok kareli 832 serisi, 3.068 kare.
+Önceki    Bu seriler çift doğruluğu, Top-1/Top-2 ve açık kaynak yazılım karşılaştırmaları için daha önce kullanılmıştır.
+kullanım  Veri yeni değildir; dört derin modelin bu serilerdeki başarımı ise daha önce hesaplanmamıştır.
+Birincil  Genişletilmiş model - derin model ve prototip - derin model Top-1 farkları (sekiz karşılaştırma), birleşik 832 seri.
+İkincil   Top-2 farkları, ikinci ve üçüncü sınama ayrı ayrı, yalnızca netlikle farklar.
+Yorum     %95 GA'nın tamamı 0'ın üstündeyse "derin modeli geçti", tamamı altındaysa "derin modelin gerisinde kaldı",
+          0'ı içeriyorsa "fark gösterilemedi" denir; "eşit" denmez. Çoklu karşılaştırma düzeltmesi yapılmaz, belirtilir.
+Beklenti  Bilinmiyor; derin modellerin önde çıkması olasıdır. Bu durumda sonuç rapora aynen yazılır.
+Süre      Doğrulamadan 100 karede ekran kartıyla, 10 karede işlemciyle (dosya okuma dahil); insan tercihi kullanılmaz.
+GA        Seri düzeyinde önyükleme, 5.000 yineleme, tohum 0. Eşit puanda birincilik paylaştırılır.
+Ölçüm     Bir kez (scripts/h17_derin_kiyas.py olc). Ağırlık, eşik ya da kural değiştirilmez.
+
+Sürümler  Python 3.12, pyiqa 0.2.0, torch 2.14.1+cu126; adlar pyiqa.list_models() ile doğrulandı. Dört modelde de yüksek puan
+          iyidir. Varsayılan ağırlıkların eğitildiği kümeler: TOPIQ ve MUSIQ KonIQ-10k (kütüphane ayarında yazılı).
