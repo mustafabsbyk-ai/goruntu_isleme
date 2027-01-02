@@ -62,7 +62,7 @@ def sure(a):
             yon = ""
             if cihaz == "cuda":  # yön: belirgin bulanıklaştırılan kare daha kötü puan almalı
                 with torch.no_grad():
-                    d = [float(m(ac(p).to(cihaz))) - float(m(gaussian_blur(ac(p), 31, 6.).to(cihaz))) for p in K[:20]]
+                    d = [float(m(ac(p).to(cihaz))) - float(m(gaussian_blur(ac(p), 31, 6.).clamp(0, 1).to(cihaz))) for p in K[:20]]
                 yon = f"  düşük iyi: {m.lower_better}  bulanıktan iyi: {sum((x < 0) == m.lower_better for x in d)}/20"
             print(f"{ad:<10}{cihaz:<6}{s:.3f} sn/kare{yon}", flush=True)
 
