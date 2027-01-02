@@ -1,0 +1,23 @@
+ÖLÇÜTLERİN VE ÖĞRENMENİN PAYI: PLAN (02.01.2027) - ölçümden önce yazıldı
+
+Soru      Önerilen modelin iki açık kaynak yazılıma farkının ne kadarı ölçütlerden, ne kadarı ağırlıkların insan
+          tercihinden öğrenilmesinden gelmektedir?
+Yöntemler (1) Eğitilmemiş model: config.py'deki on ölçüt, elle belirlenmiş varsayılan ağırlık ve ölçekler
+              (ranking.default_model), kural katmanı olmadan.
+          (2) İlk öğrenilmiş model: aynı on ölçüt, ağırlıklar insan tercihinden öğrenilmiş.
+          (3) Genişletilmiş model: 21 ölçüt, öğrenilmiş ağırlıklar.
+          (4) SnapGrade, bppicker ve yüz modelleri kapalı bppicker: h11 ve h13'te kaydedilmiş puanlar.
+Ayrıştırma (1) - yazılım: ölçütlerin ve elle verilen ağırlıkların payı;  (2) - (1): öğrenmenin payı;
+          (3) - (2): ek ölçütlerin payı. Üçünün toplamı genişletilmiş modelin farkına eşittir.
+          SnapGrade da elle ağırlıklandırılmıştır; birinci pay yalnızca ölçütlerin değil, elle seçilen ağırlıkların da
+          etkisini içerir, bu nedenle "yalnızca ölçütler" diye yorumlanmaz.
+Veri      800 doğrulama serisi: öğrenilen ağırlıklar yalnızca eğitim serilerinden. Top-1 ve en az %70 uyumlu çiftlerde doğruluk.
+          832 sınama serisi: öğrenilen ağırlıklar weights.json ve weights_tercih3.json (dondurulmuş). Top-1 ve Top-2.
+Önceki    Eğitilmemiş ağırlıkların çift doğruluğu birinci ve ikinci sınamada daha önce ölçülmüştür (%65,5 ve %64,9);
+kullanım  eğitilmemiş ve ilk öğrenilmiş modelin 832 serideki Top-1 değeri hesaplanmamıştır; genişletilmiş modelinki
+          ise bilinmektedir (%45,8). Sonradan yapılan, açıklayıcı bir çözümlemedir; doğrulayıcı sayılmaz.
+Birincil  832 seride eğitilmemiş model - SnapGrade ve eğitilmemiş model - bppicker Top-1 farkları.
+Yorum     %95 GA 0'ı içermiyorsa "anlamlı", içeriyorsa "gösterilemedi" denir. Çoklu karşılaştırma düzeltmesi yapılmaz.
+GA        Seri düzeyinde önyükleme, 5.000 yineleme, tohum 0. Eşit puanda birincilik paylaştırılır.
+Ölçüm     Bir kez (scripts/h16_ogrenme_payi.py --out sonuclar/hafta16/h16_ogrenme_payi.txt). Sonuç ne olursa olsun raporlanır.
+          Ağırlık, eşik ya da kural değiştirilmez.
