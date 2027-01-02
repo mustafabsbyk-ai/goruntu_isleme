@@ -1,0 +1,96 @@
+Farklar yüzde puan; %95 GA seri düzeyinde önyükleme (5.000 yineleme)
+
+DOĞRULAMA (ağırlıklar yalnızca eğitim serilerinden): 800 seri
+  eğitilmemiş model       Top-1 49.7 [46.2, 53.1]   Top-2 88.8   uyum≥%70 64.7
+  ilk öğrenilmiş model    Top-1 51.4 [48.0, 54.9]   Top-2 88.2   uyum≥%70 65.3
+  genişletilmiş model     Top-1 55.5 [52.0, 58.9]   Top-2 88.6   uyum≥%70 70.2
+  SnapGrade               Top-1 45.9 [42.4, 49.4]   Top-2 85.4   uyum≥%70 59.0
+  bppicker                Top-1 45.6 [42.1, 49.1]   Top-2 86.0   uyum≥%70 55.5
+  bppicker (yüz kapalı)   Top-1 48.8 [45.4, 52.2]   Top-2 86.6   uyum≥%70 61.3
+  SnapGrade ile farkın ayrıştırılması (Top-1; uyum≥%70)
+    ölçütler ve elle verilen ağırlıklar   +3.8 [-0.4, +7.8]; +5.7 [+1.9, +9.7]
+    öğrenme (aynı on ölçüt)               +1.8 [-0.9, +4.2]; +0.6 [-1.5, +2.8]
+    ek ölçütler                           +4.1 [+0.4, +7.9]; +4.9 [+1.4, +8.5]
+    toplam                                +9.6 [+5.2, +13.9]; +11.2 [+7.1, +15.5]
+  bppicker ile farkın ayrıştırılması (Top-1; uyum≥%70)
+    ölçütler ve elle verilen ağırlıklar   +4.1 [-0.2, +8.6]; +9.2 [+4.4, +14.0]
+    öğrenme (aynı on ölçüt)               +1.8 [-0.9, +4.2]; +0.6 [-1.5, +2.8]
+    ek ölçütler                           +4.1 [+0.4, +7.9]; +4.9 [+1.4, +8.5]
+    toplam                                +9.9 [+5.2, +14.6]; +14.7 [+10.2, +19.4]
+  bppicker (yüz kapalı) ile farkın ayrıştırılması (Top-1; uyum≥%70)
+    ölçütler ve elle verilen ağırlıklar   +0.9 [-2.8, +4.6]; +3.4 [-0.4, +7.1]
+    öğrenme (aynı on ölçüt)               +1.8 [-0.9, +4.2]; +0.6 [-1.5, +2.8]
+    ek ölçütler                           +4.1 [+0.4, +7.9]; +4.9 [+1.4, +8.5]
+    toplam                                +6.7 [+2.6, +10.8]; +8.9 [+4.7, +13.0]
+
+SINAMA, birleşik (birincil): 832 seri
+  eğitilmemiş model       Top-1 40.8 [37.5, 44.2]   Top-2 70.4
+  ilk öğrenilmiş model    Top-1 40.4 [37.1, 43.8]   Top-2 71.5
+  genişletilmiş model     Top-1 45.8 [42.4, 49.3]   Top-2 74.5
+  yalnızca netlik         Top-1 39.5 [36.2, 42.8]   Top-2 67.9
+  SnapGrade               Top-1 36.6 [33.4, 40.0]   Top-2 66.2
+  bppicker                Top-1 38.1 [34.7, 41.5]   Top-2 67.3
+  bppicker (yüz kapalı)   Top-1 38.5 [35.3, 41.8]   Top-2 68.3
+  SnapGrade ile farkın ayrıştırılması (Top-1)
+    ölçütler ve elle verilen ağırlıklar   +4.2 [+0.2, +7.8]
+    öğrenme (aynı on ölçüt)               -0.4 [-2.8, +1.9]
+    ek ölçütler                           +5.3 [+1.7, +9.0]
+    toplam                                +9.2 [+5.1, +13.4]
+  bppicker ile farkın ayrıştırılması (Top-1)
+    ölçütler ve elle verilen ağırlıklar   +2.7 [-1.6, +7.1]
+    öğrenme (aynı on ölçüt)               -0.4 [-2.8, +1.9]
+    ek ölçütler                           +5.3 [+1.7, +9.0]
+    toplam                                +7.7 [+3.2, +12.1]
+  bppicker (yüz kapalı) ile farkın ayrıştırılması (Top-1)
+    ölçütler ve elle verilen ağırlıklar   +2.3 [-1.1, +5.6]
+    öğrenme (aynı on ölçüt)               -0.4 [-2.8, +1.9]
+    ek ölçütler                           +5.3 [+1.7, +9.0]
+    toplam                                +7.3 [+3.3, +11.2]
+
+ikinci sınama: 306 seri
+  eğitilmemiş model       Top-1 37.1 [31.7, 42.5]   Top-2 69.9
+  ilk öğrenilmiş model    Top-1 37.7 [32.4, 43.0]   Top-2 70.3
+  genişletilmiş model     Top-1 40.5 [35.3, 45.8]   Top-2 70.6
+  yalnızca netlik         Top-1 33.8 [28.6, 39.2]   Top-2 66.0
+  SnapGrade               Top-1 34.2 [28.9, 39.5]   Top-2 61.1
+  bppicker                Top-1 37.6 [32.0, 42.8]   Top-2 65.0
+  bppicker (yüz kapalı)   Top-1 36.1 [30.7, 41.3]   Top-2 66.7
+  SnapGrade ile farkın ayrıştırılması (Top-1)
+    ölçütler ve elle verilen ağırlıklar   +2.9 [-3.3, +8.8]
+    öğrenme (aynı on ölçüt)               +0.7 [-3.3, +4.6]
+    ek ölçütler                           +2.8 [-2.9, +8.5]
+    toplam                                +6.4 [-0.3, +12.7]
+  bppicker ile farkın ayrıştırılması (Top-1)
+    ölçütler ve elle verilen ağırlıklar   -0.5 [-7.4, +6.4]
+    öğrenme (aynı on ölçüt)               +0.7 [-3.3, +4.6]
+    ek ölçütler                           +2.8 [-2.9, +8.5]
+    toplam                                +2.9 [-4.2, +10.1]
+  bppicker (yüz kapalı) ile farkın ayrıştırılması (Top-1)
+    ölçütler ve elle verilen ağırlıklar   +1.0 [-4.2, +6.2]
+    öğrenme (aynı on ölçüt)               +0.7 [-3.3, +4.6]
+    ek ölçütler                           +2.8 [-2.9, +8.5]
+    toplam                                +4.4 [-1.8, +10.8]
+
+üçüncü sınama: 526 seri
+  eğitilmemiş model       Top-1 43.0 [38.8, 47.1]   Top-2 70.7
+  ilk öğrenilmiş model    Top-1 42.0 [37.8, 46.2]   Top-2 72.2
+  genişletilmiş model     Top-1 48.9 [44.7, 53.0]   Top-2 76.8
+  yalnızca netlik         Top-1 42.8 [38.6, 47.1]   Top-2 69.0
+  SnapGrade               Top-1 38.0 [33.8, 42.2]   Top-2 69.2
+  bppicker                Top-1 38.4 [34.2, 42.6]   Top-2 68.6
+  bppicker (yüz kapalı)   Top-1 39.9 [35.7, 44.1]   Top-2 69.2
+  SnapGrade ile farkın ayrıştırılması (Top-1)
+    ölçütler ve elle verilen ağırlıklar   +4.9 [+0.2, +9.7]
+    öğrenme (aynı on ölçüt)               -1.0 [-4.0, +1.9]
+    ek ölçütler                           +6.8 [+2.3, +11.4]
+    toplam                                +10.8 [+5.7, +16.2]
+  bppicker ile farkın ayrıştırılması (Top-1)
+    ölçütler ve elle verilen ağırlıklar   +4.6 [-1.0, +9.9]
+    öğrenme (aynı on ölçüt)               -1.0 [-4.0, +1.9]
+    ek ölçütler                           +6.8 [+2.3, +11.4]
+    toplam                                +10.5 [+4.8, +16.0]
+  bppicker (yüz kapalı) ile farkın ayrıştırılması (Top-1)
+    ölçütler ve elle verilen ağırlıklar   +3.0 [-1.1, +7.4]
+    öğrenme (aynı on ölçüt)               -1.0 [-4.0, +1.9]
+    ek ölçütler                           +6.8 [+2.3, +11.4]
+    toplam                                +8.9 [+3.8, +14.1]
