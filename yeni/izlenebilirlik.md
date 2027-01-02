@@ -1,6 +1,6 @@
 # Sayıların kaynakları
 
-Tablo numaraları "(teslim 22)" raporuna göredir. Rapora sonradan giren her sayının kaynağı. Yollar proje klasörüne göredir.
+Tablo numaraları "(teslim 22)" ve "(teslim 23)" raporlarına göredir. Rapora sonradan giren her sayının kaynağı. Yollar proje klasörüne göredir.
 Ağırlık dosyası `weights_tercih3.json`, çalışmanın başında (SHA-256, satır sonu LF):
 `71faf586e2914c60fc161800d9b7449251ea040fdbc35fb846a8ae4016cdeb74`
 
@@ -60,3 +60,4 @@ Plan ve betik ölçümden önce kaydedildi: `e863372`. Ölçüm bir kez yapıld�
 | 832 seride %45,8; %43,1; SnapGrade %36,6; bppicker %38,1 | `sonuclar/hafta13/h13_seri_sinama.txt` |
 | 14.626 eğitim yorumu, 995 seri | `sonuclar/hafta14/h14_plan.txt` |
 | arXiv 1606.03556 ve 2606.29689 | PDF'leri açılıp okundu |
+| Narrative doğruluk yüzdesi yayımlamıyor | https://narrative.so/faq sayfası açılıp okundu (02.01.2027) |
