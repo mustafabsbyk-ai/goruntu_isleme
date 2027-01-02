@@ -1,0 +1,13 @@
+Kare başına süre (dosya okuma dahil); uzun kenar en çok 1.024 piksel; cuda: RTX 2060, 100 kare; cpu: 10 kare
+topiq_nr  cuda  0.077 sn/kare  düşük iyi: False  bulanıktan iyi: 20/20
+topiq_nr  cpu   1.352 sn/kare
+musiq     cuda  0.060 sn/kare  düşük iyi: False  bulanıktan iyi: 20/20
+musiq     cpu   0.675 sn/kare
+clipiqa+  cuda  0.076 sn/kare  düşük iyi: False  bulanıktan iyi: 19/20
+clipiqa+  cpu   0.920 sn/kare
+nima      cuda  0.075 sn/kare  düşük iyi: False  bulanıktan iyi: 19/20
+nima      cpu   0.220 sn/kare
+clipiqa+: 3068 kare, 238 sn, 0.077 sn/kare
+musiq: 3068 kare, 180 sn, 0.059 sn/kare
+nima: 3068 kare, 230 sn, 0.075 sn/kare
+topiq_nr: 3068 kare, 238 sn, 0.077 sn/kare

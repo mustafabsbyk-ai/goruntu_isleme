@@ -1,0 +1,64 @@
+Hazır derin modeller; farklar yüzde puan; %95 GA seri düzeyinde önyükleme (5.000 yineleme)
+
+BİRLEŞİK (birincil): 832 seri
+  genişletilmiş model     Top-1 45.8 [42.4, 49.3]   Top-2 74.5
+  prototip                Top-1 43.1 [39.9, 46.6]   Top-2 73.1
+  yalnızca netlik         Top-1 39.5 [36.2, 42.8]   Top-2 67.9
+  TOPIQ                   Top-1 37.9 [34.7, 41.3]   Top-2 68.9
+  MUSIQ                   Top-1 36.7 [33.5, 40.0]   Top-2 69.0
+  CLIP-IQA+               Top-1 40.3 [37.0, 43.6]   Top-2 70.6
+  NIMA                    Top-1 38.9 [35.7, 42.2]   Top-2 63.3
+  fark genişletilmiş model − TOPIQ: Top-1 +7.9 [+3.5, +12.1]; Top-2 +5.6 [+1.9, +9.3]
+  fark genişletilmiş model − MUSIQ: Top-1 +9.1 [+4.8, +13.3]; Top-2 +5.5 [+1.8, +9.3]
+  fark genişletilmiş model − CLIP-IQA+: Top-1 +5.5 [+1.4, +9.6]; Top-2 +4.0 [+0.4, +7.7]
+  fark genişletilmiş model − NIMA: Top-1 +6.9 [+2.3, +11.5]; Top-2 +11.2 [+6.9, +15.4]
+  fark prototip − TOPIQ: Top-1 +5.2 [+1.0, +9.3]; Top-2 +4.2 [+0.4, +8.1]
+  fark prototip − MUSIQ: Top-1 +6.4 [+2.4, +10.6]; Top-2 +4.1 [+0.4, +7.8]
+  fark prototip − CLIP-IQA+: Top-1 +2.9 [-1.2, +7.0]; Top-2 +2.5 [-1.3, +6.4]
+  fark prototip − NIMA: Top-1 +4.2 [-0.4, +8.8]; Top-2 +9.7 [+5.4, +13.9]
+  fark yalnızca netlik − TOPIQ: Top-1 +1.6 [-2.0, +5.2]; Top-2 -1.0 [-4.4, +2.4]
+  fark yalnızca netlik − MUSIQ: Top-1 +2.8 [-1.1, +6.7]; Top-2 -1.1 [-4.7, +2.6]
+  fark yalnızca netlik − CLIP-IQA+: Top-1 -0.8 [-4.6, +3.2]; Top-2 -2.6 [-6.1, +1.0]
+  fark yalnızca netlik − NIMA: Top-1 +0.5 [-3.9, +5.0]; Top-2 +4.6 [+0.4, +8.8]
+
+ikinci sınama: 306 seri
+  genişletilmiş model     Top-1 40.5 [35.3, 45.8]   Top-2 70.6
+  prototip                Top-1 38.2 [32.7, 43.8]   Top-2 67.3
+  yalnızca netlik         Top-1 33.8 [28.6, 39.2]   Top-2 66.0
+  TOPIQ                   Top-1 37.1 [31.7, 42.5]   Top-2 65.0
+  MUSIQ                   Top-1 33.8 [28.6, 39.2]   Top-2 67.0
+  CLIP-IQA+               Top-1 39.5 [34.3, 45.1]   Top-2 71.2
+  NIMA                    Top-1 35.3 [30.1, 40.8]   Top-2 61.8
+  fark genişletilmiş model − TOPIQ: Top-1 +3.4 [-3.4, +10.1]; Top-2 +5.6 [-1.0, +12.1]
+  fark genişletilmiş model − MUSIQ: Top-1 +6.7 [-0.3, +13.6]; Top-2 +3.6 [-2.6, +10.1]
+  fark genişletilmiş model − CLIP-IQA+: Top-1 +1.0 [-5.6, +7.2]; Top-2 -0.7 [-6.5, +5.2]
+  fark genişletilmiş model − NIMA: Top-1 +5.2 [-2.6, +13.1]; Top-2 +8.8 [+1.6, +16.0]
+  fark prototip − TOPIQ: Top-1 +1.1 [-5.6, +7.7]; Top-2 +2.3 [-4.2, +9.2]
+  fark prototip − MUSIQ: Top-1 +4.4 [-2.5, +11.1]; Top-2 +0.3 [-6.2, +7.2]
+  fark prototip − CLIP-IQA+: Top-1 -1.3 [-7.8, +4.9]; Top-2 -3.9 [-10.1, +2.6]
+  fark prototip − NIMA: Top-1 +2.9 [-4.6, +10.5]; Top-2 +5.6 [-1.3, +12.7]
+  fark yalnızca netlik − TOPIQ: Top-1 -3.3 [-8.8, +2.3]; Top-2 +1.0 [-4.6, +6.9]
+  fark yalnızca netlik − MUSIQ: Top-1 +0.0 [-6.2, +6.2]; Top-2 -1.0 [-7.2, +5.2]
+  fark yalnızca netlik − CLIP-IQA+: Top-1 -5.7 [-11.8, +0.3]; Top-2 -5.2 [-11.1, +0.7]
+  fark yalnızca netlik − NIMA: Top-1 -1.5 [-8.5, +5.6]; Top-2 +4.2 [-3.3, +11.8]
+
+üçüncü sınama: 526 seri
+  genişletilmiş model     Top-1 48.9 [44.7, 53.0]   Top-2 76.8
+  prototip                Top-1 46.0 [41.8, 50.2]   Top-2 76.4
+  yalnızca netlik         Top-1 42.8 [38.6, 47.1]   Top-2 69.0
+  TOPIQ                   Top-1 38.4 [34.4, 42.6]   Top-2 71.1
+  MUSIQ                   Top-1 38.4 [34.2, 42.6]   Top-2 70.2
+  CLIP-IQA+               Top-1 40.7 [36.5, 44.9]   Top-2 70.2
+  NIMA                    Top-1 41.1 [36.9, 45.2]   Top-2 64.3
+  fark genişletilmiş model − TOPIQ: Top-1 +10.5 [+5.1, +15.8]; Top-2 +5.7 [+1.1, +10.3]
+  fark genişletilmiş model − MUSIQ: Top-1 +10.5 [+5.1, +15.6]; Top-2 +6.7 [+1.7, +11.4]
+  fark genişletilmiş model − CLIP-IQA+: Top-1 +8.2 [+2.9, +13.5]; Top-2 +6.7 [+1.7, +11.6]
+  fark genişletilmiş model − NIMA: Top-1 +7.8 [+2.3, +13.5]; Top-2 +12.5 [+7.4, +17.5]
+  fark prototip − TOPIQ: Top-1 +7.6 [+2.3, +12.9]; Top-2 +5.3 [+0.6, +10.1]
+  fark prototip − MUSIQ: Top-1 +7.6 [+2.3, +12.9]; Top-2 +6.3 [+1.5, +10.8]
+  fark prototip − CLIP-IQA+: Top-1 +5.3 [-0.2, +10.6]; Top-2 +6.3 [+1.3, +11.2]
+  fark prototip − NIMA: Top-1 +4.9 [-0.6, +10.8]; Top-2 +12.2 [+7.0, +17.1]
+  fark yalnızca netlik − TOPIQ: Top-1 +4.4 [-0.2, +8.9]; Top-2 -2.1 [-6.5, +2.3]
+  fark yalnızca netlik − MUSIQ: Top-1 +4.4 [-0.8, +9.7]; Top-2 -1.1 [-5.9, +3.8]
+  fark yalnızca netlik − CLIP-IQA+: Top-1 +2.1 [-3.0, +7.4]; Top-2 -1.1 [-5.5, +3.4]
+  fark yalnızca netlik − NIMA: Top-1 +1.7 [-3.8, +7.4]; Top-2 +4.8 [-0.6, +10.1]
