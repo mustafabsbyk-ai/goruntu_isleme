@@ -21,3 +21,8 @@ GA        Seri düzeyinde önyükleme, 5.000 yineleme, tohum 0. Eşit puanda bir
 
 Sürümler  Python 3.12, pyiqa 0.2.0, torch 2.14.1+cu126; adlar pyiqa.list_models() ile doğrulandı. Dört modelde de yüksek puan
           iyidir. Varsayılan ağırlıkların eğitildiği kümeler: TOPIQ ve MUSIQ KonIQ-10k (kütüphane ayarında yazılı).
+
+Değişiklik (02.01.2027, puanlamadan önce): Süre denemesinde MUSIQ, 5.184 piksele varan birkaç karede 6 GB'lık ekran
+          kartının belleğine sığmamıştır. Dört modelde de uzun kenarı 1.024 pikselden büyük kareler, önerilen sistemin
+          ölçüm boyutu olan 1.024 piksele küçültülür (INTER_AREA). Diğer kareler özgün boyuttadır. Değişiklik yapılırken
+          hiçbir derin modelin insan tercihiyle uyumu hesaplanmamıştı.

@@ -26,11 +26,15 @@ def dosya(ad):
 
 
 def ac(yol):
-    """Yönü EXIF'e göre düzeltilmiş, özgün boyutta RGB görüntü."""
+    """Yönü EXIF'e göre düzeltilmiş, uzun kenarı en çok 1.024 piksel olan RGB görüntü (sistemin ölçüm boyutu)."""
+    import cv2
     import torch
     from PIL import Image, ImageOps
     with Image.open(yol) as im:
         x = np.array(ImageOps.exif_transpose(im).convert("RGB"))
+    o = 1024 / max(x.shape[:2])
+    if o < 1:
+        x = cv2.resize(x, (round(x.shape[1] * o), round(x.shape[0] * o)), interpolation=cv2.INTER_AREA)
     return torch.from_numpy(x).permute(2, 0, 1)[None].float() / 255
 
 
