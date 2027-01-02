@@ -138,6 +138,7 @@ Flask 3.1.3 ile denenmiştir. `models/` klasöründe Haar kaskadları (OpenCV de
 | H15 WhatsApp benzeri sıkıştırma (plan önceden yazıldı; yalnızca doğrulama ve kontrollü çekim) | `python scripts/h15_whatsapp.py --images cekim --labels ../etiketler_v2.csv --out <txt>` |
 | H16 yazılımlara farkın ölçüt ve öğrenme payları (plan önceden yazıldı; Tablo 21) | `python scripts/h16_ogrenme_payi.py --out <txt>` (sonuç `sonuclar/hafta16/h16_ogrenme_payi.txt`) |
 | H17 dört hazır derin model, 832 sınama serisi (plan önceden yazıldı, bir kez ölçüldü; Tablo 20 ve 30) | `python scripts/h17_derin_kiyas.py olc --out <txt>`; puanlar ayrı bir Python 3.12 ortamında pyiqa 0.2.0 ile üretilir: `h17_derin_kiyas.py puan --veri <Photo Triage klasörü> --model topiq_nr` (sonuç `sonuclar/hafta16/h17_derin_kiyas.txt`) |
+| H18 Top-1 karşılaştırmalarına Holm düzeltmesi (sonradan eklendi, yeni ölçüm yapmaz; rapor Bölüm 5.4.8) | `python scripts/h18_holm.py olc --out <txt>` (sonuç `sonuclar/hafta16/h18_holm.txt`; önerilen modelin kare puanları `h18_onerilen_model.csv`, seri başına isabet `h18_isabet.csv`) |
 | pozlama kuralının eşiği (eğitimde seçim, doğrulamada denetim) | `python scripts/h6_pozlama_kurali.py --out sonuclar/hafta6/h6_pozlama_kurali.txt` |
 | seçimde maske v2 mi v3 mü (doğrulama) | v3 önbellekleri `--mask-method v3` ile üretilir; `python scripts/h5_maske_secimi.py` |
 | eski tek bölmeli betik (ilk denemeler; raporlanan sonuçlar `h5_deney.py` ile alındı) | `python scripts/eval_triage.py train/ablation/coverage/robustness/night ...` |
@@ -168,3 +169,8 @@ arayüz, genişletilmiş modelin ağırlıklarını içeren `weights_tercih3.jso
 Kontrollü çekim fotoğrafları KVKK gereği depoya eklenmez ve gösterimde kullanılmaz (`.gitignore`).
 Betikler yalnızca yerel klasörlerden okur ve ağa bir şey göndermez. Arayüze yüklenen fotoğraflar
 `yuklemeler/` altında kalır (depoya eklenmez); gösterimden sonra elle silinebilir.
+
+## Lisans
+
+Proje kodu MIT lisanslıdır (`LICENSE`). `models/` klasöründeki Haar kaskadları ve MediaPipe modeli ile
+`bestframe/fontlar/` klasöründeki yazı tipleri kendi lisanslarına tabidir.

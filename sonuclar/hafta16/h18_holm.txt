@@ -1,0 +1,23 @@
+832 seri; her modelin 9 karşılaştırması ayrı bir aile; iki yönlü p, 100.000 yineleme
+
+genişletilmiş model (Top-1 45.8)
+  yalnızca netlik         fark +6.31  önyükleme p 0.0013, Holm 0.005  işaret değiştirme p 0.0013, Holm 0.005  anlamlı
+  güçlü netlik modeli     fark +5.11  önyükleme p 0.0023, Holm 0.007  işaret değiştirme p 0.0033, Holm 0.010  anlamlı
+  SnapGrade               fark +9.19  önyükleme p 0.0001, Holm 0.000  işaret değiştirme p 0.0000, Holm 0.000  anlamlı
+  bppicker                fark +7.69  önyükleme p 0.0008, Holm 0.004  işaret değiştirme p 0.0010, Holm 0.005  anlamlı
+  bppicker (yüz kapalı)   fark +7.27  önyükleme p 0.0003, Holm 0.002  işaret değiştirme p 0.0003, Holm 0.002  anlamlı
+  TOPIQ                   fark +7.87  önyükleme p 0.0003, Holm 0.002  işaret değiştirme p 0.0003, Holm 0.002  anlamlı
+  MUSIQ                   fark +9.07  önyükleme p 0.0000, Holm 0.000  işaret değiştirme p 0.0000, Holm 0.000  anlamlı
+  CLIP-IQA+               fark +5.53  önyükleme p 0.0097, Holm 0.010  işaret değiştirme p 0.0110, Holm 0.011  anlamlı
+  NIMA                    fark +6.85  önyükleme p 0.0040, Holm 0.008  işaret değiştirme p 0.0045, Holm 0.010  anlamlı
+
+prototip (Top-1 43.1)
+  yalnızca netlik         fark +3.67  önyükleme p 0.0613, Holm 0.245  işaret değiştirme p 0.0629, Holm 0.252  gösterilemedi
+  güçlü netlik modeli     fark +2.46  önyükleme p 0.1696, Holm 0.339  işaret değiştirme p 0.1756, Holm 0.351  gösterilemedi
+  SnapGrade               fark +6.55  önyükleme p 0.0015, Holm 0.014  işaret değiştirme p 0.0017, Holm 0.015  anlamlı
+  bppicker                fark +5.05  önyükleme p 0.0278, Holm 0.145  işaret değiştirme p 0.0289, Holm 0.150  gösterilemedi
+  bppicker (yüz kapalı)   fark +4.63  önyükleme p 0.0242, Holm 0.145  işaret değiştirme p 0.0250, Holm 0.150  gösterilemedi
+  TOPIQ                   fark +5.23  önyükleme p 0.0149, Holm 0.104  işaret değiştirme p 0.0155, Holm 0.109  gösterilemedi
+  MUSIQ                   fark +6.43  önyükleme p 0.0026, Holm 0.021  işaret değiştirme p 0.0026, Holm 0.021  anlamlı
+  CLIP-IQA+               fark +2.88  önyükleme p 0.1803, Holm 0.339  işaret değiştirme p 0.1911, Holm 0.351  gösterilemedi
+  NIMA                    fark +4.21  önyükleme p 0.0766, Holm 0.245  işaret değiştirme p 0.0808, Holm 0.252  gösterilemedi
